@@ -184,7 +184,11 @@ section{padding:30px 0 6px;scroll-margin-top:64px}
 .pubs{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin-top:8px}
 .pub{position:relative;background:var(--card);border-radius:var(--r);overflow:hidden;text-align:left;display:flex;flex-direction:column;width:100%;box-shadow:var(--shadow);transition:transform .16s}
 .pub:hover{transform:translateY(-3px)}
-.pub .cv{height:84px}
+.pub .cv{height:84px;position:relative}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sheet-top.hasph{height:200px}
+.sheet-top.hasph::after{content:"";position:absolute;inset:auto 0 0 0;height:60%;background:linear-gradient(transparent,rgba(0,0,0,.6));pointer-events:none}
+.sheet-top .cap{z-index:1}
 .pub .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
 .pub h4{font-size:1.08rem}
 .pub .st{font-size:.88rem;color:var(--muted)}
@@ -396,6 +400,7 @@ var ART={
  fest:'<circle cx="64" cy="58" r="34" fill="none" stroke="#f6c453" stroke-width="3"/><path d="M64 24v68M30 58h68M40 34l48 48M88 34 40 82" stroke="#f6c453" stroke-width="2"/><circle cx="64" cy="24" r="5" fill="#e8604c"/><circle cx="98" cy="58" r="5" fill="#7fd8b6"/><circle cx="64" cy="92" r="5" fill="#e8604c"/><circle cx="30" cy="58" r="5" fill="#7fd8b6"/><path d="M52 112 64 58l12 54z" fill="#f6c453" opacity=".5"/><polygon points="120,112 150,62 180,112" fill="#e8604c"/><polygon points="140,112 150,86 160,112" fill="#1f3f73"/><path d="M0 12q50 22 100 0t100 0" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="25" cy="21" r="3" fill="#f6c453"/><circle cx="50" cy="23" r="3" fill="#e8604c"/><circle cx="75" cy="19" r="3" fill="#7fd8b6"/><circle cx="125" cy="6" r="3" fill="#f6c453"/><circle cx="150" cy="5" r="3" fill="#e8604c"/><circle cx="175" cy="8" r="3" fill="#7fd8b6"/>'
 };
 var HUE=[0,-22,24,-40];
+function photo(p){return p&&p.img?'<img class="ph" src="'+url(p.img)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">':""}
 function art(k,i){k=ART[k]?k:"fest";return '<svg class="art" style="filter:hue-rotate('+HUE[(i||0)%4]+'deg)" viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="120" fill="'+COL[k]+'"/>'+ART[k]+'</svg>'}
 var CATART={"Live music":"music","Trad":"trad","DJ":"late","Quiz":"quiz","Comedy":"show","Theatre":"show","Festival":"fest","Family":"fest","Talks":"quiz","Workshops":"quiz","Sport":"sport"};
 function ek(e){return CATART[e.c]||"fest"}
@@ -505,7 +510,7 @@ function render(){
   var full=pubs.filter(function(p){return !p.lite}),lite=pubs.filter(function(p){return p.lite});
   var total=full.length,plain=area==="All"&&feat==="All"&&!qq,cut=(showAll||qq)?full:full.slice(0,11);
   var html=plain?'<button class="pub feat" data-n="__feat"><span class="tx"><span class="st">Featured · example spot</span><h4>Your pub here</h4><p>Be the first pub people see, with photos, your menu and a booking button.</p><span class="more">See how it works</span></span></button>':"";
-  html+=cut.map(function(p){return '<div class="pub" role="button" tabindex="0" data-n="'+esc(p.n)+'"><span class="cv">'+art(pk(p),PUBS.indexOf(p))+'</span><span class="tx"><h4>'+esc(p.n)+'</h4><span class="st">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><p>'+esc(p.d)+'</p><span class="row">'+p.f.slice(0,4).map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</span><span class="more">See this pub</span></span>'+heart("p|"+p.n,p.n)+'</div>'}).join("");
+  html+=cut.map(function(p){return '<div class="pub" role="button" tabindex="0" data-n="'+esc(p.n)+'"><span class="cv">'+art(pk(p),PUBS.indexOf(p))+photo(p)+'</span><span class="tx"><h4>'+esc(p.n)+'</h4><span class="st">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><p>'+esc(p.d)+'</p><span class="row">'+p.f.slice(0,4).map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</span><span class="more">See this pub</span></span>'+heart("p|"+p.n,p.n)+'</div>'}).join("");
   $("publist").innerHTML=html||(lite.length?"":'<div class="empty">No pubs match that. Try a different word.</div>');
   $("litelist").innerHTML=lite.map(function(p){return '<button data-n="'+esc(p.n)+'">'+esc(p.n)+'<small>'+esc(p.f.length?p.f.join(" · "):(p.ar==="City"?"Waterford City":p.ar))+'</small></button>'}).join("");
   $("litehead").style.display=lite.length?"":"none";
@@ -514,7 +519,7 @@ function render(){
   wire(document.querySelector("main"));
   tiles();topPick();answer();
 }
-function sheet(k,cap,body){var sh=$("sheet");sh.innerHTML='<div class="sheet-top">'+art(k)+'<button class="close" id="sh-x">Close</button><div class="cap">'+cap+'</div></div><div class="sheet-body">'+body+'</div>';if(sh.showModal){if(!sh.open)sh.showModal()}else sh.setAttribute("open","");$("sh-x").onclick=function(){sh.close()};wire(sh)}
+function sheet(k,cap,body,p){var sh=$("sheet");sh.innerHTML='<div class="sheet-top'+(p&&p.img?' hasph':'')+'">'+art(k)+photo(p)+'<button class="close" id="sh-x">Close</button><div class="cap">'+cap+'</div></div><div class="sheet-body">'+body+'</div>';if(sh.showModal){if(!sh.open)sh.showModal()}else sh.setAttribute("open","");$("sh-x").onclick=function(){sh.close()};wire(sh)}
 function openPub(n){
   if(n==="__feat"){if($("sheet").open)$("sheet").close();location.hash="advertise";return}
   var p=PUBS.filter(function(x){return x.n===n})[0];if(!p)return;
@@ -526,8 +531,9 @@ function openPub(n){
    '<div><h5>Good to know</h5>'+(p.facts.length?'<ul class="facts">'+p.facts.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>':'<span class="muted">We\'re still gathering the details for this pub.</span>')+'</div>'+
    '<div><h5>Coming up here</h5>'+(up.length?'<ul class="facts">'+up.map(function(e){return '<li>'+esc(dayLabel(e.s))+': '+esc(e.t)+(e.time?', '+esc(e.time):'')+'</li>'}).join("")+'</ul>':'<span class="muted">Nothing listed yet.</span>')+'</div>'+
    '<div><h5>Opening hours</h5>'+(p.hours?esc(p.hours):'<span class="muted">Not confirmed yet.</span>')+'</div>'+
+   (p.img&&p.imgc?'<div class="fine">'+(p.imgl?'<a href="'+url(p.imgl)+'" target="_blank" rel="noopener" style="color:inherit">'+esc(p.imgc)+'</a>':esc(p.imgc))+'</div>':'')+
    (LIVE?'<iframe class="map" loading="lazy" title="Map" src="https://www.google.com/maps?q='+encodeURIComponent(p.n+", "+p.a+", Waterford, Ireland")+'&output=embed"></iframe>':'')+
-   '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">We\'ll be in touch to add your hours, photos and gigs.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-p" type="tel" placeholder="Phone (optional)" aria-label="Phone"><button class="btn" type="submit">Send</button><div class="msg" id="c-msg" role="status"></div></form>');
+   '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">We\'ll be in touch to add your hours, photos and gigs.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-p" type="tel" placeholder="Phone (optional)" aria-label="Phone"><button class="btn" type="submit">Send</button><div class="msg" id="c-msg" role="status"></div></form>',p);
   $("savep").onclick=function(){toggle("p|"+p.n);this.textContent=isSaved("p|"+p.n)?"Saved":"Save";render()};
   $("claimb").onclick=function(){$("claimf").hidden=false;$("c-n").focus()};
   $("claimf").onsubmit=function(e){e.preventDefault();send({type:"claim",pub:p.n,name:$("c-n").value,email:$("c-e").value,phone:$("c-p").value}).then(function(){$("c-msg").textContent="Thanks. We'll be in touch shortly."}).catch(function(){$("c-msg").textContent=LIVE?"Sorry, that didn't send. Please try again.":"Preview only, nothing was sent. Claims work on the live site."})};

@@ -143,7 +143,9 @@ button.act{background:none;border:0;padding:0;font-family:inherit;cursor:pointer
 @media(max-width:560px){.fresh{display:flex;margin:10px 0 0}}
 .a2hs{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:20px;padding:14px 16px;margin-top:14px;box-shadow:var(--shadow)}
 .a2hs img{border-radius:12px;flex:none}.a2hs div{flex:1;display:flex;flex-direction:column;font-size:.9rem;color:var(--muted)}.a2hs b{color:var(--ink);font-size:1rem}
-.pub.isfeat{outline:2px solid var(--amber)}.ftag{align-self:flex-start;background:var(--amber);color:var(--amber-ink);font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;margin-bottom:4px}
+.pub.isfeat{outline:2px solid var(--amber)}.vfy{display:inline-block;vertical-align:middle;background:#16a34a;color:#fff;font-family:var(--body);font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;text-shadow:none;margin-left:4px}
+.claim select{font:inherit;padding:11px 12px;border-radius:12px;border:0;background:var(--card);color:var(--ink);width:100%}
+.ftag{align-self:flex-start;background:var(--amber);color:var(--amber-ink);font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;margin-bottom:4px}
 .fsteps{display:flex;gap:6px}.fsteps i{flex:1;height:4px;border-radius:4px;background:var(--soft)}.fsteps i.on{background:var(--amber)}
 .explore{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}.explore a{color:inherit;font-weight:600}
 
@@ -259,7 +261,7 @@ dialog::backdrop{background:rgba(6,16,14,.62)}
 label{font-size:.84rem;font-weight:600;color:var(--muted);display:grid;gap:5px}
 .panel.dark label,.panel.dark .fine{color:var(--night-ink);opacity:.88}
 .panel input,.panel select,.claim input,.inl input{font:inherit;color:var(--ink);background:var(--bg);border:0;border-radius:12px;padding:12px 14px;width:100%}
-.claim input[type=email],.claim input[type=tel],.claim input:not([type]){background:var(--card)}
+.claim input[type=email],.claim input[type=tel],.claim input[type=url],.claim input:not([type]){background:var(--card)}
 .f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .hp{position:absolute;left:-9999px}
 .msg{font-size:.92rem;font-weight:600;min-height:1.3em}
@@ -624,21 +626,21 @@ function openPub(n){
   var p=PUBS.filter(function(x){return x.n===n})[0];if(!p)return;
   var up=ALL.filter(function(e){return e.v.indexOf(p.n)===0}).slice(0,6);
   var good=WANT.filter(function(w){return (w.all&&w.all.every(function(x){return p.f.indexOf(x)>=0}))||(!w.all&&has(p,w.any))}).map(function(w){return w.l.toLowerCase()});
-  sheet(pk(p),'<h3 id="sh-name">'+esc(p.n)+'</h3><div>'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</div>',
+  sheet(pk(p),'<h3 id="sh-name">'+esc(p.n)+(p.verified?' <span class="vfy" title="Details confirmed by the pub">Verified by the pub</span>':'')+'</h3><div>'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</div>',
    (good.length?'<div><h5>Perfect for</h5>'+esc(good.join(", "))+'</div>':'')+
    (p.f.length?'<div class="row" style="margin-top:0">'+p.f.map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</div>':'')+
    '<div><h5>Good to know</h5>'+(p.facts.length?'<ul class="facts">'+p.facts.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>':'<span class="muted">We\'re still gathering the details for this pub.</span>')+'</div>'+
    '<div><h5>Coming up here</h5>'+(up.length?'<ul class="facts">'+up.map(function(e){return '<li>'+esc(dayLabel(e.s))+': '+esc(e.t)+(e.time?', '+esc(e.time):'')+'</li>'}).join("")+'</ul>':'<span class="muted">Nothing listed yet.</span>')+'</div>'+
    '<div><h5>Opening hours</h5>'+(p.hours?esc(p.hours):'<span class="muted">Not confirmed yet.</span>')+'</div>'+
-   '<div class="fine">'+(p.checked||p.igchecked?'Details checked on the pub\'s own page, '+esc(niceDate([p.checked,p.igchecked].filter(Boolean).sort().pop()))+'.':p.lite?'We only have the name of this pub so far. Run it? Claim it below and add your details.':'Details come from public guides and may be out of date. Run this pub? Claim it below.')+'</div>'+
+   '<div class="fine">'+(p.verified?'Details confirmed by the pub itself.':p.checked||p.igchecked?'Details checked on the pub\'s own page, '+esc(niceDate([p.checked,p.igchecked].filter(Boolean).sort().pop()))+'.':p.lite?'We only have the name of this pub so far. Run it? Claim it below and add your details.':'Details come from public guides and may be out of date. Run this pub? Claim it below.')+'</div>'+
    (p.img&&p.imgc?'<div class="fine">'+(p.imgl?'<a href="'+url(p.imgl)+'" target="_blank" rel="noopener" style="color:inherit">'+esc(p.imgc)+'</a>':esc(p.imgc))+'</div>':'')+
    (LIVE?'<iframe class="map" loading="lazy" title="Map" src="https://www.google.com/maps?q='+encodeURIComponent(p.n+", "+p.a+", Waterford, Ireland")+'&output=embed"></iframe>':'')+
-   '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button><button class="btn ghost" id="sharep" type="button">Share</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">We\'ll be in touch to add your hours, photos and gigs.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-p" type="tel" placeholder="Phone (optional)" aria-label="Phone"><button class="btn" type="submit">Send</button><div class="msg" id="c-msg" role="status"></div></form>',p);
+   '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button><button class="btn ghost" id="sharep" type="button">Share</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">Tell us who you are and we\'ll contact you to confirm. Nothing changes on the listing until we\'ve checked with you.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><select id="c-r" required aria-label="Your role"><option value="">Your role at the pub</option><option>Owner</option><option>Manager</option><option>Staff</option><option>Promoter or band</option></select><input id="c-p" type="tel" required placeholder="Mobile number" aria-label="Mobile number"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-g" type="url" placeholder="The pub\'s Facebook page or website (optional)" aria-label="The pub\'s Facebook page or website"><input id="c-o" placeholder="Anything we should know? (optional)" aria-label="Note"><button class="btn" type="submit">Send for checking</button><div class="msg" id="c-msg" role="status"></div></form>',p);
   $("savep").onclick=function(){toggle("p|"+p.n);this.textContent=isSaved("p|"+p.n)?"Saved":"Save";render()};
   $("claimb").onclick=function(){$("claimf").hidden=false;$("c-n").focus()};
   $("sharep").onclick=function(){share(p.n+(p.a&&p.a!=="Waterford City"?", "+p.a:"")+" in Waterford: see what's on","/pub/"+slug(p.n))};
   if(ROUTED)try{history.replaceState(null,"","/pub/"+slug(p.n));document.title=p.n+", Waterford: what's on | WaterfordPubs.ie"}catch(e){}
-  $("claimf").onsubmit=function(e){e.preventDefault();send({type:"claim",pub:p.n,name:$("c-n").value,email:$("c-e").value,phone:$("c-p").value}).then(function(){$("c-msg").textContent="Thanks. We'll be in touch shortly."}).catch(function(){$("c-msg").textContent=LIVE?"Sorry, that didn't send. Please try again.":"Preview only, nothing was sent. Claims work on the live site."})};
+  $("claimf").onsubmit=function(e){e.preventDefault();send({type:"claim",pub:p.n,name:$("c-n").value,role:$("c-r").value,email:$("c-e").value,phone:$("c-p").value,page:$("c-g").value,note:$("c-o").value}).then(function(){$("c-msg").textContent="Thanks. We'll contact you to confirm before anything changes on the listing.";$("claimf").querySelector("button").disabled=true}).catch(function(){$("c-msg").textContent=LIVE?"Sorry, that didn't send. Please try again.":"Preview only, nothing was sent. Claims work on the live site."})};
 }
 function openSaved(){
   var ps=PUBS.filter(function(p){return isSaved("p|"+p.n)}),es=ALL.filter(function(e){return isSaved(eid(e))});

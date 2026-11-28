@@ -7,6 +7,7 @@
 
 const GROUP_NEWSLETTER = "205411280905831962"; // Waterford Pubs - Thursday newsletter
 const GROUP_ALERTS = "205411281527637588";     // Waterford Pubs - Gig alerts
+const GROUP_CLAIMS = "205421889117489005";     // Waterford Pubs - Claims pending (nothing changes until the owner approves)
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 const json = (ok, status = 200) =>
@@ -102,18 +103,29 @@ export async function onRequestPost({ request, env }) {
   }
 
   if (data.type === "claim") {
-    if (!env.WP) return json(false, 503);
+    // A claim never changes a listing. It is stored and passed to the site owner, who verifies it by hand.
     const email = clean(data.email, 200);
-    if (!EMAIL_RE.test(email)) return json(false, 400);
     const row = {
       pub: clean(data.pub, 80),
       name: clean(data.name, 80),
+      role: clean(data.role, 40),
       email,
       phone: clean(data.phone, 30),
+      page: clean(data.page, 300),
+      note: clean(data.note, 500),
       at: new Date().toISOString(),
+      status: "pending",
     };
-    await env.WP.put("claim:" + row.at + ":" + crypto.randomUUID().slice(0, 8), JSON.stringify(row));
-    return json(true);
+    if (!EMAIL_RE.test(email) || !row.pub || !row.name || row.phone.replace(/\D/g, "").length < 7) return json(false, 400);
+    let stored = false;
+    if (env.WP) {
+      await env.WP.put("claim:" + row.at + ":" + crypto.randomUUID().slice(0, 8), JSON.stringify(row));
+      stored = true;
+    }
+    const sent = await mailerlite(env, email, [GROUP_CLAIMS], {
+      name: row.name, phone: row.phone, claim_pub: row.pub, claim_role: row.role, claim_page: row.page, claim_note: row.note,
+    });
+    return stored || sent ? json(true) : json(false, 503);
   }
 
   return json(false, 400);

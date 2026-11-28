@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Waterford Pubs preview</title>
+<meta name="description" content="Find the right pub in Waterford City tonight: live music, the match, good food, pool, trad and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: a city guide with a point of view. Illustrated night-time quay as the hero with tonight's top pick inside it, then "perfect for" guides as illustrated cards, then time-based rails (tonight, weekend, big nights), neighbourhoods, and the full listings last. Colour comes from the illustrations; the page itself stays calm. */
+:root{
+  --bg:#f5f7fb; --card:#ffffff; --ink:#121a2b; --muted:#566078; --soft:#e6ebf5;
+  --night:#0b2147; --night2:#14387a; --night-ink:#f4f7fd; --amber:#1f6fe5; --amber-ink:#ffffff; --sky:#7db8ff; --link:#1557c0; --heart:#e5484d;
+  --shadow:0 2px 12px rgba(18,26,43,.08);
+  --display:"Bricolage Grotesque","Figtree",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:20px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0c1220; --card:#151d2e; --ink:#eef2fa; --muted:#a3aec4; --soft:#1f2a40;
+    --night:#0a1a38; --night2:#102a5c; --night-ink:#f4f7fd; --amber:#4d9bff; --amber-ink:#04142e; --sky:#8fc4ff; --link:#8fc0ff; --heart:#ff6b70;
+    --shadow:none; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0c1220; --card:#151d2e; --ink:#eef2fa; --muted:#a3aec4; --soft:#1f2a40;
+    --night:#0a1a38; --night2:#102a5c; --night-ink:#f4f7fd; --amber:#4d9bff; --amber-ink:#04142e; --sky:#8fc4ff; --link:#8fc0ff; --heart:#ff6b70;
+  --shadow:none; color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.5;padding-bottom:84px}
+a{color:var(--link)}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 16px}
+h1,h2,h3,h4{font-family:var(--display);margin:0;line-height:1.1;text-wrap:balance}
+h2{font-size:clamp(1.5rem,5vw,2.1rem);font-weight:800;letter-spacing:-.015em}
+.muted{color:var(--muted)}
+.lede{color:var(--muted);margin:4px 0 0;max-width:60ch}
+svg.art{display:block;width:100%;height:100%}
+
+.top{position:sticky;top:0;z-index:8;background:var(--night);color:var(--night-ink);box-shadow:0 2px 14px rgba(0,0,0,.25)}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.logo{font-family:var(--display);font-weight:800;font-size:1.5rem;color:var(--night-ink);text-decoration:none}
+.logo i{font-style:normal;color:var(--sky)}
+.top nav{margin-left:auto;display:flex;gap:2px;align-items:center}
+.top nav a{color:var(--night-ink);text-decoration:none;font-weight:600;font-size:.95rem;padding:8px 12px;border-radius:999px}
+.top nav a:hover{background:rgba(255,255,255,.14)}
+.savedb{margin-left:auto;background:rgba(255,255,255,.16);color:var(--night-ink);border-radius:999px;padding:8px 14px;font-weight:700;font-size:.9rem}
+.top nav + .savedb{margin-left:6px}
+
+.hero{position:relative;background:var(--night);color:var(--night-ink);overflow:hidden;border-radius:0 0 30px 30px}
+.sky{position:absolute;inset:0}
+.hero .wrap{position:relative;padding-top:22px;padding-bottom:26px}
+.eyebrow{font-weight:700;font-size:.92rem;letter-spacing:.02em;color:var(--sky)}
+.hero h1{font-size:clamp(2.3rem,10vw,4.2rem);font-weight:800;letter-spacing:-.03em;margin:6px 0 8px;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+.hero p{margin:0 0 16px;max-width:44ch;font-size:1.08rem;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.search{display:flex;background:#fff;border-radius:999px;padding:5px;max-width:540px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.search input{flex:1;min-width:0;font:inherit;border:0;background:transparent;color:#121a2b;padding:10px 16px;outline:none}
+.btn{background:var(--amber);color:var(--amber-ink);font-weight:700;border-radius:999px;padding:11px 20px;text-decoration:none;display:inline-block;text-align:center}
+.btn.ghost{background:var(--soft);color:var(--ink)}
+.btn.line{background:rgba(255,255,255,.16);color:var(--night-ink)}
+.toppick{margin-top:18px;background:rgba(8,21,48,.74);backdrop-filter:blur(8px);border-radius:22px;padding:14px;display:grid;grid-template-columns:92px 1fr;gap:14px;align-items:center;max-width:540px;text-decoration:none;color:var(--night-ink)}
+.toppick .th{border-radius:14px;overflow:hidden;aspect-ratio:1}
+.toppick small{font-weight:700;color:var(--sky);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}
+.toppick b{display:block;font-family:var(--display);font-size:1.2rem;line-height:1.15;margin:2px 0}
+.toppick span{font-size:.92rem;opacity:.9}
+
+section{padding:30px 0 6px;scroll-margin-top:64px}
+.head{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.seeall{font-weight:700;font-size:.92rem;color:var(--link);text-decoration:none}
+
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 16px 12px;margin:0 -16px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{scroll-snap-align:start;flex:0 0 auto}
+
+.guide{width:min(64vw,236px);background:var(--card);border-radius:var(--r);overflow:hidden;text-align:left;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .16s}
+.guide:hover{transform:translateY(-4px)}
+.guide .cv{aspect-ratio:5/3}
+.guide .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px}
+.guide b{font-family:var(--display);font-size:1.12rem;font-weight:800;color:var(--ink)}
+.guide span{font-size:.9rem;color:var(--muted);line-height:1.35}
+.guide em{font-style:normal;font-size:.8rem;font-weight:700;color:var(--link);margin-top:4px}
+.guide[aria-pressed="true"]{outline:3px solid var(--amber)}
+@media(min-width:840px){#tiles{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible}#tiles .guide{width:auto}}
+
+#pick{padding-top:14px}
+.answer{background:var(--card);border-radius:26px;overflow:hidden;box-shadow:var(--shadow)}
+.answer .banner{position:relative;height:120px}
+.answer .banner .cap{position:absolute;left:18px;bottom:12px;right:18px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.answer .banner h2{color:#fff}
+.answer .in{padding:16px 18px 20px}
+.sub{font-family:var(--body);font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:18px 0 10px}
+.where{display:grid;gap:10px}
+@media(min-width:760px){.where{grid-template-columns:1fr 1fr}}
+.spot{position:relative;background:var(--bg);border-radius:16px;padding:14px 48px 14px 14px;display:flex;flex-direction:column;gap:5px;text-align:left;width:100%}
+.spot:hover{background:var(--soft)}
+.spot b{font-family:var(--display);font-size:1.06rem}
+.why{font-size:.9rem;color:var(--muted)}
+.now{align-self:flex-start;background:var(--amber);color:var(--amber-ink);font-size:.76rem;font-weight:700;padding:3px 10px;border-radius:999px}
+
+.heart{position:absolute;right:8px;top:8px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--card);box-shadow:var(--shadow)}
+.heart svg{width:20px;height:20px;fill:none;stroke:var(--muted);stroke-width:2}
+.heart[aria-pressed="true"] svg{fill:var(--heart);stroke:var(--heart)}
+
+.bigev{position:relative;width:min(78vw,300px);background:var(--card);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.bigev .cv{aspect-ratio:16/9;position:relative}
+.bigev .when{position:absolute;left:10px;top:10px;background:rgba(0,0,0,.55);color:#fff;font-weight:700;font-size:.8rem;padding:4px 10px;border-radius:999px}
+.bigev .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:3px;flex:1}
+.bigev h4{font-family:var(--body);font-size:1.06rem;font-weight:700;line-height:1.25}
+.acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
+.act{font-size:.88rem;font-weight:700;color:var(--link);text-decoration:none}
+
+.plan-b{background:linear-gradient(120deg,var(--night),var(--night2));color:var(--night-ink);border-radius:26px;padding:22px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.plan-b h3{font-size:1.4rem;font-weight:800}
+.plan-b p{margin:4px 0 0;opacity:.9;max-width:46ch}
+.stops{display:grid;gap:10px}
+.stop{display:grid;grid-template-columns:64px 1fr;gap:12px;background:var(--bg);border-radius:16px;padding:12px;align-items:center}
+.stop .t{font-family:var(--display);font-weight:800;text-align:center;background:var(--soft);border-radius:12px;padding:10px 4px;font-size:.95rem}
+
+.hoods{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.hoods{grid-template-columns:repeat(3,1fr)}}
+.hood{background:var(--card);border-radius:var(--r);padding:16px;text-align:left;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:4px;min-height:112px}
+.hood:hover{background:var(--soft)}
+.hood b{font-family:var(--display);font-size:1.1rem}
+.hood span{font-size:.88rem;color:var(--muted);line-height:1.35}
+.hood em{font-style:normal;font-weight:700;font-size:.82rem;color:var(--link);margin-top:auto}
+
+.blues{background:linear-gradient(130deg,#0b2147,#1f6fe5);color:#fff;border-radius:26px;padding:22px;display:grid;grid-template-columns:92px 1fr;gap:18px;align-items:start}
+.blues h2{color:#fff}.blues p{margin:6px 0 10px;max-width:56ch}
+.blues .crest svg{width:92px;height:92px;display:block}
+.blues .btn{background:#fff;color:#0b2147}.blues .btn.line{background:rgba(255,255,255,.18);color:#fff}
+.bfx{display:grid;gap:8px;margin-bottom:6px}
+.bfx div{background:rgba(255,255,255,.14);border-radius:12px;padding:10px 12px;font-weight:600}
+.bfx small{display:block;font-weight:500;opacity:.9}
+@media(max-width:520px){.blues{grid-template-columns:1fr}.blues .crest svg{width:64px;height:64px}}
+.adslot{border-radius:22px;background:var(--soft);padding:18px 20px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.eg{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+
+.strip{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.dayb{flex:0 0 58px;background:var(--card);border-radius:16px;padding:9px 0 8px;text-align:center;box-shadow:var(--shadow)}
+.dayb small{display:block;font-size:.72rem;font-weight:700;color:var(--muted)}
+.dayb b{display:block;font-family:var(--display);font-size:1.1rem}
+.dayb em{display:block;font-style:normal;font-size:.7rem;font-weight:700;color:var(--link);min-height:1em}
+.dayb[aria-pressed="true"]{background:var(--night);color:var(--night-ink)}
+.dayb[aria-pressed="true"] small,.dayb[aria-pressed="true"] em{color:var(--night-ink)}
+.dayb.wide{flex-basis:auto;padding:9px 16px;display:grid;place-items:center;font-weight:700;font-size:.9rem}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:8px 0 6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{white-space:nowrap;background:var(--card);padding:8px 14px;border-radius:999px;font-weight:600;font-size:.9rem;box-shadow:var(--shadow)}
+.chip[aria-pressed="true"]{background:var(--night);color:var(--night-ink)}
+
+.list{display:grid;gap:10px;margin-top:8px}
+@media(min-width:780px){.list{grid-template-columns:1fr 1fr}}
+.ev{position:relative;display:grid;grid-template-columns:64px 1fr;gap:14px;background:var(--card);border-radius:var(--r);padding:12px 46px 12px 12px;box-shadow:var(--shadow)}
+.answer .ev,.sheet-body .ev{background:var(--bg);box-shadow:none}
+.date{border-radius:14px;text-align:center;padding:8px 4px;display:flex;flex-direction:column;justify-content:center;color:#fff;align-self:start}
+.date .dw,.date .mo{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.92}
+.date .dn{font-family:var(--display);font-size:1.45rem;font-weight:800;line-height:1.1}
+.ev h4{font-family:var(--body);font-size:1.05rem;font-weight:700;line-height:1.25}
+.at{color:var(--muted);font-size:.93rem;margin-top:2px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin-top:8px}
+.pill{font-size:.78rem;font-weight:700;padding:3px 10px;border-radius:999px;background:var(--soft)}
+.pill.t{background:var(--night);color:var(--night-ink)}
+.pill.free{background:#cdeed3;color:#0b3d17}
+.pill.wk{background:transparent;color:var(--muted);padding-left:0;font-weight:600}
+.empty{background:var(--card);border-radius:var(--r);padding:18px;color:var(--muted);box-shadow:var(--shadow)}
+
+.fx{display:grid;gap:8px}
+@media(min-width:780px){.fx{grid-template-columns:1fr 1fr}}
+.match{background:var(--card);border-radius:14px;padding:12px 14px;display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;box-shadow:var(--shadow)}
+.answer .match{background:var(--bg);box-shadow:none}
+.match .kt{font-weight:700;font-size:.9rem}
+.match .kt small{display:block;color:var(--muted);font-size:.74rem}
+.fine{font-size:.82rem;color:var(--muted)}
+
+.psearch{display:flex;background:var(--card);border-radius:999px;padding:4px 6px 4px 16px;align-items:center;gap:8px;margin-bottom:6px;max-width:520px;box-shadow:var(--shadow)}
+.psearch input{background:transparent;padding:10px 0;border:0;font:inherit;color:var(--ink);width:100%;outline:none}
+.psearch span{font-size:.82rem;color:var(--muted);white-space:nowrap;padding-right:10px}
+.pubs{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));margin-top:8px}
+.pub{position:relative;background:var(--card);border-radius:var(--r);overflow:hidden;text-align:left;display:flex;flex-direction:column;width:100%;box-shadow:var(--shadow);transition:transform .16s}
+.pub:hover{transform:translateY(-3px)}
+.pub .cv{height:84px}
+.pub .tx{padding:12px 14px 14px;display:flex;flex-direction:column;gap:5px;flex:1}
+.pub h4{font-size:1.08rem}
+.pub .st{font-size:.88rem;color:var(--muted)}
+.pub p{margin:0;font-size:.94rem}
+.more{font-size:.86rem;font-weight:700;color:var(--link);margin-top:auto;padding-top:4px}
+.pub.feat{background:var(--night);color:var(--night-ink)}
+.pub.feat .st,.pub.feat .more{color:var(--sky)}
+.showall{margin-top:14px}
+.lite{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(160px,1fr))}
+.lite button{background:var(--card);border-radius:14px;padding:11px 14px;text-align:left;font-weight:600;font-size:.92rem;box-shadow:var(--shadow)}
+.lite button small{display:block;font-weight:500;color:var(--muted);font-size:.76rem}
+
+dialog{border:0;border-radius:26px;background:var(--card);color:var(--ink);padding:0;width:min(580px,calc(100vw - 20px));max-height:88vh}
+dialog::backdrop{background:rgba(6,16,14,.62)}
+.sheet-top{position:relative;height:130px}
+.sheet-top .cap{position:absolute;left:20px;right:70px;bottom:12px;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.55)}
+.sheet-top h3{font-size:1.5rem;font-weight:800}
+.sheet-body{padding:16px 20px 22px;display:grid;gap:14px}
+.sheet-body h5{margin:0 0 6px;font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.facts{margin:0;padding-left:18px}
+.close{position:absolute;right:12px;top:12px;background:rgba(0,0,0,.45);color:#fff;border-radius:999px;padding:6px 14px;font-weight:700}
+.map{border:0;width:100%;height:220px;border-radius:16px}
+.claim{display:grid;gap:8px;background:var(--bg);border-radius:16px;padding:14px}
+
+.two{display:grid;gap:14px}
+@media(min-width:840px){.two{grid-template-columns:1fr 1fr}}
+.panel{background:var(--card);border-radius:26px;padding:22px;display:grid;gap:12px;align-content:start;box-shadow:var(--shadow)}
+.panel.dark{background:linear-gradient(140deg,var(--night),var(--night2));color:var(--night-ink)}
+label{font-size:.84rem;font-weight:600;color:var(--muted);display:grid;gap:5px}
+.panel.dark label,.panel.dark .fine{color:var(--night-ink);opacity:.88}
+.panel input,.panel select,.claim input,.inl input{font:inherit;color:var(--ink);background:var(--bg);border:0;border-radius:12px;padding:12px 14px;width:100%}
+.claim input[type=email],.claim input[type=tel],.claim input:not([type]){background:var(--card)}
+.f2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hp{position:absolute;left:-9999px}
+.msg{font-size:.92rem;font-weight:600;min-height:1.3em}
+.inl{display:flex;gap:8px;flex-wrap:wrap}
+.inl input{flex:1;min-width:200px}
+
+.plans{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(225px,1fr))}
+.plan{background:var(--card);border-radius:24px;padding:22px;box-shadow:var(--shadow)}
+.plan.star{background:var(--night);color:var(--night-ink)}
+.plan.star .muted{color:var(--sky)}
+.plan h4{font-size:1.1rem}
+.price{font-family:var(--display);font-size:1.9rem;font-weight:800;margin:8px 0 2px}
+.price small{font-family:var(--body);font-size:.88rem;font-weight:600}
+.plan ul{margin:10px 0 0;padding-left:18px;font-size:.95rem}
+
+footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:9;background:var(--card);display:flex;justify-content:space-around;padding:8px 6px calc(8px + env(safe-area-inset-bottom));box-shadow:0 -2px 14px rgba(22,35,29,.1)}
+.tabs a{flex:1 1 auto;text-align:center;color:var(--ink);text-decoration:none;font-size:.8rem;font-weight:700;padding:11px 3px;border-radius:12px;white-space:nowrap}
+@media(max-width:380px){.tabs a{font-size:.72rem;padding:11px 1px}}
+@media(min-width:840px){.tabs{display:none}body{padding-bottom:0}.savedb{margin-left:6px}}
+@media(max-width:839px){.top nav{display:none}.top{position:static;box-shadow:none}.top .wrap .savedb{margin-left:auto}}
+.brand{display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.subb{background:var(--amber);color:var(--amber-ink);font-weight:700;font-size:.98rem;text-decoration:none;padding:6px 18px;border-radius:999px}
+.totop{position:fixed;right:18px;bottom:22px;z-index:9;width:48px;height:48px;border-radius:50%;background:var(--amber);color:var(--amber-ink);display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.35);opacity:0;pointer-events:none;transition:opacity .2s}
+.totop.on{opacity:1;pointer-events:auto}
+.totop svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:839px){.totop{bottom:calc(86px + env(safe-area-inset-bottom));right:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.guide:hover,.pub:hover{transform:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <div class="brand"><a class="logo" href="#top">Waterford<i>Pubs</i>.ie</a><a class="subb" href="#subscribe">Subscribe</a></div>
+  <nav aria-label="Main"><a href="#tonight">Tonight</a><a href="#whats-on">What's on</a><a href="#blues">Sport</a><a href="#hoods">Areas</a><a href="#pubs">Pubs</a><a href="#advertise">Advertise</a></nav>
+  <button class="savedb" id="savedb" type="button">Saved</button>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="sky" id="sky"></div><div class="wrap">
+  <div class="eyebrow" id="hi">Waterford City</div>
+  <h1>Where are we going tonight?</h1>
+  <p>Tell us what you're in the mood for and we'll point you to the right pub. Simple as that.</p>
+  <form class="search" id="sf"><input id="q" type="search" placeholder="Search a pub, band or street" aria-label="Search"><button class="btn" type="submit">Search</button></form>
+  <div id="toppick"></div>
+</div></div>
+
+<section id="guides"><div class="wrap">
+  <div class="head"><div><h2>What are you in the mood for?</h2><p class="lede">Pick one and we'll do the thinking.</p></div></div>
+  <div class="rail" id="tiles" role="group" aria-label="Pick what you fancy"></div>
+</div></section>
+
+<section id="pick" hidden><div class="wrap"><div class="answer" id="answer"></div></div></section>
+
+<section id="tonight"><div class="wrap">
+  <div class="head"><div><h2 id="tn-h">On tonight</h2><p class="lede" id="tn-date"></p></div><a class="seeall" href="#whats-on">See the full fortnight</a></div>
+  <div class="rail" id="rail"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="plan-b"><div><h3>Can't decide? Let us plan it.</h3><p>One tap gives you three stops: somewhere to eat, something to see, somewhere to finish.</p></div><button class="btn" id="planb" type="button">Plan my night</button></div>
+</div></section>
+
+<section id="weekend"><div class="wrap">
+  <div class="head"><div><h2 id="we-h">This weekend</h2><p class="lede">The best of Friday to Sunday.</p></div></div>
+  <div class="rail" id="werail"></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="adslot"><div><span class="eg">Advertising · example slot</span><div><b>Your business here.</b> One local partner, shown on every page.</div></div><a class="btn ghost" href="#advertise">How it works</a></div>
+</div></section>
+
+<section id="hoods"><div class="wrap">
+  <div class="head"><div><h2>Pick your patch</h2><p class="lede">Every part of town has its own kind of night.</p></div></div>
+  <div class="hoods" id="hoodlist"></div>
+</div></section>
+
+<section id="bignights"><div class="wrap">
+  <div class="head"><div><h2>Big nights worth booking</h2><p class="lede">Ticketed shows coming up. These sell out, so don't hang about.</p></div></div>
+  <div class="rail" id="bigrail"></div>
+</div></section>
+
+<section><div class="wrap">
+  <form class="panel dark" id="nl"><span id="subscribe" style="position:relative;top:-80px"></span>
+    <h2>Get the weekend in your inbox</h2>
+    <span>Every Thursday: who's playing, what's on and where the match is. Free, and short.</span>
+    <div class="inl"><input id="n-e" type="email" required placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Sign me up</button></div>
+    <span class="fine">One email a week from WaterfordPubs.ie. Unsubscribe any time.</span>
+    <div class="msg" id="n-msg" role="status"></div>
+  </form>
+</div></section>
+
+<section id="blues"><div class="wrap">
+  <div class="blues">
+    <div class="crest" aria-hidden="true"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="56" fill="#fff"/><circle cx="60" cy="60" r="48" fill="#1f6fe5"/><path d="M60 26l9 6 11-1 3 11 9 6-5 10 5 10-9 6-3 11-11-1-9 6-9-6-11 1-3-11-9-6 5-10-5-10 9-6 3-11 11 1z" fill="#fff"/><polygon points="60,44 73,53 68,69 52,69 47,53" fill="#0b2147"/></svg></div>
+    <div class="btx"><span class="eg" style="color:var(--sky)">Up the Blues</span><h2>Waterford FC</h2><p id="blues-line">Home games at the RSC on the Cork Road.</p><div id="blues-fx"></div>
+    <div class="row"><a class="btn" href="https://waterfordfc.ie/" target="_blank" rel="noopener">Tickets and club news</a><button class="btn line" id="blues-pubs" type="button">Where to watch away days</button></div></div>
+  </div>
+</div></section>
+
+<section id="screens"><div class="wrap">
+  <div class="head"><div><h2>Matches coming up</h2><p class="lede">Ring ahead if it's a big one. The good seats go early.</p></div></div>
+  <div class="fx" id="fx"></div>
+</div></section>
+
+<section id="whats-on"><div class="wrap">
+  <div class="head"><div><h2>Everything that's on</h2><p class="lede" id="count"></p></div></div>
+  <div class="strip" id="strip" role="group" aria-label="Pick a day"></div>
+  <div class="chips" id="cats" role="group" aria-label="Type of event"></div>
+  <div class="list" id="list"></div>
+  <div class="list" id="runs" style="margin-top:10px"></div>
+</div></section>
+
+<section id="pubs"><div class="wrap">
+  <div class="head"><div><h2>All the pubs</h2><p class="lede">Every pub we know of in the city. Tap the heart to save your favourites.</p></div><a class="seeall" target="_blank" rel="noopener" href="https://www.google.com/maps/search/pubs+in+Waterford+City,+Ireland">Open the map</a></div>
+  <label class="psearch"><input id="pq" type="search" placeholder="Find a pub by name or street" aria-label="Find a pub"><span id="pcount"></span></label>
+  <div class="chips" id="areas" role="group" aria-label="Area"></div>
+  <div class="chips" id="feats" role="group" aria-label="Pub features"></div>
+  <div class="pubs" id="publist"></div>
+  <button class="btn ghost showall" id="showall" type="button"></button>
+  <h3 class="sub" id="litehead">More pubs, details coming</h3>
+  <div class="lite" id="litelist"></div>
+</div></section>
+
+<section id="add"><div class="wrap">
+  <form class="panel" id="gig">
+    <h2>Got a gig on? Tell the town.</h2>
+    <span class="muted">Run a pub or play in a band? List your night free. It goes live straight away.</span>
+    <label>What's on<input id="g-t" required maxlength="120" placeholder="Band, session or event name"></label>
+    <label>Where<select id="g-v"></select></label>
+    <div class="f2"><label>Date<input id="g-d" type="date" required></label><label>Start time<input id="g-h" type="time"></label></div>
+    <label>Link to the post or tickets (optional)<input id="g-l" type="url" placeholder="https://"></label>
+    <input class="hp" id="g-x" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn" type="submit">Add my gig</button>
+    <div class="msg" id="g-msg" role="status"></div>
+  </form>
+</div></section>
+
+<section id="advertise"><div class="wrap">
+  <div class="head"><div><h2>Advertise with us</h2><p class="lede">Example launch prices. Paid spots are always labelled, and every pub is listed free.</p></div></div>
+  <div class="plans">
+    <div class="plan"><h4>Listed</h4><div class="price">Free</div><span class="muted">Every pub, always</span><ul><li>Your own pub page</li><li>Gigs listed automatically</li><li>Claim it to add hours and photos</li></ul></div>
+    <div class="plan star"><h4>Featured pub</h4><div class="price">€39 <small>a month</small></div><span class="muted">Limited to 6 pubs</span><ul><li>Shown first in the guides you fit</li><li>Photos, menu and booking button</li><li>Mention in the Thursday email</li></ul></div>
+    <div class="plan"><h4>Guide sponsor</h4><div class="price">€99 <small>a month</small></div><span class="muted">One per guide</span><ul><li>"Live music, with thanks to you"</li><li>Your name on that guide all month</li><li>Ideal for drinks brands and taxis</li></ul></div>
+    <div class="plan"><h4>Founding partner</h4><div class="price">€1,900 <small>a year</small></div><span class="muted">One local partner</span><ul><li>Your name on every page</li><li>Sponsor of every Thursday email</li><li>Monthly visitor report</li></ul></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">WaterfordPubs.ie is an independent guide. This is a preview: listings come from public sources and can change, so check with the venue before you head out. Prices, featured spots and advertising shown are examples. Please drink responsibly.</div></footer>
+
+<nav class="tabs" aria-label="Sections"><a href="#tonight">Tonight</a><a href="#whats-on">What's on</a><a href="#blues">Sport</a><a href="#hoods">Areas</a><a href="#pubs">Pubs</a><a href="#advertise">Advertise</a></nav>
+<button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<dialog id="sheet" aria-labelledby="sh-name"></dialog>
+
+<script>
+var DW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+var LIVE=/waterfordpubs\.ie$/.test(location.hostname);
+function $(i){return document.getElementById(i)}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function dt(s){var p=s.split("-");return new Date(+p[0],p[1]-1,+p[2])}
+function add(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function url(u){return /^https?:\/\//.test(u||"")?esc(u):"#whats-on"}
+
+/* Illustrations: small flat scenes, one per mood. */
+var COL={music:"#e8604c",sport:"#2f7fb8",food:"#e39a18",pool:"#2c8f62",trad:"#1d7f72",quiz:"#7559c4",late:"#34337f",quiet:"#9a5a36",show:"#8a2f5a",fest:"#1f3f73"};
+var ART={
+ music:'<polygon points="30,0 70,0 110,120 10,120" fill="#fff" opacity=".12"/><polygon points="130,0 170,0 195,120 95,120" fill="#fff" opacity=".12"/><ellipse cx="100" cy="82" rx="26" ry="20" fill="#3b1f14"/><ellipse cx="100" cy="60" rx="18" ry="14" fill="#3b1f14"/><circle cx="100" cy="76" r="7" fill="#f6c453"/><rect x="96" y="8" width="8" height="48" rx="2" fill="#f6c453"/><rect x="92" y="4" width="16" height="10" rx="3" fill="#3b1f14"/><circle cx="42" cy="42" r="6" fill="#fff"/><rect x="46" y="18" width="3" height="26" fill="#fff"/><circle cx="160" cy="58" r="6" fill="#fff"/><rect x="164" y="34" width="3" height="26" fill="#fff"/>',
+ sport:'<rect x="40" y="16" width="120" height="70" rx="8" fill="#0f2233"/><rect x="48" y="24" width="104" height="54" rx="3" fill="#3aa65a"/><line x1="100" y1="24" x2="100" y2="78" stroke="#fff" stroke-width="2"/><circle cx="100" cy="51" r="12" fill="none" stroke="#fff" stroke-width="2"/><rect x="90" y="86" width="20" height="10" fill="#0f2233"/><rect x="70" y="96" width="60" height="6" rx="3" fill="#0f2233"/><rect x="14" y="70" width="18" height="34" rx="3" fill="#f6c453"/><rect x="14" y="66" width="18" height="8" rx="3" fill="#fff"/><rect x="168" y="70" width="18" height="34" rx="3" fill="#f6c453"/><rect x="168" y="66" width="18" height="8" rx="3" fill="#fff"/>',
+ food:'<circle cx="100" cy="64" r="42" fill="#fff"/><circle cx="100" cy="64" r="30" fill="#fbe7b8"/><circle cx="90" cy="58" r="10" fill="#c8553d"/><circle cx="110" cy="70" r="9" fill="#5b8c3a"/><circle cx="108" cy="52" r="6" fill="#f6c453"/><rect x="36" y="30" width="5" height="70" rx="2" fill="#fff"/><rect x="30" y="30" width="3" height="22" fill="#fff"/><rect x="44" y="30" width="3" height="22" fill="#fff"/><rect x="160" y="30" width="6" height="70" rx="3" fill="#fff"/><path d="M160 30c10 6 10 26 0 34z" fill="#fff"/>',
+ pool:'<rect x="18" y="22" width="164" height="80" rx="12" fill="#5a3a22"/><rect x="28" y="32" width="144" height="60" rx="6" fill="#1f6f4a"/><circle cx="28" cy="32" r="6" fill="#111"/><circle cx="172" cy="32" r="6" fill="#111"/><circle cx="28" cy="92" r="6" fill="#111"/><circle cx="172" cy="92" r="6" fill="#111"/><circle cx="100" cy="32" r="5" fill="#111"/><circle cx="100" cy="92" r="5" fill="#111"/><circle cx="120" cy="62" r="7" fill="#f6c453"/><circle cx="134" cy="54" r="7" fill="#d9442f"/><circle cx="134" cy="70" r="7" fill="#111"/><circle cx="66" cy="62" r="7" fill="#fff"/><line x1="8" y1="100" x2="58" y2="66" stroke="#f3dcae" stroke-width="3" stroke-linecap="round"/>',
+ trad:'<circle cx="92" cy="80" r="22" fill="#7a3f1d"/><circle cx="92" cy="54" r="16" fill="#7a3f1d"/><rect x="88" y="6" width="8" height="42" rx="2" fill="#2b1509"/><rect x="84" y="2" width="16" height="9" rx="3" fill="#2b1509"/><line x1="92" y1="14" x2="92" y2="92" stroke="#f3dcae" stroke-width="1.5"/><rect x="84" y="84" width="16" height="4" fill="#2b1509"/><line x1="130" y1="16" x2="60" y2="108" stroke="#f3dcae" stroke-width="3" stroke-linecap="round"/><circle cx="150" cy="70" r="6" fill="#fff"/><rect x="154" y="46" width="3" height="26" fill="#fff"/><circle cx="36" cy="50" r="6" fill="#fff"/><rect x="40" y="26" width="3" height="26" fill="#fff"/>',
+ quiz:'<rect x="24" y="20" width="92" height="60" rx="14" fill="#fff"/><polygon points="44,80 44,98 62,80" fill="#fff"/><text x="70" y="66" font-family="Georgia,serif" font-size="46" font-weight="700" text-anchor="middle" fill="#7559c4">?</text><rect x="110" y="48" width="70" height="46" rx="12" fill="#f6c453"/><polygon points="160,94 160,108 146,94" fill="#f6c453"/><circle cx="130" cy="71" r="4" fill="#3b2a00"/><circle cx="145" cy="71" r="4" fill="#3b2a00"/><circle cx="160" cy="71" r="4" fill="#3b2a00"/>',
+ late:'<circle cx="160" cy="26" r="14" fill="#f6c453"/><circle cx="154" cy="22" r="12" fill="#34337f"/><circle cx="30" cy="20" r="2" fill="#fff"/><circle cx="64" cy="34" r="2" fill="#fff"/><circle cx="120" cy="16" r="2" fill="#fff"/><line x1="96" y1="0" x2="96" y2="30" stroke="#cfd3ff" stroke-width="2"/><circle cx="96" cy="52" r="22" fill="#cfd3ff"/><path d="M74 52h44M96 30v44M80 38c10 8 22 8 32 0M80 66c10-8 22-8 32 0" stroke="#34337f" stroke-width="2" fill="none"/><rect x="0" y="92" width="200" height="28" fill="#1b1a4d"/><rect x="14" y="76" width="22" height="44" fill="#1b1a4d"/><rect x="150" y="70" width="30" height="50" fill="#1b1a4d"/><rect x="20" y="84" width="5" height="6" fill="#f6c453"/><rect x="158" y="80" width="5" height="6" fill="#f6c453"/><rect x="168" y="92" width="5" height="6" fill="#f6c453"/>',
+ quiet:'<rect x="24" y="24" width="84" height="84" rx="6" fill="#4a2a17"/><path d="M38 108V64a28 28 0 0 1 56 0v44z" fill="#1c0f08"/><path d="M66 104c-14 0-18-12-10-22 2 6 6 6 6 0 0-8 6-12 8-18 8 8 14 18 10 28-2 8-8 12-14 12z" fill="#f6a23a"/><path d="M66 104c-6 0-9-6-5-12 2 3 4 3 4 0 3 2 7 6 5 10-1 2-2 2-4 2z" fill="#ffe08a"/><rect x="18" y="16" width="96" height="10" rx="3" fill="#6b3d22"/><rect x="134" y="52" width="36" height="52" rx="5" fill="#2b1509"/><rect x="134" y="46" width="36" height="12" rx="5" fill="#fff6e0"/><path d="M170 62h8a8 8 0 0 1 0 22h-8" fill="none" stroke="#fff6e0" stroke-width="4"/>',
+ show:'<rect x="0" y="0" width="200" height="14" fill="#5c1c3a"/><path d="M0 0h54c0 50-18 90-54 120z" fill="#b83a5e"/><path d="M200 0h-54c0 50 18 90 54 120z" fill="#b83a5e"/><ellipse cx="100" cy="104" rx="60" ry="10" fill="#fff" opacity=".2"/><polygon points="100,34 107,54 128,54 111,66 117,86 100,74 83,86 89,66 72,54 93,54" fill="#f6c453"/>',
+ fest:'<circle cx="64" cy="58" r="34" fill="none" stroke="#f6c453" stroke-width="3"/><path d="M64 24v68M30 58h68M40 34l48 48M88 34 40 82" stroke="#f6c453" stroke-width="2"/><circle cx="64" cy="24" r="5" fill="#e8604c"/><circle cx="98" cy="58" r="5" fill="#7fd8b6"/><circle cx="64" cy="92" r="5" fill="#e8604c"/><circle cx="30" cy="58" r="5" fill="#7fd8b6"/><path d="M52 112 64 58l12 54z" fill="#f6c453" opacity=".5"/><polygon points="120,112 150,62 180,112" fill="#e8604c"/><polygon points="140,112 150,86 160,112" fill="#1f3f73"/><path d="M0 12q50 22 100 0t100 0" fill="none" stroke="#fff" stroke-width="1.5"/><circle cx="25" cy="21" r="3" fill="#f6c453"/><circle cx="50" cy="23" r="3" fill="#e8604c"/><circle cx="75" cy="19" r="3" fill="#7fd8b6"/><circle cx="125" cy="6" r="3" fill="#f6c453"/><circle cx="150" cy="5" r="3" fill="#e8604c"/><circle cx="175" cy="8" r="3" fill="#7fd8b6"/>'
+};
+var HUE=[0,-22,24,-40];
+function art(k,i){k=ART[k]?k:"fest";return '<svg class="art" style="filter:hue-rotate('+HUE[(i||0)%4]+'deg)" viewBox="0 0 200 120" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="200" height="120" fill="'+COL[k]+'"/>'+ART[k]+'</svg>'}
+var CATART={"Live music":"music","Trad":"trad","DJ":"late","Quiz":"quiz","Comedy":"show","Theatre":"show","Festival":"fest","Family":"fest","Talks":"quiz","Workshops":"quiz","Sport":"sport"};
+function ek(e){return CATART[e.c]||"fest"}
+function pk(p){var f=p.f;return f.indexOf("Trad")>=0?"trad":f.indexOf("Live music")>=0?"music":f.indexOf("Sport on TV")>=0?"sport":f.indexOf("Food")>=0?"food":f.indexOf("Pool & games")>=0?"pool":(f.indexOf("Late bar")>=0||f.indexOf("Nightclub")>=0)?"late":f.indexOf("Quiz")>=0?"quiz":"quiet"}
+
+var WANT=[
+ {k:"music",l:"Live music",s:"Bands, singers and a bit of a buzz",v:"Grab a spot near the front. These are the places with someone playing.",cats:["Live music","Trad","DJ"],any:["Live music","Trad"]},
+ {k:"sport",l:"Watch the match",s:"Big screens and a proper atmosphere",v:"Screens you can actually see, and people who care about the result.",any:["Sport on TV"],fx:1},
+ {k:"food",l:"Good food",s:"From pub grub to a proper dinner",v:"Places where the kitchen is as good a reason to go as the bar.",any:["Food"]},
+ {k:"pool",l:"Pool and a match",s:"A few frames with the game on",v:"Rack them up. These have a table, and the first two have the match on as well.",all:["Pool & games","Sport on TV"],any:["Pool & games"],fx:1},
+ {k:"trad",l:"Trad session",s:"Fiddles, pints and a sing-song",v:"Pull up a stool. No ticket needed, just turn up and listen.",cats:["Trad"],any:["Trad"]},
+ {k:"quiz",l:"Quiz or karaoke",s:"Something to get stuck into",v:"For when you'd rather be doing something than just sitting there.",cats:["Quiz"],any:["Quiz","Karaoke"]},
+ {k:"late",l:"A late one",s:"Late bars, DJs and dancing",v:"For when nobody wants to go home yet.",cats:["DJ"],any:["Late bar","Nightclub"]},
+ {k:"quiet",l:"A quiet pint",s:"Snugs, open fires, old-school bars",v:"Old wood, a fire if you're lucky, and room to hear each other talk.",any:["Historic","Open fire"]}
+];
+var HOODS={"John Street":"The busy end of town. Late bars, sports bars and the Apple Market.","Viking Triangle":"Cocktails, rooftops and live music beside Reginald's Tower.","The Quay":"Hotel bars and old favourites along the river.","Ballybricken":"Proper locals up on the Hill, with sport and weekend bands.","City centre":"Historic pubs, craft beer and quiet snugs.","Dunmore Road":"Food-led locals out the road, handy for a midweek quiz.","Suburbs":"Neighbourhood pubs where everybody knows everybody.","Ferrybank":"Across the bridge, on the north side of the river.","Nearby":"A short spin outside the city."};
+
+var REAL=new Date(),now=new Date(REAL.getTime()-5*3600e3),today=iso(now),pick="2w",cat="Everything",feat="All",area="All",q="",pq="",showAll=false,want=null;
+var DAY=REAL.getHours()>=5&&REAL.getHours()<17,TN=DAY?"Today":"Tonight";
+var ALL=[],RUNS=[],PUBS=[],FX=[],BLUES={},SAVED=[];
+try{SAVED=JSON.parse(localStorage.getItem("wp_saved")||"[]")}catch(e){SAVED=[]}
+function isSaved(id){return SAVED.indexOf(id)>=0}
+function toggle(id){var i=SAVED.indexOf(id);if(i>=0)SAVED.splice(i,1);else SAVED.push(id);try{localStorage.setItem("wp_saved",JSON.stringify(SAVED))}catch(e){}savedCount()}
+function savedCount(){var t="Saved"+(SAVED.length?" ("+SAVED.length+")":"");$("savedb").textContent=t}
+function eid(e){return "e|"+e.t+"|"+e.v+"|"+e.s}
+function heart(id,label){return '<button class="heart" data-h="'+esc(id)+'" aria-pressed="'+isSaved(id)+'" aria-label="Save '+esc(label)+'"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z"/></svg></button>'}
+function wire(root){
+  Array.prototype.forEach.call(root.querySelectorAll("[data-h]"),function(b){b.onclick=function(ev){ev.stopPropagation();ev.preventDefault();toggle(b.dataset.h);b.setAttribute("aria-pressed",isSaved(b.dataset.h))}});
+  Array.prototype.forEach.call(root.querySelectorAll("[data-n]"),function(b){b.onclick=function(){openPub(b.dataset.n)}});
+}
+
+function cal(e){var a=e.s.replace(/-/g,""),b=iso(add(dt(e.s),1)).replace(/-/g,"");return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(e.t)+"&dates="+a+"/"+b+"&location="+encodeURIComponent(e.v+", Waterford")}
+function maps(n){return "https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(n+", Waterford, Ireland")}
+function weekend(){var wd=now.getDay(),on=wd===5||wd===6||wd===0,st=on?now:add(now,5-wd),en=wd===0?now:on?add(now,7-wd):add(st,2);return [iso(st),iso(en)]}
+function inPick(e){if(pick==="all")return true;if(pick==="2w")return e.s<=iso(add(now,13));if(pick==="we"){var w=weekend();return e.s>=w[0]&&e.s<=w[1]}return e.s===pick}
+function hit(e){var h=(e.t+" "+e.v+" "+e.c+" "+(e.d||"")).toLowerCase();if(q&&h.indexOf(q)<0)return false;if(cat==="Free")return !!e.free;return cat==="Everything"||e.c===cat}
+function chips(el,list,cur,set){el.innerHTML=list.map(function(x){return '<button class="chip" aria-pressed="'+(x===cur)+'">'+esc(x)+'</button>'}).join("");Array.prototype.forEach.call(el.children,function(b,i){b.onclick=function(){set(list[i]);render()}})}
+function dayLabel(s){if(s===today)return TN;if(s===iso(add(now,1)))return "Tomorrow";var d=dt(s);return DW[d.getDay()]+" "+d.getDate()+" "+MO[d.getMonth()]}
+function card(e,range){var d=dt(e.s);
+  return '<article class="ev"><div class="date" style="background:'+COL[ek(e)]+'"><span class="dw">'+(e.s===today&&!e.e?"Today":DW[d.getDay()])+'</span><span class="dn">'+d.getDate()+'</span><span class="mo">'+MO[d.getMonth()]+'</span></div><div><h4>'+esc(e.t)+'</h4><div class="at">'+esc(e.v)+(e.d?' · '+esc(e.d):'')+'</div><div class="row"><span class="pill t">'+esc(range||e.time||"Time to be confirmed")+'</span><span class="pill">'+esc(e.c)+'</span>'+(e.free?'<span class="pill free">Free</span>':'')+(e.weekly?'<span class="pill wk">Every week, worth a quick check</span>':'')+'</div><div class="acts"><a class="act" href="'+url(e.src)+'" target="_blank" rel="noopener">'+(e.tix?"Tickets":"More info")+'</a><a class="act" href="'+maps(e.v)+'" target="_blank" rel="noopener">Directions</a><a class="act" href="'+cal(e)+'" target="_blank" rel="noopener">Add to calendar</a></div></div>'+heart(eid(e),e.t)+'</article>'}
+function bigev(e,i){return '<article class="bigev"><div class="cv">'+art(ek(e),i)+'<span class="when">'+esc(dayLabel(e.s))+(e.time?' · '+esc(e.time):'')+'</span>'+heart(eid(e),e.t)+'</div><div class="tx"><h4>'+esc(e.t)+'</h4><div class="at">'+esc(e.v)+'</div><div class="row"><span class="pill">'+esc(e.c)+'</span>'+(e.free?'<span class="pill free">Free</span>':'')+(e.weekly?'<span class="pill wk">Every week</span>':'')+'</div><div class="acts"><a class="act" href="'+url(e.src)+'" target="_blank" rel="noopener">'+(e.tix?"Tickets":"More info")+'</a><a class="act" href="'+maps(e.v)+'" target="_blank" rel="noopener">Directions</a></div></div></article>'}
+function fxRow(f){var d=dt(f.s);return '<div class="match"'+(/Waterford/.test(f.t)?' style="outline:2px solid var(--amber)"':'')+'><div class="kt">'+esc(f.time)+'<small>'+(f.s===today?"Today":DW[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()])+'</small></div><div><b>'+esc(f.t)+'</b><div class="fine">'+esc(f.comp)+'</div></div></div>'}
+function has(p,list){return list.some(function(x){return p.f.indexOf(x)>=0})}
+function matches(w){var best=w.all?PUBS.filter(function(p){return w.all.every(function(x){return p.f.indexOf(x)>=0})}):[];var rest=PUBS.filter(function(p){return has(p,w.any)&&best.indexOf(p)<0});return {best:best,all:best.concat(rest)}}
+
+function answer(){
+  var sec=$("pick");if(!want){sec.hidden=true;return}
+  var w=want,wk=iso(add(now,6)),m=matches(w),best=m.best,pubs=m.all.slice();
+  var evs=w.cats?ALL.filter(function(e){return w.cats.indexOf(e.c)>=0&&e.s<=wk}):[];
+  var tonightAt={};ALL.forEach(function(e){if(e.s===today&&!tonightAt[e.v])tonightAt[e.v]=e});
+  pubs.sort(function(a,b){var x=(best.indexOf(b)>=0?2:0)+(tonightAt[b.n]?1:0),y=(best.indexOf(a)>=0?2:0)+(tonightAt[a.n]?1:0);return x-y});
+  var h='<div class="banner">'+art(w.k)+'<div class="cap"><h2>'+esc(w.l)+'</h2></div></div><div class="in"><div class="head" style="margin-bottom:0"><p class="lede" style="margin:0">'+esc(w.v)+'</p><button class="btn ghost" id="clear" type="button">Pick again</button></div>';
+  if(w.fx){var f=FX.slice(0,4);h+='<h3 class="sub">Next matches</h3>'+(f.length?'<div class="fx">'+f.map(fxRow).join("")+'</div>':'<div class="fine">No fixtures loaded right now.</div>')}
+  if(w.cats){h+='<h3 class="sub">On this week</h3>'+(evs.length?'<div class="list">'+evs.slice(0,6).map(function(e){return card(e)}).join("")+'</div>':'<div class="fine">Nothing listed this week yet. The pubs below are your best bet.</div>')}
+  h+='<h3 class="sub">'+(w.all?"Your best bets":"Where to go")+' ('+pubs.length+')</h3><div class="where">'+pubs.map(function(p){var t=tonightAt[p.n],both=best.indexOf(p)>=0;
+    return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(t?'<span class="now">On tonight: '+esc(t.t)+(t.time?', '+esc(t.time):'')+'</span>':'')+'<b>'+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(w.all?(both?"Pool table and the match on":"Pool table, ask about the match"):p.f.slice(0,4).join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>';
+  if(!pubs.length)h+='<div class="fine">We haven\'t confirmed any yet. Know one? Add it below.</div>';
+  $("answer").innerHTML=h+'</div>';sec.hidden=false;
+  $("clear").onclick=function(){want=null;tiles();answer();location.hash="guides"};
+  wire($("answer"));
+}
+function tiles(){
+  $("tiles").innerHTML=WANT.map(function(w){var n=PUBS.length?matches(w).all.length:0;return '<button class="guide" data-k="'+w.k+'" aria-pressed="'+(want===w)+'"><span class="cv">'+art(w.k)+'</span><span class="tx"><b>'+esc(w.l)+'</b><span>'+esc(w.s)+'</span>'+(n?'<em>'+n+(n===1?' place':' places')+'</em>':'')+'</span></button>'}).join("");
+  Array.prototype.forEach.call($("tiles").children,function(b,i){b.onclick=function(){want=WANT[i];tiles();answer();$("pick").scrollIntoView({behavior:"smooth",block:"start"})}});
+}
+function topPick(){
+  var tn=ALL.filter(function(e){return e.s===today}),e=tn.filter(function(x){return x.tix})[0]||tn.filter(function(x){return !x.weekly})[0]||tn[0]||ALL[0];
+  if(!e){$("toppick").innerHTML="";return}
+  $("toppick").innerHTML='<a class="toppick" href="'+url(e.src)+'" target="_blank" rel="noopener"><span class="th">'+art(ek(e))+'</span><span><small>'+(e.s===today?TN+"'s pick":"Next up")+'</small><b>'+esc(e.t)+'</b><span>'+esc(e.v)+(e.time?' · '+esc(e.time):'')+(e.s!==today?' · '+esc(dayLabel(e.s)):'')+'</span></span></a>';
+}
+
+function render(){
+  var tn=ALL.filter(function(e){return e.s===today});
+  $("tn-h").textContent=DAY?"On today and tonight":"On tonight";
+  $("rail").innerHTML=tn.map(bigev).join("")||'<div class="empty">Nothing listed for '+TN.toLowerCase()+' yet. Have a look at the weekend below.</div>';
+  $("tn-date").textContent=DL[now.getDay()]+" "+now.getDate()+" "+MO[now.getMonth()]+(tn.length?". "+tn.length+" things on.":"");
+  var w=weekend(),we=ALL.filter(function(e){return e.s>=w[0]&&e.s<=w[1]&&e.s!==today});
+  $("werail").innerHTML=we.map(bigev).join("")||'<div class="empty">The weekend line-up lands here as pubs announce it.</div>';
+  $("we-h").textContent=(now.getDay()===0?"Next up":"This weekend");
+  var big=ALL.filter(function(e){return e.tix&&e.s>today}).slice(0,10);
+  $("bigrail").innerHTML=big.map(bigev).join("")||'<div class="empty">No ticketed shows listed right now.</div>';
+  $("runs").innerHTML=RUNS.map(function(e){var a=dt(e.s),b=dt(e.e);return card(e,a.getDate()+" "+MO[a.getMonth()]+" to "+b.getDate()+" "+MO[b.getMonth()]+(e.time?", "+e.time:""))}).join("");
+
+  var cnt={};ALL.forEach(function(e){cnt[e.s]=(cnt[e.s]||0)+1});
+  var s='<button class="dayb wide" data-p="2w" aria-pressed="'+(pick==="2w")+'">All</button><button class="dayb wide" data-p="we" aria-pressed="'+(pick==="we")+'">Weekend</button>';
+  for(var i=0;i<14;i++){var d=add(now,i),k=iso(d);s+='<button class="dayb" data-p="'+k+'" aria-pressed="'+(pick===k)+'" aria-label="'+DL[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()]+'"><small>'+(i===0?"Today":DW[d.getDay()])+'</small><b>'+d.getDate()+'</b><em>'+(cnt[k]?cnt[k]+" on":"")+'</em></button>'}
+  s+='<button class="dayb wide" data-p="all" aria-pressed="'+(pick==="all")+'">Later</button>';
+  $("strip").innerHTML=s;Array.prototype.forEach.call($("strip").children,function(b){b.onclick=function(){pick=b.dataset.p;render()}});
+  var cats=["Everything","Free"];ALL.forEach(function(e){if(cats.indexOf(e.c)<0)cats.push(e.c)});
+  chips($("cats"),cats,cat,function(v){cat=v});
+  var list=ALL.filter(function(e){return inPick(e)&&hit(e)});
+  $("list").innerHTML=list.map(function(e){return card(e)}).join("")||'<div class="empty">Nothing listed for that yet. Try another day.</div>';
+  $("count").textContent=list.length+" listed. Pick a day or a type to narrow it down.";
+  $("fx").innerHTML=FX.map(fxRow).join("")||'<div class="empty">No fixtures loaded.</div>';
+
+  var bf=(BLUES.fixtures||[]).filter(function(f){return f.s>=today}).slice(0,4);
+  $("blues-line").textContent=BLUES.note||"Home games at the RSC on the Cork Road.";
+  $("blues-fx").innerHTML=bf.length?'<div class="bfx">'+bf.map(function(f){var d=dt(f.s);return '<div>'+esc(f.t)+'<small>'+DW[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()]+(f.time?' · '+esc(f.time):'')+(f.venue?' · '+esc(f.venue):'')+(f.comp?' · '+esc(f.comp):'')+'</small></div>'}).join("")+'</div>':"";
+  var hc={};PUBS.forEach(function(p){hc[p.ar]=(hc[p.ar]||0)+1});
+  $("hoodlist").innerHTML=Object.keys(HOODS).filter(function(k){return hc[k]}).map(function(k){return '<button class="hood" data-a="'+esc(k)+'"><b>'+esc(k)+'</b><span>'+esc(HOODS[k])+'</span><em>'+hc[k]+(hc[k]===1?' pub':' pubs')+'</em></button>'}).join("");
+  Array.prototype.forEach.call($("hoodlist").children,function(b){b.onclick=function(){area=b.dataset.a;feat="All";showAll=true;render();location.hash="pubs"}});
+
+  var ars=["All"],fs=["All"];PUBS.forEach(function(p){if(p.ar!=="City"&&ars.indexOf(p.ar)<0)ars.push(p.ar);p.f.forEach(function(x){if(fs.indexOf(x)<0)fs.push(x)})});
+  chips($("areas"),ars,area,function(v){area=v;showAll=true});chips($("feats"),fs,feat,function(v){feat=v;showAll=true});
+  var qq=pq||q;
+  var pubs=PUBS.filter(function(p){if(qq&&(p.n+" "+p.a+" "+p.ar+" "+p.d+" "+p.f.join(" ")).toLowerCase().indexOf(qq)<0)return false;return (area==="All"||p.ar===area)&&(feat==="All"||p.f.indexOf(feat)>=0)});
+  var full=pubs.filter(function(p){return !p.lite}),lite=pubs.filter(function(p){return p.lite});
+  var total=full.length,plain=area==="All"&&feat==="All"&&!qq,cut=(showAll||qq)?full:full.slice(0,11);
+  var html=plain?'<button class="pub feat" data-n="__feat"><span class="tx"><span class="st">Featured · example spot</span><h4>Your pub here</h4><p>Be the first pub people see, with photos, your menu and a booking button.</p><span class="more">See how it works</span></span></button>':"";
+  html+=cut.map(function(p){return '<div class="pub" role="button" tabindex="0" data-n="'+esc(p.n)+'"><span class="cv">'+art(pk(p),PUBS.indexOf(p))+'</span><span class="tx"><h4>'+esc(p.n)+'</h4><span class="st">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><p>'+esc(p.d)+'</p><span class="row">'+p.f.slice(0,4).map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</span><span class="more">See this pub</span></span>'+heart("p|"+p.n,p.n)+'</div>'}).join("");
+  $("publist").innerHTML=html||(lite.length?"":'<div class="empty">No pubs match that. Try a different word.</div>');
+  $("litelist").innerHTML=lite.map(function(p){return '<button data-n="'+esc(p.n)+'">'+esc(p.n)+'<small>'+esc(p.f.length?p.f.join(" · "):(p.ar==="City"?"Waterford City":p.ar))+'</small></button>'}).join("");
+  $("litehead").style.display=lite.length?"":"none";
+  $("pcount").textContent=pubs.length+" pubs";
+  $("showall").style.display=total>cut.length?"":"none";$("showall").textContent="Show all "+total+" pubs";
+  wire(document.querySelector("main"));
+  tiles();topPick();answer();
+}
+function sheet(k,cap,body){var sh=$("sheet");sh.innerHTML='<div class="sheet-top">'+art(k)+'<button class="close" id="sh-x">Close</button><div class="cap">'+cap+'</div></div><div class="sheet-body">'+body+'</div>';if(sh.showModal){if(!sh.open)sh.showModal()}else sh.setAttribute("open","");$("sh-x").onclick=function(){sh.close()};wire(sh)}
+function openPub(n){
+  if(n==="__feat"){if($("sheet").open)$("sheet").close();location.hash="advertise";return}
+  var p=PUBS.filter(function(x){return x.n===n})[0];if(!p)return;
+  var up=ALL.filter(function(e){return e.v.indexOf(p.n)===0}).slice(0,6);
+  var good=WANT.filter(function(w){return (w.all&&w.all.every(function(x){return p.f.indexOf(x)>=0}))||(!w.all&&has(p,w.any))}).map(function(w){return w.l.toLowerCase()});
+  sheet(pk(p),'<h3 id="sh-name">'+esc(p.n)+'</h3><div>'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</div>',
+   (good.length?'<div><h5>Perfect for</h5>'+esc(good.join(", "))+'</div>':'')+
+   (p.f.length?'<div class="row" style="margin-top:0">'+p.f.map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</div>':'')+
+   '<div><h5>Good to know</h5>'+(p.facts.length?'<ul class="facts">'+p.facts.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>':'<span class="muted">We\'re still gathering the details for this pub.</span>')+'</div>'+
+   '<div><h5>Coming up here</h5>'+(up.length?'<ul class="facts">'+up.map(function(e){return '<li>'+esc(dayLabel(e.s))+': '+esc(e.t)+(e.time?', '+esc(e.time):'')+'</li>'}).join("")+'</ul>':'<span class="muted">Nothing listed yet.</span>')+'</div>'+
+   '<div><h5>Opening hours</h5>'+(p.hours?esc(p.hours):'<span class="muted">Not confirmed yet.</span>')+'</div>'+
+   (LIVE?'<iframe class="map" loading="lazy" title="Map" src="https://www.google.com/maps?q='+encodeURIComponent(p.n+", "+p.a+", Waterford, Ireland")+'&output=embed"></iframe>':'')+
+   '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">We\'ll be in touch to add your hours, photos and gigs.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-p" type="tel" placeholder="Phone (optional)" aria-label="Phone"><button class="btn" type="submit">Send</button><div class="msg" id="c-msg" role="status"></div></form>');
+  $("savep").onclick=function(){toggle("p|"+p.n);this.textContent=isSaved("p|"+p.n)?"Saved":"Save";render()};
+  $("claimb").onclick=function(){$("claimf").hidden=false;$("c-n").focus()};
+  $("claimf").onsubmit=function(e){e.preventDefault();send({type:"claim",pub:p.n,name:$("c-n").value,email:$("c-e").value,phone:$("c-p").value}).then(function(){$("c-msg").textContent="Thanks. We'll be in touch shortly."}).catch(function(){$("c-msg").textContent=LIVE?"Sorry, that didn't send. Please try again.":"Preview only, nothing was sent. Claims work on the live site."})};
+}
+function openSaved(){
+  var ps=PUBS.filter(function(p){return isSaved("p|"+p.n)}),es=ALL.filter(function(e){return isSaved(eid(e))});
+  sheet("quiet",'<h3 id="sh-name">Your saved list</h3><div>Kept on this phone, just for you.</div>',
+   (!ps.length&&!es.length?'<span class="muted">Nothing saved yet. Tap the heart on any pub or gig and it lands here.</span>':'')+
+   (es.length?'<div><h5>Gigs and events</h5><div class="list" style="grid-template-columns:1fr">'+es.map(function(e){return card(e)}).join("")+'</div></div>':'')+
+   (ps.length?'<div><h5>Pubs</h5><div class="where" style="grid-template-columns:1fr">'+ps.map(function(p){return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'"><b>'+esc(p.n)+'</b><span class="why">'+esc(p.a)+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div></div>':'')+
+   (ps.length?'<form class="claim" id="alertf"><b>Never miss a gig at your pubs</b><span class="fine">We\'ll email you when '+(ps.length===1?esc(ps[0].n)+' announces':'any of your '+ps.length+' saved pubs announce')+' something new. No other emails unless you ask.</span><input id="a-e" type="email" required placeholder="you@example.com" aria-label="Email address"><label style="display:flex;gap:8px;align-items:center;font-weight:500"><input id="a-n" type="checkbox" style="width:auto"> Also send me the Thursday round-up</label><button class="btn" type="submit">Email me about these pubs</button><div class="msg" id="a-msg" role="status"></div></form>':'<span class="fine">Save a pub and you can get an email whenever it announces a gig.</span>'));
+  if($("alertf"))$("alertf").onsubmit=function(e){e.preventDefault();send({type:"alerts",email:$("a-e").value,pubs:ps.map(function(p){return p.n}),newsletter:$("a-n").checked}).then(function(){$("a-msg").textContent="Done. We'll email you when there's news."}).catch(function(){$("a-msg").textContent=LIVE?"Sorry, that didn't save. Please try again.":"Preview only, nothing was saved. Alerts switch on when the site is live."})};
+}
+function planNight(){
+  var tn=ALL.filter(function(e){return e.s===today&&["Live music","Trad","DJ","Comedy","Quiz"].indexOf(e.c)>=0});
+  var eat=PUBS.filter(function(p){return p.f.indexOf("Food")>=0&&!p.lite}),late=PUBS.filter(function(p){return p.f.indexOf("Late bar")>=0||p.f.indexOf("Nightclub")>=0});
+  function r(a){return a[Math.floor(Math.random()*a.length)]}
+  var e=r(eat),ev=tn.length?r(tn):null,mu=ev?null:r(PUBS.filter(function(p){return p.f.indexOf("Live music")>=0})),l=r(late.filter(function(p){return !e||p.n!==e.n}));
+  var stops=[];
+  if(e)stops.push(["7pm","Start with a bite",e.n,e.a+". "+e.d,e.n]);
+  if(ev)stops.push([ev.time||"9pm","Then catch this",ev.t,"At "+ev.v+".",ev.v]);else if(mu)stops.push(["9pm","Then some music",mu.n,mu.a+". "+mu.d,mu.n]);
+  if(l)stops.push(["Late","Finish up here",l.n,l.a+". "+l.d,l.n]);
+  sheet("late",'<h3 id="sh-name">Your night, sorted</h3><div>'+esc(DL[now.getDay()])+' in Waterford</div>',
+   '<div class="stops">'+stops.map(function(s){return '<div class="stop"><div class="t">'+esc(s[0])+'</div><div><div class="fine">'+esc(s[1])+'</div><b>'+esc(s[2])+'</b><div class="why">'+esc(s[3])+'</div><div class="acts"><a class="act" href="'+maps(s[4])+'" target="_blank" rel="noopener">Directions</a></div></div></div>'}).join("")+'</div><div class="row"><button class="btn" id="again" type="button">Try another</button></div><span class="fine">Times are a suggestion. Check the venue before you head out.</span>');
+  $("again").onclick=planNight;
+}
+$("sheet").addEventListener("click",function(e){if(e.target===this)this.close()});
+$("showall").onclick=function(){showAll=true;render()};
+$("totop").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};window.addEventListener("scroll",function(){$("totop").classList.toggle("on",window.scrollY>500)},{passive:true});
+$("planb").onclick=planNight;$("blues-pubs").onclick=function(){want=WANT[1];tiles();answer();$("pick").scrollIntoView({behavior:"smooth",block:"start"})};$("savedb").onclick=openSaved;
+document.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target.getAttribute&&e.target.getAttribute("role")==="button"&&e.target.dataset.n){e.preventDefault();openPub(e.target.dataset.n)}});
+$("q").addEventListener("input",function(e){q=e.target.value.trim().toLowerCase();if(q)pick="all";render()});
+$("pq").addEventListener("input",function(e){pq=e.target.value.trim().toLowerCase();render()});
+$("sf").addEventListener("submit",function(e){e.preventDefault();var hasEv=q&&ALL.some(function(x){return hit(x)});location.hash=hasEv?"whats-on":"pubs"});
+
+function send(body){return fetch("api/submit.php",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+$("gig").addEventListener("submit",function(e){e.preventDefault();
+  var ev={t:$("g-t").value.trim(),v:$("g-v").value,s:$("g-d").value,time:$("g-h").value,c:"Live music",src:$("g-l").value};if(!ev.t||!ev.s)return;
+  function done(m){ALL.push(ev);ALL.sort(function(a,b){return a.s<b.s?-1:a.s>b.s?1:0});pick="all";cat="Everything";render();$("g-msg").textContent=m;e.target.reset()}
+  send({type:"gig",hp:$("g-x").value,gig:ev}).then(function(){done("Thanks. Your gig is live.")}).catch(function(){done(LIVE?"Sorry, that didn't save. Please try again.":"Added to this preview only. On the live site it saves for everyone.")})});
+$("nl").addEventListener("submit",function(e){e.preventDefault();
+  send({type:"newsletter",email:$("n-e").value}).then(function(){$("n-msg").textContent="You're in. See you Thursday.";e.target.reset()}).catch(function(){$("n-msg").textContent=LIVE?"Sorry, that didn't save. Please try again.":"Preview only, nothing was saved. Sign-ups work on the live site."})});
+
+/* Hero scene: the quay at night, drawn in code. */
+(function(){
+  var W=1200,H=420,s='<svg class="art" viewBox="0 0 '+W+' '+H+'" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#07122b"/><stop offset=".7" stop-color="#10306a"/><stop offset="1" stop-color="#1d4f9c"/></linearGradient></defs><rect width="'+W+'" height="'+H+'" fill="url(#sk)"/>';
+  var seed=7;function rnd(){seed=(seed*9301+49297)%233280;return seed/233280}
+  for(var i=0;i<60;i++)s+='<circle cx="'+Math.round(rnd()*W)+'" cy="'+Math.round(rnd()*170)+'" r="'+(rnd()*1.4+.4).toFixed(1)+'" fill="#fff" opacity="'+(rnd()*.6+.2).toFixed(2)+'"/>';
+  s+='<circle cx="1010" cy="78" r="34" fill="#e8f1ff" opacity=".95"/><circle cx="996" cy="68" r="30" fill="#0a1c44"/>';
+  var x=560,cols=["#0a1a36","#0d2244","#08152c","#102a52"];
+  while(x<W+40){var w=46+Math.round(rnd()*50),h=70+Math.round(rnd()*120),y=H-64-h;s+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+(h+2)+'" fill="'+cols[Math.floor(rnd()*4)]+'"/>';
+    if(rnd()>.5)s+='<polygon points="'+x+','+y+' '+(x+w/2)+','+(y-18)+' '+(x+w)+','+y+'" fill="#071226"/>';
+    for(var wy=y+14;wy<H-84;wy+=24)for(var wx=x+8;wx<x+w-12;wx+=18)if(rnd()>.42)s+='<rect x="'+wx+'" y="'+wy+'" width="9" height="12" rx="1" fill="#ffefc4" opacity="'+(rnd()*.5+.5).toFixed(2)+'"/>';
+    s+='<rect x="'+(x+6)+'" y="'+(H-86)+'" width="'+(w-12)+'" height="22" rx="2" fill="#8fc4ff" opacity=".9"/>';x+=w+3}
+  s+='<rect x="430" y="'+(H-214)+'" width="96" height="152" fill="#0b1e40"/><polygon points="424,'+(H-214)+' 478,'+(H-262)+' 532,'+(H-214)+'" fill="#071226"/><rect x="470" y="'+(H-180)+'" width="12" height="18" rx="6" fill="#ffefc4"/><rect x="448" y="'+(H-130)+'" width="10" height="16" rx="5" fill="#ffefc4" opacity=".7"/><rect x="496" y="'+(H-130)+'" width="10" height="16" rx="5" fill="#ffefc4" opacity=".7"/>';
+  s+='<path d="M560 '+(H-150)+'q160 46 320 0t320 0" fill="none" stroke="#cfe3ff" stroke-width="1.5" opacity=".7"/>';
+  for(var lx=580;lx<W;lx+=40)s+='<circle cx="'+lx+'" cy="'+(H-150+Math.round(Math.abs(Math.sin((lx-560)/320*Math.PI))*22))+'" r="4" fill="'+["#ffffff","#4d9bff","#bfe0ff"][(lx/40)%3|0]+'"/>';
+  s+='<rect x="0" y="'+(H-64)+'" width="'+W+'" height="64" fill="#0a1f45"/>';
+  for(var r=0;r<26;r++)s+='<rect x="'+Math.round(540+rnd()*640)+'" y="'+Math.round(H-58+rnd()*46)+'" width="'+Math.round(14+rnd()*30)+'" height="2" fill="#9cc7ff" opacity="'+(rnd()*.35+.1).toFixed(2)+'"/>';
+  s+='<rect width="'+W+'" height="'+H+'" fill="#07122b" opacity=".22"/></svg>';
+  $("sky").innerHTML=s;
+})();
+
+function get(f){return fetch(f).then(function(r){if(!r.ok)throw 0;return r.json()})}
+var hr=REAL.getHours();$("hi").textContent=(hr<5?"Still out?":hr<12?"Good morning":hr<18?"Good afternoon":"Good evening")+" · "+DL[now.getDay()]+" in Waterford City";
+tiles();savedCount();
+Promise.all([get("data/events.json"),get("data/pubs.json"),get("data/sport.json"),get("data/user-events.json").catch(function(){return {events:[]}})]).then(function(r){
+  var E=r[0].events.concat((r[3].events||[]));
+  ALL=E.filter(function(e){return !e.e&&e.s>=today});
+  for(var i=0;i<14;i++){(function(d){r[0].weekly.forEach(function(w){if(w.wd===d.getDay())ALL.push({t:w.t,v:w.v,s:iso(d),time:w.time,c:w.c,d:w.d,src:w.src,weekly:1})})})(add(now,i))}
+  ALL.sort(function(a,b){return a.s<b.s?-1:a.s>b.s?1:0});
+  RUNS=E.filter(function(e){return e.e&&e.e>=today});
+  PUBS=r[1].pubs;FX=r[2].fixtures.filter(function(f){return f.s>=today});BLUES=r[2].blues||{};
+  $("g-v").innerHTML=PUBS.map(function(p){return '<option>'+esc(p.n)+'</option>'}).join("")+'<option>Somewhere else</option>';
+  render();
+  var ld=document.createElement("script");ld.type="application/ld+json";
+  ld.textContent=JSON.stringify(E.filter(function(e){return (e.e||e.s)>=today}).slice(0,40).map(function(e){return {"@context":"https://schema.org","@type":"Event",name:e.t,startDate:e.s,endDate:e.e||e.s,eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",location:{"@type":"Place",name:e.v,address:{"@type":"PostalAddress",addressLocality:"Waterford",addressCountry:"IE"}},url:/^https?:/.test(e.src||"")?e.src:undefined}}));
+  document.head.appendChild(ld);
+}).catch(function(){$("list").innerHTML='<div class="empty">Listings could not load. Please refresh.</div>'});
+</script>
+</body>
+</html>

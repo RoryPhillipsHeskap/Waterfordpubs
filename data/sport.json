@@ -1,0 +1,93 @@
+{
+"updated": "2026-11-28",
+"fixtures": [
+{
+"s": "2026-11-28",
+"time": "3pm",
+"t": "Leeds United v Coventry City",
+"comp": "Premier League"
+},
+{
+"s": "2026-11-28",
+"time": "3pm",
+"t": "Manchester United v Brentford",
+"comp": "Premier League"
+},
+{
+"s": "2026-11-28",
+"time": "4:40pm",
+"t": "England v New Zealand",
+"comp": "Nations Championship third-place play-off"
+},
+{
+"s": "2026-11-28",
+"time": "5:30pm",
+"t": "Ipswich Town v Aston Villa",
+"comp": "Premier League"
+},
+{
+"s": "2026-11-29",
+"time": "12pm",
+"t": "Everton v Liverpool",
+"comp": "Premier League"
+},
+{
+"s": "2026-11-29",
+"time": "2:05pm",
+"t": "Sunderland v Tottenham Hotspur",
+"comp": "Premier League"
+},
+{
+"s": "2026-11-29",
+"time": "4:30pm",
+"t": "Arsenal v Manchester City",
+"comp": "Premier League"
+},
+{
+"s": "2026-11-29",
+"time": "4:40pm",
+"t": "France v South Africa",
+"comp": "Nations Championship Grand Final"
+},
+{
+"s": "2026-12-02",
+"time": "7:30pm",
+"t": "Liverpool v Sunderland",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-02",
+"time": "7:30pm",
+"t": "Manchester City v Leeds United",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-02",
+"time": "8:15pm",
+"t": "Brentford v Arsenal",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-02",
+"time": "8:15pm",
+"t": "Newcastle United v Manchester United",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-03",
+"time": "8pm",
+"t": "Tottenham Hotspur v Fulham",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-04",
+"time": "7:45pm",
+"t": "Ospreys v Leinster",
+"comp": "United Rugby Championship"
+}
+],
+"blues": {
+"note": "The 2026 season is over. The 2027 League of Ireland fixtures are due out before Christmas and every Blues game will be listed here. Home games are at the RSC on the Cork Road, and 2027 season tickets are on early-bird prices until 31 December.",
+"fixtures": []
+}
+}

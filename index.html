@@ -132,6 +132,12 @@ button.act{background:none;border:0;padding:0;font-family:inherit;cursor:pointer
 .fopt small{display:block;font-weight:500;color:var(--muted);font-size:.8rem;margin-top:2px}
 .fopt[aria-pressed="true"]{background:var(--night);color:var(--night-ink)}
 .fopt[aria-pressed="true"] small{color:var(--sky)}
+.fresh{display:inline-flex;align-items:center;gap:7px;margin:12px 0 0 14px;font-size:.84rem;font-weight:600;color:#d6e6ff;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.fresh::before{content:"";width:8px;height:8px;border-radius:50%;background:#4ade80;box-shadow:0 0 0 3px rgba(74,222,128,.25)}
+@media(max-width:560px){.fresh{display:flex;margin:10px 0 0}}
+.a2hs{display:flex;align-items:center;gap:12px;background:var(--card);border-radius:20px;padding:14px 16px;margin-top:14px;box-shadow:var(--shadow)}
+.a2hs img{border-radius:12px;flex:none}.a2hs div{flex:1;display:flex;flex-direction:column;font-size:.9rem;color:var(--muted)}.a2hs b{color:var(--ink);font-size:1rem}
+.pub.isfeat{outline:2px solid var(--amber)}.ftag{align-self:flex-start;background:var(--amber);color:var(--amber-ink);font-size:.72rem;font-weight:700;padding:2px 9px;border-radius:999px;margin-bottom:4px}
 .fsteps{display:flex;gap:6px}.fsteps i{flex:1;height:4px;border-radius:4px;background:var(--soft)}.fsteps i.on{background:var(--amber)}
 .explore{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}.explore a{color:inherit;font-weight:600}
 
@@ -292,6 +298,7 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
   <div class="strip days" id="days" role="group" aria-label="Pick a day"></div>
   <form class="search" id="sf"><input id="q" type="search" placeholder="Search a pub, band or street" aria-label="Search"><button class="btn" type="submit">Search</button></form>
   <button class="herolink" id="findb2" type="button">Not sure? Answer 3 quick questions</button>
+  <div class="fresh" id="fresh" hidden></div>
   <div id="toppick"></div>
 </div></div>
 
@@ -395,6 +402,17 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
     <div class="plan"><h4>Founding partner</h4><div class="price">€1,900 <small>a year</small></div><span class="muted">One local partner</span><ul><li>Your name on every page</li><li>Sponsor of every Thursday email</li><li>Monthly visitor report</li></ul></div>
   </div>
 </div></section>
+
+<section><div class="wrap">
+  <form class="panel dark" id="nl2">
+    <h2>Never miss a good night</h2>
+    <span>Your night out, sorted. One short email every Thursday with the weekend's music, sport and what's on.</span>
+    <div class="inl"><input id="n2-e" type="email" required placeholder="you@example.com" aria-label="Email address"><button class="btn" type="submit">Sign me up</button></div>
+    <span class="fine">Free. Unsubscribe any time. <a href="privacy.html" style="color:inherit">Privacy</a></span>
+    <div class="msg" id="n2-msg" role="status"></div>
+  </form>
+  <div class="a2hs" id="a2hs" hidden><img src="/icons/icon-192.png" alt="" width="44" height="44"><div><b>Keep it handy</b><span id="a2hs-t">Add WaterfordPubs to your home screen and it opens like an app.</span></div><button class="btn" id="a2hs-b" type="button" hidden>Add</button></div>
+</div></section>
 </main>
 
 <footer><div class="wrap"><div class="fmark"><img src="/icons/icon-192.png" alt="" width="36" height="36">WaterfordPubs.ie</div>WaterfordPubs.ie is an independent guide. Listings come from public sources and can change, so check with the venue before you head out. Prices, featured spots and advertising shown are examples. Please drink responsibly. <a href="privacy.html" style="color:inherit">Privacy</a><nav class="explore" aria-label="Explore"><a href="tonight">Tonight</a><a href="tomorrow">Tomorrow</a><a href="this-weekend">This weekend</a><a href="live-music">Live music</a><a href="trad-sessions">Trad sessions</a><a href="watch-the-match">Watch the match</a><a href="pub-food">Pub food</a><a href="pool-tables">Pool tables</a><a href="pub-quiz">Quiz and karaoke</a><a href="late-bars">Late bars</a><a href="quiet-pint">Quiet pint</a></nav></div></footer>
@@ -472,6 +490,7 @@ function weekend(){var wd=now.getDay(),on=wd===5||wd===6||wd===0,st=on?now:add(n
 function inPick(e){if(pick==="all")return true;if(pick==="2w")return e.s<=iso(add(now,13));if(pick==="we"){var w=weekend();return e.s>=w[0]&&e.s<=w[1]}return e.s===pick}
 function hit(e){var h=(e.t+" "+e.v+" "+e.c+" "+(e.d||"")).toLowerCase();if(q&&h.indexOf(q)<0)return false;if(cat==="Free")return !!e.free;return cat==="Everything"||e.c===cat}
 function chips(el,list,cur,set){el.innerHTML=list.map(function(x){return '<button class="chip" aria-pressed="'+(x===cur)+'">'+esc(x)+'</button>'}).join("");Array.prototype.forEach.call(el.children,function(b,i){b.onclick=function(){set(list[i]);render()}})}
+function niceDate(s){var d=dt(s);return s===iso(REAL)?"today":s===iso(add(REAL,-1))?"yesterday":d.getDate()+" "+MO[d.getMonth()]}
 function selDay(){return sel===today?TN.toLowerCase():sel===iso(add(now,1))?"tomorrow":"on "+DL[dt(sel).getDay()]}
 function onSel(){return sel===today?"On "+TN.toLowerCase():sel===iso(add(now,1))?"On tomorrow":"On "+dayLabel(sel)}
 function days(){var h="";for(var i=0;i<7;i++){var d=add(now,i),k=iso(d);h+='<button class="chip" data-d="'+k+'" aria-pressed="'+(sel===k)+'">'+(i===0?TN:i===1?"Tomorrow":DW[d.getDay()]+" "+d.getDate())+'</button>'}
@@ -490,12 +509,12 @@ function answer(){
   var w=want,wk=iso(add(dt(sel),6)),m=matches(w),best=m.best,pubs=m.all.slice();
   var evs=w.cats?ALL.filter(function(e){return w.cats.indexOf(e.c)>=0&&e.s>=sel&&e.s<=wk}):[];
   var tonightAt={};ALL.forEach(function(e){if(e.s===sel&&!tonightAt[e.v])tonightAt[e.v]=e});
-  pubs.sort(function(a,b){var x=(best.indexOf(b)>=0?2:0)+(tonightAt[b.n]?1:0),y=(best.indexOf(a)>=0?2:0)+(tonightAt[a.n]?1:0);return x-y});
+  pubs.sort(function(a,b){var x=(b.featured?4:0)+(best.indexOf(b)>=0?2:0)+(tonightAt[b.n]?1:0),y=(a.featured?4:0)+(best.indexOf(a)>=0?2:0)+(tonightAt[a.n]?1:0);return x-y});
   var h='<div class="banner">'+art(w.k)+'<div class="cap"><h2>'+esc(w.l)+'</h2></div></div><div class="in"><div class="head" style="margin-bottom:0"><p class="lede" style="margin:0">'+esc(w.v)+'</p><button class="btn ghost" id="clear" type="button">Pick again</button></div>';
   if(w.fx){var f=FX.slice(0,4);h+='<h3 class="sub">Next matches</h3>'+(f.length?'<div class="fx">'+f.map(fxRow).join("")+'</div>':'<div class="fine">No fixtures loaded right now.</div>')}
   if(w.cats){h+='<h3 class="sub">'+(sel===today?"On this week":"From "+dayLabel(sel))+'</h3>'+(evs.length?'<div class="list">'+evs.slice(0,6).map(function(e){return card(e)}).join("")+'</div>':'<div class="fine">Nothing listed this week yet. The pubs below are your best bet.</div>')}
   h+='<h3 class="sub">'+(w.all?"Your best bets":"Where to go")+' ('+pubs.length+')</h3><div class="where">'+pubs.map(function(p){var t=tonightAt[p.n],both=best.indexOf(p)>=0;
-    return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(t?'<span class="now">'+esc(onSel())+': '+esc(t.t)+(t.time?', '+esc(t.time):'')+'</span>':'')+'<b>'+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(w.all?(both?"Pool table and the match on":"Pool table, ask about the match"):p.f.slice(0,4).join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>';
+    return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(p.featured?'<span class="ftag">Featured</span>':'')+(t?'<span class="now">'+esc(onSel())+': '+esc(t.t)+(t.time?', '+esc(t.time):'')+'</span>':'')+'<b>'+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(w.all?(both?"Pool table and the match on":"Pool table, ask about the match"):p.f.slice(0,4).join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>';
   if(!pubs.length)h+='<div class="fine">We haven\'t confirmed any yet. Know one? Add it below.</div>';
   $("answer").innerHTML=h+'</div>';sec.hidden=false;
   $("clear").onclick=function(){want=null;tiles();answer();rw();location.hash="guides"};
@@ -548,9 +567,11 @@ function render(){
   var qq=pq||q;
   var pubs=PUBS.filter(function(p){if(qq&&(p.n+" "+p.a+" "+p.ar+" "+p.d+" "+p.f.join(" ")).toLowerCase().indexOf(qq)<0)return false;return (area==="All"||p.ar===area)&&(feat==="All"||p.f.indexOf(feat)>=0)});
   var full=pubs.filter(function(p){return !p.lite}),lite=pubs.filter(function(p){return p.lite});
+  full.sort(function(a,b){return (b.featured?1:0)-(a.featured?1:0)});
+  var nfeat=PUBS.filter(function(p){return p.featured}).length;
   var total=full.length,plain=area==="All"&&feat==="All"&&!qq,cut=(showAll||qq)?full:full.slice(0,11);
-  var html=plain?'<button class="pub feat" data-n="__feat"><span class="tx"><span class="st">Featured · example spot</span><h4>Your pub here</h4><p>Be the first pub people see, with photos, your menu and a booking button.</p><span class="more">See how it works</span></span></button>':"";
-  html+=cut.map(function(p){return '<div class="pub" role="button" tabindex="0" data-n="'+esc(p.n)+'"><span class="cv">'+art(pk(p),PUBS.indexOf(p))+photo(p)+'</span><span class="tx"><h4>'+esc(p.n)+'</h4><span class="st">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><p>'+esc(p.d)+'</p><span class="row">'+p.f.slice(0,4).map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</span><span class="more">See this pub</span></span>'+heart("p|"+p.n,p.n)+'</div>'}).join("");
+  var html=plain&&nfeat<6?'<button class="pub feat" data-n="__feat"><span class="tx"><span class="st">Featured · example spot</span><h4>Your pub here</h4><p>Be the first pub people see, with photos, your menu and a booking button.</p><span class="more">See how it works</span></span></button>':"";
+  html+=cut.map(function(p){return '<div class="pub'+(p.featured?' isfeat':'')+'" role="button" tabindex="0" data-n="'+esc(p.n)+'"><span class="cv">'+art(pk(p),PUBS.indexOf(p))+photo(p)+'</span><span class="tx">'+(p.featured?'<span class="ftag">Featured</span>':'')+'<h4>'+esc(p.n)+'</h4><span class="st">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><p>'+esc(p.d)+'</p><span class="row">'+p.f.slice(0,4).map(function(x){return '<span class="pill">'+esc(x)+'</span>'}).join("")+'</span><span class="more">See this pub</span></span>'+heart("p|"+p.n,p.n)+'</div>'}).join("");
   $("publist").innerHTML=html||(lite.length?"":'<div class="empty">No pubs match that. Try a different word.</div>');
   $("litelist").innerHTML=lite.map(function(p){return '<button data-n="'+esc(p.n)+'">'+esc(p.n)+'<small>'+esc(p.f.length?p.f.join(" · "):(p.ar==="City"?"Waterford City":p.ar))+'</small></button>'}).join("");
   $("litehead").style.display=lite.length?"":"none";
@@ -571,6 +592,7 @@ function openPub(n){
    '<div><h5>Good to know</h5>'+(p.facts.length?'<ul class="facts">'+p.facts.map(function(x){return '<li>'+esc(x)+'</li>'}).join("")+'</ul>':'<span class="muted">We\'re still gathering the details for this pub.</span>')+'</div>'+
    '<div><h5>Coming up here</h5>'+(up.length?'<ul class="facts">'+up.map(function(e){return '<li>'+esc(dayLabel(e.s))+': '+esc(e.t)+(e.time?', '+esc(e.time):'')+'</li>'}).join("")+'</ul>':'<span class="muted">Nothing listed yet.</span>')+'</div>'+
    '<div><h5>Opening hours</h5>'+(p.hours?esc(p.hours):'<span class="muted">Not confirmed yet.</span>')+'</div>'+
+   '<div class="fine">'+(p.checked||p.igchecked?'Details checked on the pub\'s own page, '+esc(niceDate([p.checked,p.igchecked].filter(Boolean).sort().pop()))+'.':p.lite?'We only have the name of this pub so far. Run it? Claim it below and add your details.':'Details come from public guides and may be out of date. Run this pub? Claim it below.')+'</div>'+
    (p.img&&p.imgc?'<div class="fine">'+(p.imgl?'<a href="'+url(p.imgl)+'" target="_blank" rel="noopener" style="color:inherit">'+esc(p.imgc)+'</a>':esc(p.imgc))+'</div>':'')+
    (LIVE?'<iframe class="map" loading="lazy" title="Map" src="https://www.google.com/maps?q='+encodeURIComponent(p.n+", "+p.a+", Waterford, Ireland")+'&output=embed"></iframe>':'')+
    '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button><button class="btn ghost" id="sharep" type="button">Share</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">We\'ll be in touch to add your hours, photos and gigs.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-p" type="tel" placeholder="Phone (optional)" aria-label="Phone"><button class="btn" type="submit">Send</button><div class="msg" id="c-msg" role="status"></div></form>',p);
@@ -614,7 +636,7 @@ function findPubs(){
     if(!hit)return null;if(hit>1&&hit===F.moods.length)sc+=3;
     if(!ev&&onDay[p.n]){ev=onDay[p.n][0];sc+=1}
     var wt=FTAGS[F.who].filter(function(t){return p.f.indexOf(t)>=0});sc+=Math.min(wt.length,3);
-    wt.forEach(function(t){if(tags.indexOf(t)<0)tags.push(t)});if(p.lite)sc-=1;
+    wt.forEach(function(t){if(tags.indexOf(t)<0)tags.push(t)});if(p.lite)sc-=1;if(p.featured)sc+=1;
     return {p:p,sc:sc,ev:ev,tags:tags.slice(0,4)}}).filter(Boolean).sort(function(a,b){return b.sc-a.sc||(a.p.n<b.p.n?-1:1)}).slice(0,5);
 }
 function finder(reset){
@@ -626,7 +648,7 @@ function finder(reset){
   else{var res=findPubs(),dd=dt(F.day),who=FWHO.filter(function(o){return o[0]===F.who})[0][1].toLowerCase(),fx=F.moods.some(function(w){return w.fx})?FX.filter(function(f){return f.s===F.day}):[];
     b='<div><h5>Your shortlist</h5>'+esc(F.moods.map(function(w,i){return i?w.l.charAt(0).toLowerCase()+w.l.slice(1):w.l}).join(" and "))+' for '+esc(who)+', '+esc(F.day===today?TN.toLowerCase():F.day===iso(add(now,1))?"tomorrow":DL[dd.getDay()]+" "+dd.getDate()+" "+MO[dd.getMonth()])+'</div>'+
       (fx.length?'<div class="fine">Matches on that day: '+fx.map(function(f){return esc(f.t)+(f.time?" ("+esc(f.time)+")":"")}).join(", ")+'</div>':'')+
-      (res.length?'<div class="where" style="grid-template-columns:1fr">'+res.map(function(r,i){var p=r.p;return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(r.ev?'<span class="now">On: '+esc(r.ev.t)+(r.ev.time?', '+esc(r.ev.time):'')+'</span>':'')+'<b>'+(i+1)+'. '+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(r.tags.join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>':'<div class="fine">Nothing matches that mix yet. Try a different combination.</div>')+
+      (res.length?'<div class="where" style="grid-template-columns:1fr">'+res.map(function(r,i){var p=r.p;return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(p.featured?'<span class="ftag">Featured</span>':'')+(r.ev?'<span class="now">On: '+esc(r.ev.t)+(r.ev.time?', '+esc(r.ev.time):'')+'</span>':'')+'<b>'+(i+1)+'. '+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(r.tags.join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>':'<div class="fine">Nothing matches that mix yet. Try a different combination.</div>')+
       '<div class="row"><button class="btn" id="f-again" type="button">Start again</button><button class="btn ghost" id="f-plan" type="button">Plan a full night</button></div><span class="fine">Ranked on what each pub offers and what is listed for that day. Check with the venue before you head out.</span>'}
   sheet("quiet",'<h3 id="sh-name">Find my pub</h3><div>Three quick questions</div>',b);
   var sh=$("sheet");
@@ -655,6 +677,12 @@ $("gig").addEventListener("submit",function(e){e.preventDefault();
   var ev={t:$("g-t").value.trim(),v:$("g-v").value,s:$("g-d").value,time:$("g-h").value,c:"Live music",src:$("g-l").value};if(!ev.t||!ev.s)return;
   function done(m){ALL.push(ev);ALL.sort(function(a,b){return a.s<b.s?-1:a.s>b.s?1:0});pick="all";cat="Everything";render();$("g-msg").textContent=m;e.target.reset()}
   send({type:"gig",hp:$("g-x").value,gig:ev}).then(function(){done("Thanks. Your gig is live.")}).catch(function(){done(LIVE?"Sorry, that didn't save. Please try again.":"Added to this preview only. On the live site it saves for everyone.")})});
+$("nl2").addEventListener("submit",function(e){e.preventDefault();
+  send({type:"newsletter",email:$("n2-e").value}).then(function(){$("n2-msg").textContent="You're in. See you Thursday.";e.target.reset()}).catch(function(){$("n2-msg").textContent=LIVE?"Sorry, that didn't save. Please try again.":"Preview only, nothing was saved. Sign-ups work on the live site."})});
+(function(){var box=$("a2hs"),btn=$("a2hs-b"),dp=null,alone=window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches||navigator.standalone;if(alone)return;
+  window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();dp=e;box.hidden=false;btn.hidden=false});
+  btn.onclick=function(){if(dp){dp.prompt();dp=null;box.hidden=true}};
+  if(/iphone|ipad|ipod/i.test(navigator.userAgent)){box.hidden=false;$("a2hs-t").textContent="On iPhone: tap the Share button, then Add to Home Screen, and it opens like an app."}})();
 $("nl").addEventListener("submit",function(e){e.preventDefault();
   send({type:"newsletter",email:$("n-e").value}).then(function(){$("n-msg").textContent="You're in. See you Thursday.";e.target.reset()}).catch(function(){$("n-msg").textContent=LIVE?"Sorry, that didn't save. Please try again.":"Preview only, nothing was saved. Sign-ups work on the live site."})});
 
@@ -687,6 +715,7 @@ Promise.all([get("data/events.json"),get("data/pubs.json"),get("data/sport.json"
   for(var i=0;i<14;i++){(function(d){r[0].weekly.forEach(function(w){if(w.wd===d.getDay())ALL.push({t:w.t,v:w.v,s:iso(d),time:w.time,c:w.c,d:w.d,src:w.src,weekly:1})})})(add(now,i))}
   ALL.sort(function(a,b){return a.s<b.s?-1:a.s>b.s?1:0});
   RUNS=E.filter(function(e){return e.e&&e.e>=today});
+  var up=[r[0].updated,r[1].updated].filter(Boolean).sort().pop();if(up){$("fresh").textContent="Listings updated "+niceDate(up);$("fresh").hidden=false}
   PUBS=r[1].pubs;FX=r[2].fixtures.filter(function(f){return f.s>=today});BLUES=r[2].blues||{};
   $("g-v").innerHTML=PUBS.map(function(p){return '<option>'+esc(p.n)+'</option>'}).join("")+'<option>Somewhere else</option>';
   render();

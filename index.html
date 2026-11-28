@@ -120,7 +120,17 @@ button.act{background:none;border:0;padding:0;font-family:inherit;cursor:pointer
 .ssr.done ul,.ssr.done h2{display:none}
 .routed-mood .hero,.routed-night .hero,.routed-night #guides{display:none}
 .routed-mood .ssr,.routed-night .ssr{padding-top:22px}
-.r-this-weekend #tonight,.r-tomorrow #tonight{display:none}
+.r-this-weekend #tonight{display:none}
+.days{margin:0 0 12px;padding-bottom:4px}
+.days .chip{box-shadow:none;background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(4px)}
+.days .chip[aria-pressed="true"]{background:#fff;color:#0b2147}
+.herolink{display:inline-block;margin:12px 0 0;color:#fff;font-weight:700;font-size:.95rem;text-decoration:underline;text-underline-offset:3px;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+.fopts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.fopt{background:var(--bg);border-radius:16px;padding:14px;font-weight:700;text-align:left;line-height:1.25}
+.fopt small{display:block;font-weight:500;color:var(--muted);font-size:.8rem;margin-top:2px}
+.fopt[aria-pressed="true"]{background:var(--night);color:var(--night-ink)}
+.fopt[aria-pressed="true"] small{color:var(--sky)}
+.fsteps{display:flex;gap:6px}.fsteps i{flex:1;height:4px;border-radius:4px;background:var(--soft)}.fsteps i.on{background:var(--amber)}
 .explore{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}.explore a{color:inherit;font-weight:600}
 
 .plan-b{background:linear-gradient(120deg,var(--night),var(--night2));color:var(--night-ink);border-radius:26px;padding:22px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -270,9 +280,11 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
 <main id="top"><!--SSR-->
 <div class="hero"><div class="sky" id="sky"></div><div class="wrap">
   <div class="eyebrow" id="hi">Waterford City</div>
-  <h1>Where are we going tonight?</h1>
-  <p>Tell us what you're in the mood for and we'll point you to the right pub. Simple as that.</p>
+  <h1 id="h1">Where are we going tonight?</h1>
+  <p>Pick a day, tell us what you fancy, and we'll point you to the right pub.</p>
+  <div class="strip days" id="days" role="group" aria-label="Pick a day"></div>
   <form class="search" id="sf"><input id="q" type="search" placeholder="Search a pub, band or street" aria-label="Search"><button class="btn" type="submit">Search</button></form>
+  <button class="herolink" id="findb2" type="button">Not sure? Answer 3 quick questions</button>
   <div id="toppick"></div>
 </div></div>
 
@@ -289,7 +301,7 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
 </div></section>
 
 <section><div class="wrap">
-  <div class="plan-b"><div><h3>Can't decide? Let us plan it.</h3><p>One tap gives you three stops: somewhere to eat, something to see, somewhere to finish.</p></div><button class="btn" id="planb" type="button">Plan my night</button></div>
+  <div class="plan-b"><div><h3>Not sure where to go?</h3><p>Answer three quick questions and we'll pick the pubs for you. Or let us plan the whole night: somewhere to eat, something to see, somewhere to finish.</p></div><div class="row" style="margin:0"><button class="btn" id="findb" type="button">Find my pub</button><button class="btn ghost" id="planb" type="button">Plan my night</button></div></div>
 </div></section>
 
 <section id="weekend"><div class="wrap">
@@ -432,7 +444,7 @@ var WANT=[
 ];
 var HOODS={"John Street":"The busy end of town. Late bars, sports bars and the Apple Market.","Viking Triangle":"Cocktails, rooftops and live music beside Reginald's Tower.","The Quay":"Hotel bars and old favourites along the river.","Ballybricken":"Proper locals up on the Hill, with sport and weekend bands.","City centre":"Historic pubs, craft beer and quiet snugs.","Dunmore Road":"Food-led locals out the road, handy for a midweek quiz.","Suburbs":"Neighbourhood pubs where everybody knows everybody.","Ferrybank":"Across the bridge, on the north side of the river.","Nearby":"A short spin outside the city."};
 
-var REAL=new Date(),now=new Date(REAL.getTime()-5*3600e3),today=iso(now),pick="2w",cat="Everything",feat="All",area="All",q="",pq="",showAll=false,want=null;
+var REAL=new Date(),now=new Date(REAL.getTime()-5*3600e3),today=iso(now),sel=today,pick="2w",cat="Everything",feat="All",area="All",q="",pq="",showAll=false,want=null;
 var DAY=REAL.getHours()>=5&&REAL.getHours()<17,TN=DAY?"Today":"Tonight";
 var ALL=[],RUNS=[],PUBS=[],FX=[],BLUES={},SAVED=[];
 try{SAVED=JSON.parse(localStorage.getItem("wp_saved")||"[]")}catch(e){SAVED=[]}
@@ -453,6 +465,10 @@ function weekend(){var wd=now.getDay(),on=wd===5||wd===6||wd===0,st=on?now:add(n
 function inPick(e){if(pick==="all")return true;if(pick==="2w")return e.s<=iso(add(now,13));if(pick==="we"){var w=weekend();return e.s>=w[0]&&e.s<=w[1]}return e.s===pick}
 function hit(e){var h=(e.t+" "+e.v+" "+e.c+" "+(e.d||"")).toLowerCase();if(q&&h.indexOf(q)<0)return false;if(cat==="Free")return !!e.free;return cat==="Everything"||e.c===cat}
 function chips(el,list,cur,set){el.innerHTML=list.map(function(x){return '<button class="chip" aria-pressed="'+(x===cur)+'">'+esc(x)+'</button>'}).join("");Array.prototype.forEach.call(el.children,function(b,i){b.onclick=function(){set(list[i]);render()}})}
+function selDay(){return sel===today?TN.toLowerCase():sel===iso(add(now,1))?"tomorrow":"on "+DL[dt(sel).getDay()]}
+function onSel(){return sel===today?"On "+TN.toLowerCase():sel===iso(add(now,1))?"On tomorrow":"On "+dayLabel(sel)}
+function days(){var h="";for(var i=0;i<7;i++){var d=add(now,i),k=iso(d);h+='<button class="chip" data-d="'+k+'" aria-pressed="'+(sel===k)+'">'+(i===0?TN:i===1?"Tomorrow":DW[d.getDay()]+" "+d.getDate())+'</button>'}
+  $("days").innerHTML=h;Array.prototype.forEach.call($("days").children,function(b){b.onclick=function(){sel=b.dataset.d;render()}});$("h1").textContent="Where are we going "+selDay()+"?";var on=$("days").querySelector('[aria-pressed="true"]');if(on)$("days").scrollLeft=Math.max(0,on.offsetLeft-$("days").offsetLeft-60)}
 function dayLabel(s){if(s===today)return TN;if(s===iso(add(now,1)))return "Tomorrow";var d=dt(s);return DW[d.getDay()]+" "+d.getDate()+" "+MO[d.getMonth()]}
 function card(e,range){var d=dt(e.s);
   return '<article class="ev"><div class="date" style="background:'+COL[ek(e)]+'"><span class="dw">'+(e.s===today&&!e.e?"Today":DW[d.getDay()])+'</span><span class="dn">'+d.getDate()+'</span><span class="mo">'+MO[d.getMonth()]+'</span></div><div><h4>'+esc(e.t)+'</h4><div class="at">'+esc(e.v)+(e.d?' · '+esc(e.d):'')+'</div><div class="row"><span class="pill t">'+esc(range||e.time||"Time to be confirmed")+'</span><span class="pill">'+esc(e.c)+'</span>'+(e.free?'<span class="pill free">Free</span>':'')+(e.weekly?'<span class="pill wk">Every week, worth a quick check</span>':'')+'</div><div class="acts"><a class="act" href="'+url(e.src)+'" target="_blank" rel="noopener">'+(e.tix?"Tickets":"More info")+'</a><a class="act" href="'+maps(e.v)+'" target="_blank" rel="noopener">Directions</a><a class="act" href="'+cal(e)+'" target="_blank" rel="noopener">Add to calendar</a>'+shareBtn(e)+'</div></div>'+heart(eid(e),e.t)+'</article>'}
@@ -464,15 +480,15 @@ function matches(w){var best=w.all?PUBS.filter(function(p){return w.all.every(fu
 
 function answer(){
   var sec=$("pick");if(!want){sec.hidden=true;return}
-  var w=want,wk=iso(add(now,6)),m=matches(w),best=m.best,pubs=m.all.slice();
-  var evs=w.cats?ALL.filter(function(e){return w.cats.indexOf(e.c)>=0&&e.s<=wk}):[];
-  var tonightAt={};ALL.forEach(function(e){if(e.s===today&&!tonightAt[e.v])tonightAt[e.v]=e});
+  var w=want,wk=iso(add(dt(sel),6)),m=matches(w),best=m.best,pubs=m.all.slice();
+  var evs=w.cats?ALL.filter(function(e){return w.cats.indexOf(e.c)>=0&&e.s>=sel&&e.s<=wk}):[];
+  var tonightAt={};ALL.forEach(function(e){if(e.s===sel&&!tonightAt[e.v])tonightAt[e.v]=e});
   pubs.sort(function(a,b){var x=(best.indexOf(b)>=0?2:0)+(tonightAt[b.n]?1:0),y=(best.indexOf(a)>=0?2:0)+(tonightAt[a.n]?1:0);return x-y});
   var h='<div class="banner">'+art(w.k)+'<div class="cap"><h2>'+esc(w.l)+'</h2></div></div><div class="in"><div class="head" style="margin-bottom:0"><p class="lede" style="margin:0">'+esc(w.v)+'</p><button class="btn ghost" id="clear" type="button">Pick again</button></div>';
   if(w.fx){var f=FX.slice(0,4);h+='<h3 class="sub">Next matches</h3>'+(f.length?'<div class="fx">'+f.map(fxRow).join("")+'</div>':'<div class="fine">No fixtures loaded right now.</div>')}
-  if(w.cats){h+='<h3 class="sub">On this week</h3>'+(evs.length?'<div class="list">'+evs.slice(0,6).map(function(e){return card(e)}).join("")+'</div>':'<div class="fine">Nothing listed this week yet. The pubs below are your best bet.</div>')}
+  if(w.cats){h+='<h3 class="sub">'+(sel===today?"On this week":"From "+dayLabel(sel))+'</h3>'+(evs.length?'<div class="list">'+evs.slice(0,6).map(function(e){return card(e)}).join("")+'</div>':'<div class="fine">Nothing listed this week yet. The pubs below are your best bet.</div>')}
   h+='<h3 class="sub">'+(w.all?"Your best bets":"Where to go")+' ('+pubs.length+')</h3><div class="where">'+pubs.map(function(p){var t=tonightAt[p.n],both=best.indexOf(p)>=0;
-    return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(t?'<span class="now">On tonight: '+esc(t.t)+(t.time?', '+esc(t.time):'')+'</span>':'')+'<b>'+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(w.all?(both?"Pool table and the match on":"Pool table, ask about the match"):p.f.slice(0,4).join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>';
+    return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(t?'<span class="now">'+esc(onSel())+': '+esc(t.t)+(t.time?', '+esc(t.time):'')+'</span>':'')+'<b>'+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(w.all?(both?"Pool table and the match on":"Pool table, ask about the match"):p.f.slice(0,4).join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>';
   if(!pubs.length)h+='<div class="fine">We haven\'t confirmed any yet. Know one? Add it below.</div>';
   $("answer").innerHTML=h+'</div>';sec.hidden=false;
   $("clear").onclick=function(){want=null;tiles();answer();rw();location.hash="guides"};
@@ -483,16 +499,17 @@ function tiles(){
   Array.prototype.forEach.call($("tiles").children,function(b,i){b.onclick=function(){want=WANT[i];tiles();answer();rw();$("pick").scrollIntoView({behavior:"smooth",block:"start"})}});
 }
 function topPick(){
-  var tn=ALL.filter(function(e){return e.s===today}),e=tn.filter(function(x){return x.tix})[0]||tn.filter(function(x){return !x.weekly})[0]||tn[0]||ALL[0];
+  var tn=ALL.filter(function(e){return e.s===sel}),e=tn.filter(function(x){return x.tix})[0]||tn.filter(function(x){return !x.weekly})[0]||tn[0]||ALL.filter(function(x){return x.s>=sel})[0];
   if(!e){$("toppick").innerHTML="";return}
-  $("toppick").innerHTML='<a class="toppick" href="'+url(e.src)+'" target="_blank" rel="noopener"><span class="th">'+art(ek(e))+'</span><span><small>'+(e.s===today?TN+"'s pick":"Next up")+'</small><b>'+esc(e.t)+'</b><span>'+esc(e.v)+(e.time?' · '+esc(e.time):'')+(e.s!==today?' · '+esc(dayLabel(e.s)):'')+'</span></span></a>';
+  $("toppick").innerHTML='<a class="toppick" href="'+url(e.src)+'" target="_blank" rel="noopener"><span class="th">'+art(ek(e))+'</span><span><small>'+(e.s===sel?(sel===today?TN+"'s pick":"Pick for "+dayLabel(sel)):"Next up")+'</small><b>'+esc(e.t)+'</b><span>'+esc(e.v)+(e.time?' · '+esc(e.time):'')+(e.s!==sel?' · '+esc(dayLabel(e.s)):'')+'</span></span></a>';
 }
 
 function render(){
-  var tn=ALL.filter(function(e){return e.s===today});
-  $("tn-h").textContent=DAY?"On today and tonight":"On tonight";
-  $("rail").innerHTML=tn.map(bigev).join("")||'<div class="empty">Nothing listed for '+TN.toLowerCase()+' yet. Have a look at the weekend below.</div>';
-  $("tn-date").textContent=DL[now.getDay()]+" "+now.getDate()+" "+MO[now.getMonth()]+(tn.length?". "+tn.length+" things on.":"");
+  var tn=ALL.filter(function(e){return e.s===sel}),sd=dt(sel);
+  days();
+  $("tn-h").textContent=sel===today?(DAY?"On today and tonight":"On tonight"):sel===iso(add(now,1))?"On tomorrow":"On "+DL[sd.getDay()];
+  $("rail").innerHTML=tn.map(bigev).join("")||'<div class="empty">Nothing listed for '+(sel===today?TN.toLowerCase():DL[sd.getDay()])+' yet. Try another day above, or have a look at the weekend below.</div>';
+  $("tn-date").textContent=DL[sd.getDay()]+" "+sd.getDate()+" "+MO[sd.getMonth()]+(tn.length?". "+tn.length+" things on.":"");
   var w=weekend(),we=ALL.filter(function(e){return e.s>=w[0]&&e.s<=w[1]&&e.s!==today});
   $("werail").innerHTML=we.map(bigev).join("")||'<div class="empty">The weekend line-up lands here as pubs announce it.</div>';
   $("we-h").textContent=(now.getDay()===0?"Next up":"This weekend");
@@ -566,7 +583,7 @@ function openSaved(){
   if($("alertf"))$("alertf").onsubmit=function(e){e.preventDefault();send({type:"alerts",email:$("a-e").value,pubs:ps.map(function(p){return p.n}),newsletter:$("a-n").checked}).then(function(){$("a-msg").textContent="Done. We'll email you when there's news."}).catch(function(){$("a-msg").textContent=LIVE?"Sorry, that didn't save. Please try again.":"Preview only, nothing was saved. Alerts switch on when the site is live."})};
 }
 function planNight(){
-  var tn=ALL.filter(function(e){return e.s===today&&["Live music","Trad","DJ","Comedy","Quiz"].indexOf(e.c)>=0});
+  var tn=ALL.filter(function(e){return e.s===sel&&["Live music","Trad","DJ","Comedy","Quiz"].indexOf(e.c)>=0});
   var eat=PUBS.filter(function(p){return p.f.indexOf("Food")>=0&&!p.lite}),late=PUBS.filter(function(p){return p.f.indexOf("Late bar")>=0||p.f.indexOf("Nightclub")>=0});
   function r(a){return a[Math.floor(Math.random()*a.length)]}
   var e=r(eat),ev=tn.length?r(tn):null,mu=ev?null:r(PUBS.filter(function(p){return p.f.indexOf("Live music")>=0})),l=r(late.filter(function(p){return !e||p.n!==e.n}));
@@ -574,11 +591,49 @@ function planNight(){
   if(e)stops.push(["7pm","Start with a bite",e.n,e.a+". "+e.d,e.n]);
   if(ev)stops.push([ev.time||"9pm","Then catch this",ev.t,"At "+ev.v+".",ev.v]);else if(mu)stops.push(["9pm","Then some music",mu.n,mu.a+". "+mu.d,mu.n]);
   if(l)stops.push(["Late","Finish up here",l.n,l.a+". "+l.d,l.n]);
-  sheet("late",'<h3 id="sh-name">Your night, sorted</h3><div>'+esc(DL[now.getDay()])+' in Waterford</div>',
+  sheet("late",'<h3 id="sh-name">Your night, sorted</h3><div>'+esc(DL[dt(sel).getDay()])+' in Waterford</div>',
    '<div class="stops">'+stops.map(function(s){return '<div class="stop"><div class="t">'+esc(s[0])+'</div><div><div class="fine">'+esc(s[1])+'</div><b>'+esc(s[2])+'</b><div class="why">'+esc(s[3])+'</div><div class="acts"><a class="act" href="'+maps(s[4])+'" target="_blank" rel="noopener">Directions</a></div></div></div>'}).join("")+'</div><div class="row"><button class="btn" id="again" type="button">Try another</button></div><span class="fine">Times are a suggestion. Check the venue before you head out.</span>');
   $("again").onclick=planNight;
 }
+var FWHO=[["solo","Just me","A stool at the bar"],["two","Two of us","Date night or a catch-up"],["few","A few friends","Three to six of us"],["big","A big group","Seven or more"]];
+var FTAGS={solo:["Historic","Open fire","Trad","Craft beer","Sport on TV"],two:["Food","Cocktails","Historic","Open fire","Live music"],few:["Live music","Sport on TV","Pool & games","Outdoor seating","Food","Quiz"],big:["Late bar","Nightclub","Food","Live music","Sport on TV","Outdoor seating"]};
+var F={step:1,who:null,moods:[],day:null};
+function findPubs(){
+  var onDay={};ALL.forEach(function(e){if(e.s!==F.day)return;var p=PUBS.filter(function(x){return e.v.indexOf(x.n)===0})[0];if(p)(onDay[p.n]=onDay[p.n]||[]).push(e)});
+  return PUBS.map(function(p){var sc=0,ev=null,tags=[],hit=0;
+    F.moods.forEach(function(w){if(!has(p,w.any))return;hit++;sc+=3;if(w.all&&w.all.every(function(x){return p.f.indexOf(x)>=0}))sc+=2;
+      (w.all||[]).concat(w.any).forEach(function(t){if(p.f.indexOf(t)>=0&&tags.indexOf(t)<0)tags.push(t)});
+      var e=(onDay[p.n]||[]).filter(function(x){return w.cats&&w.cats.indexOf(x.c)>=0})[0];if(e){sc+=4;ev=ev||e}});
+    if(!hit)return null;if(hit>1&&hit===F.moods.length)sc+=3;
+    if(!ev&&onDay[p.n]){ev=onDay[p.n][0];sc+=1}
+    var wt=FTAGS[F.who].filter(function(t){return p.f.indexOf(t)>=0});sc+=Math.min(wt.length,3);
+    wt.forEach(function(t){if(tags.indexOf(t)<0)tags.push(t)});if(p.lite)sc-=1;
+    return {p:p,sc:sc,ev:ev,tags:tags.slice(0,4)}}).filter(Boolean).sort(function(a,b){return b.sc-a.sc||(a.p.n<b.p.n?-1:1)}).slice(0,5);
+}
+function finder(reset){
+  if(reset!==false)F={step:1,who:null,moods:[],day:sel};
+  var bar='<div class="fsteps">'+[1,2,3].map(function(i){return '<i'+(i<=Math.min(F.step,3)?' class="on"':'')+'></i>'}).join("")+'</div>',b="";
+  if(F.step===1)b=bar+'<div><h5>Step 1 of 3</h5><b>Who\'s going?</b></div><div class="fopts">'+FWHO.map(function(o){return '<button class="fopt" type="button" data-w="'+o[0]+'" aria-pressed="'+(F.who===o[0])+'">'+o[1]+'<small>'+o[2]+'</small></button>'}).join("")+'</div>';
+  else if(F.step===2)b=bar+'<div><h5>Step 2 of 3</h5><b>What are you after?</b> <span class="fine">Pick one or two.</span></div><div class="fopts">'+WANT.map(function(w,i){return '<button class="fopt" type="button" data-m="'+i+'" aria-pressed="'+(F.moods.indexOf(w)>=0)+'">'+esc(w.l)+'<small>'+esc(w.s)+'</small></button>'}).join("")+'</div><div class="row"><button class="btn ghost" id="f-back" type="button">Back</button><button class="btn" id="f-next" type="button"'+(F.moods.length?'':' disabled style="opacity:.5"')+'>Next</button></div>';
+  else if(F.step===3){b=bar+'<div><h5>Step 3 of 3</h5><b>When?</b></div><div class="fopts">';for(var i=0;i<6;i++){var d=add(now,i),k=iso(d);b+='<button class="fopt" type="button" data-d="'+k+'" aria-pressed="false">'+(i===0?TN:i===1?"Tomorrow":DL[d.getDay()])+'<small>'+d.getDate()+" "+MO[d.getMonth()]+'</small></button>'}b+='</div><div class="row"><button class="btn ghost" id="f-back" type="button">Back</button></div>'}
+  else{var res=findPubs(),dd=dt(F.day),who=FWHO.filter(function(o){return o[0]===F.who})[0][1].toLowerCase(),fx=F.moods.some(function(w){return w.fx})?FX.filter(function(f){return f.s===F.day}):[];
+    b='<div><h5>Your shortlist</h5>'+esc(F.moods.map(function(w,i){return i?w.l.charAt(0).toLowerCase()+w.l.slice(1):w.l}).join(" and "))+' for '+esc(who)+', '+esc(F.day===today?TN.toLowerCase():F.day===iso(add(now,1))?"tomorrow":DL[dd.getDay()]+" "+dd.getDate()+" "+MO[dd.getMonth()])+'</div>'+
+      (fx.length?'<div class="fine">Matches on that day: '+fx.map(function(f){return esc(f.t)+(f.time?" ("+esc(f.time)+")":"")}).join(", ")+'</div>':'')+
+      (res.length?'<div class="where" style="grid-template-columns:1fr">'+res.map(function(r,i){var p=r.p;return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(r.ev?'<span class="now">On: '+esc(r.ev.t)+(r.ev.time?', '+esc(r.ev.time):'')+'</span>':'')+'<b>'+(i+1)+'. '+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(r.tags.join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>':'<div class="fine">Nothing matches that mix yet. Try a different combination.</div>')+
+      '<div class="row"><button class="btn" id="f-again" type="button">Start again</button><button class="btn ghost" id="f-plan" type="button">Plan a full night</button></div><span class="fine">Ranked on what each pub offers and what is listed for that day. Check with the venue before you head out.</span>'}
+  sheet("quiet",'<h3 id="sh-name">Find my pub</h3><div>Three quick questions</div>',b);
+  var sh=$("sheet");
+  Array.prototype.forEach.call(sh.querySelectorAll("[data-w]"),function(x){x.onclick=function(){F.who=x.dataset.w;F.step=2;finder(false)}});
+  Array.prototype.forEach.call(sh.querySelectorAll("[data-m]"),function(x){x.onclick=function(){var w=WANT[+x.dataset.m],i=F.moods.indexOf(w);if(i>=0)F.moods.splice(i,1);else{if(F.moods.length>=2)F.moods.shift();F.moods.push(w)}finder(false)}});
+  Array.prototype.forEach.call(sh.querySelectorAll("[data-d]"),function(x){x.onclick=function(){F.day=x.dataset.d;F.step=4;finder(false)}});
+  if($("f-back"))$("f-back").onclick=function(){F.step--;finder(false)};
+  if($("f-next"))$("f-next").onclick=function(){if(F.moods.length){F.step=3;finder(false)}};
+  if($("f-again"))$("f-again").onclick=function(){finder()};
+  if($("f-plan"))$("f-plan").onclick=function(){sel=F.day;render();planNight()};
+}
+$("findb").onclick=$("findb2").onclick=function(){finder()};
 $("sheet").addEventListener("click",function(e){if(e.target===this)this.close()});
+
 $("showall").onclick=function(){showAll=true;render()};
 $("totop").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};window.addEventListener("scroll",function(){$("totop").classList.toggle("on",window.scrollY>500)},{passive:true});
 $("sheet").addEventListener("close",function(){if(ROUTED&&/^\/pub\//.test(location.pathname)){rw();document.title=HOME_TITLE;var s=$("ssr");if(s)s.hidden=true}});
@@ -633,7 +688,7 @@ Promise.all([get("data/events.json"),get("data/pubs.json"),get("data/sport.json"
     if(R.type!=="pub"){document.body.classList.add("routed-"+R.type);if(R.slug)document.body.classList.add("r-"+R.slug)}
     if(R.type==="pub")openPub(R.name);
     else if(R.type==="mood"){want=WANT.filter(function(w){return w.k===R.k})[0]||null;tiles();answer();if(S)S.classList.add("done")}
-    else if(R.type==="night"&&R.slug!=="tomorrow"&&S)S.classList.add("done");
+    else if(R.type==="night"){if(R.slug==="tomorrow"){sel=iso(add(now,1));render()}if(S)S.classList.add("done")}
   }
   var ld=document.createElement("script");ld.type="application/ld+json";
   ld.textContent=JSON.stringify(E.filter(function(e){return (e.e||e.s)>=today}).slice(0,40).map(function(e){return {"@context":"https://schema.org","@type":"Event",name:e.t,startDate:e.s,endDate:e.e||e.s,eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",location:{"@type":"Place",name:e.v,address:{"@type":"PostalAddress",addressLocality:"Waterford",addressCountry:"IE"}},url:/^https?:/.test(e.src||"")?e.src:undefined}}));

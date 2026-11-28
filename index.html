@@ -153,6 +153,11 @@ button.act{background:none;border:0;padding:0;font-family:inherit;cursor:pointer
 .hood{background:var(--card);border-radius:var(--r);padding:16px;text-align:left;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:4px;min-height:112px}
 .hood:hover{background:var(--soft)}
 .hood b{font-family:var(--display);font-size:1.1rem}
+.hood:nth-child(odd) b{color:var(--link)}
+.hoodmap{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden}
+.hoodmap svg{display:block;width:100%;height:auto}
+.hoodmap .mz{cursor:pointer}.hoodmap .mz:hover rect,.hoodmap .mz:focus rect{filter:brightness(1.15)}
+.hoodmap text{font-family:var(--body)}
 .hood span{font-size:.88rem;color:var(--muted);line-height:1.35}
 .hood em{font-style:normal;font-weight:700;font-size:.82rem;color:var(--link);margin-top:auto}
 
@@ -329,6 +334,8 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
 
 <section id="hoods"><div class="wrap">
   <div class="head"><div><h2>Pick your patch</h2><p class="lede">Every part of town has its own kind of night.</p></div></div>
+  <div class="hoodmap" id="hoodmap" role="group" aria-label="Map of Waterford City areas"></div>
+  <p class="fine" style="margin:6px 0 14px">Tap an area on the map or pick one below. Map is a sketch, not to scale.</p>
   <div class="hoods" id="hoodlist"></div>
 </div></section>
 
@@ -561,6 +568,15 @@ function render(){
   var hc={};PUBS.forEach(function(p){hc[p.ar]=(hc[p.ar]||0)+1});
   $("hoodlist").innerHTML=Object.keys(HOODS).filter(function(k){return hc[k]}).map(function(k){return '<button class="hood" data-a="'+esc(k)+'"><b>'+esc(k)+'</b><span>'+esc(HOODS[k])+'</span><em>'+hc[k]+(hc[k]===1?' pub':' pubs')+'</em></button>'}).join("");
   Array.prototype.forEach.call($("hoodlist").children,function(b){b.onclick=function(){area=b.dataset.a;feat="All";showAll=true;render();location.hash="pubs"}});
+  var POS={"Nearby":[52,34],"Ferrybank":[232,36],"The Quay":[150,124],"Viking Triangle":[287,130],"Ballybricken":[62,172],"City centre":[176,172],"John Street":[216,214],"Suburbs":[80,254],"Dunmore Road":[298,254]},mi=0;
+  $("hoodmap").innerHTML='<svg viewBox="0 0 360 290" role="img" aria-label="Sketch map of Waterford City"><rect width="360" height="290" fill="var(--card)"/>'+
+    '<path d="M-10 70 C60 60 90 96 150 92 S270 60 370 52 L370 88 C280 96 220 122 150 126 S50 96 -10 108 Z" fill="var(--amber)" opacity=".3"/>'+
+    '<text x="318" y="76" font-size="9" font-style="italic" fill="var(--muted)" text-anchor="middle">River Suir</text>'+
+    '<path d="M70 70 L78 106" stroke="var(--muted)" stroke-width="5" stroke-linecap="round" opacity=".6"/><text x="92" y="64" font-size="8" fill="var(--muted)">Rice Bridge</text>'+
+    '<g fill="none" stroke="var(--soft)" stroke-width="5" stroke-linecap="round"><path d="M95 124 L250 122"/><path d="M176 132 L176 160"/><path d="M190 184 L212 202"/><path d="M100 172 L132 172"/><path d="M240 226 C262 236 270 244 284 248"/><path d="M150 186 C130 214 110 232 96 244"/><path d="M228 142 L262 134"/></g>'+
+    Object.keys(POS).filter(function(k){return hc[k]}).map(function(k){var c=POS[k],w=Math.max(58,k.length*6.6+18),blue=(mi++)%2===0;
+      return '<g class="mz" data-a="'+esc(k)+'" tabindex="0" role="button" aria-label="'+esc(k)+', '+hc[k]+' pubs"><rect x="'+(c[0]-w/2)+'" y="'+(c[1]-17)+'" width="'+w+'" height="34" rx="12" fill="'+(blue?"#1f6fe5":"#ffffff")+'" stroke="'+(blue?"#ffffff":"#1f6fe5")+'" stroke-width="1.5"/><text x="'+c[0]+'" y="'+(c[1]-2)+'" text-anchor="middle" font-size="11" font-weight="700" fill="'+(blue?"#ffffff":"#0b2147")+'">'+esc(k)+'</text><text x="'+c[0]+'" y="'+(c[1]+11)+'" text-anchor="middle" font-size="9" font-weight="600" fill="'+(blue?"#d6e6ff":"#1557c0")+'">'+hc[k]+(hc[k]===1?" pub":" pubs")+'</text></g>'}).join("")+'</svg>';
+  Array.prototype.forEach.call($("hoodmap").querySelectorAll(".mz"),function(g){g.onclick=function(){area=g.dataset.a;feat="All";showAll=true;render();location.hash="pubs"};g.onkeydown=function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();g.onclick()}}});
 
   var ars=["All"],fs=["All"];PUBS.forEach(function(p){if(p.ar!=="City"&&ars.indexOf(p.ar)<0)ars.push(p.ar);p.f.forEach(function(x){if(fs.indexOf(x)<0)fs.push(x)})});
   chips($("areas"),ars,area,function(v){area=v;showAll=true});chips($("feats"),fs,feat,function(v){feat=v;showAll=true});

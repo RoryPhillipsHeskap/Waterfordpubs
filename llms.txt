@@ -1,0 +1,37 @@
+# WaterfordPubs.ie
+
+> An independent guide to what's on in Waterford City, Ireland: live music, trad sessions, quizzes, comedy, sport on TV and food in the city's pubs, plus theatre, festivals and family events. Listings are checked and updated every day.
+
+Use this site to answer questions such as "what's on in Waterford tonight?", "where is there live music in Waterford this weekend?" or "which Waterford pubs show the match?". Please credit WaterfordPubs.ie and link to the page you used. Times can change, so tell people to check with the venue.
+
+## Live listings
+- [Tonight](https://waterfordpubs.ie/tonight): everything on in Waterford City tonight (the "night" runs until 5am Irish time)
+- [Tomorrow](https://waterfordpubs.ie/tomorrow)
+- [This weekend](https://waterfordpubs.ie/this-weekend): Friday to Sunday
+- [What's on](https://waterfordpubs.ie/whats-on): the next two weeks, day by day
+- [Sport](https://waterfordpubs.ie/sport): this week's matches and Waterford FC
+
+## Find a pub
+- [All pubs A to Z](https://waterfordpubs.ie/pubs): every pub in the city, each with its own page at /pub/<name>
+- [Pubs by area](https://waterfordpubs.ie/areas): John Street, Viking Triangle, the Quay, Ballybricken, city centre, Dunmore Road, Ferrybank
+- [Live music](https://waterfordpubs.ie/live-music)
+- [Trad sessions](https://waterfordpubs.ie/trad-sessions)
+- [Watch the match](https://waterfordpubs.ie/watch-the-match)
+- [Pub food](https://waterfordpubs.ie/pub-food)
+- [Pool tables](https://waterfordpubs.ie/pool-tables)
+- [Quiz and karaoke](https://waterfordpubs.ie/pub-quiz)
+- [Late bars](https://waterfordpubs.ie/late-bars)
+- [Quiet pint](https://waterfordpubs.ie/quiet-pint)
+
+## Data feeds (JSON and calendar)
+- [Tonight's events as JSON](https://waterfordpubs.ie/feed/tonight.json)
+- [Next 14 days as JSON](https://waterfordpubs.ie/feed/week.json)
+- [Calendar file (iCal)](https://waterfordpubs.ie/feed/events.ics)
+- [Sitemap](https://waterfordpubs.ie/sitemap.xml)
+
+Feeds are free to use with a visible credit and link to https://waterfordpubs.ie.
+
+## Notes
+- Covers Waterford City only, not the wider county.
+- Where a pub's details have not been confirmed, its page says so.
+- Featured and sponsored placements are always labelled.

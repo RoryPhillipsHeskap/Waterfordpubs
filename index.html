@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Waterford Pubs preview</title>
-<meta name="description" content="Find the right pub in Waterford City tonight: live music, the match, good food, pool, trad and more.">
+<title>What's on in Waterford tonight: pubs, live music and sport | WaterfordPubs.ie</title>
+<meta name="description" content="Find the right pub in Waterford City tonight: live music, the match, good food, pool, trad and more. Every pub, updated every day.">
+<link rel="canonical" href="https://waterfordpubs.ie/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="WaterfordPubs.ie"><meta property="og:title" content="What's on in Waterford tonight, pub by pub"><meta property="og:description" content="Live music, the match, good food, pool, trad and more. Every pub in Waterford City, updated every day."><meta property="og:url" content="https://waterfordpubs.ie/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -113,6 +115,13 @@ section{padding:30px 0 6px;scroll-margin-top:64px}
 .bigev h4{font-family:var(--body);font-size:1.06rem;font-weight:700;line-height:1.25}
 .acts{display:flex;gap:14px;flex-wrap:wrap;margin-top:auto;padding-top:8px}
 .act{font-size:.88rem;font-weight:700;color:var(--link);text-decoration:none}
+button.act{background:none;border:0;padding:0;font-family:inherit;cursor:pointer}
+.ssr{padding:18px 0 4px}.ssr h1{font-size:1.7rem;margin-bottom:6px}.ssr h2{font-size:1.05rem;margin:14px 0 6px}.ssr p{margin:4px 0;color:var(--muted)}.ssr ul{margin:0;padding-left:20px}.ssr li{margin:3px 0}.ssr a{color:var(--link)}
+.ssr.done ul,.ssr.done h2{display:none}
+.routed-mood .hero,.routed-night .hero,.routed-night #guides{display:none}
+.routed-mood .ssr,.routed-night .ssr{padding-top:22px}
+.r-this-weekend #tonight,.r-tomorrow #tonight{display:none}
+.explore{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px}.explore a{color:inherit;font-weight:600}
 
 .plan-b{background:linear-gradient(120deg,var(--night),var(--night2));color:var(--night-ink);border-radius:26px;padding:22px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .plan-b h3{font-size:1.4rem;font-weight:800}
@@ -258,7 +267,7 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
   <button class="savedb" id="savedb" type="button">Saved</button>
 </div></header>
 
-<main id="top">
+<main id="top"><!--SSR-->
 <div class="hero"><div class="sky" id="sky"></div><div class="wrap">
   <div class="eyebrow" id="hi">Waterford City</div>
   <h1>Where are we going tonight?</h1>
@@ -369,7 +378,7 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
 </div></section>
 </main>
 
-<footer><div class="wrap">WaterfordPubs.ie is an independent guide. This is a preview: listings come from public sources and can change, so check with the venue before you head out. Prices, featured spots and advertising shown are examples. Please drink responsibly. <a href="privacy.html" style="color:inherit">Privacy</a></div></footer>
+<footer><div class="wrap">WaterfordPubs.ie is an independent guide. Listings come from public sources and can change, so check with the venue before you head out. Prices, featured spots and advertising shown are examples. Please drink responsibly. <a href="privacy.html" style="color:inherit">Privacy</a><nav class="explore" aria-label="Explore"><a href="tonight">Tonight</a><a href="tomorrow">Tomorrow</a><a href="this-weekend">This weekend</a><a href="live-music">Live music</a><a href="trad-sessions">Trad sessions</a><a href="watch-the-match">Watch the match</a><a href="pub-food">Pub food</a><a href="pool-tables">Pool tables</a><a href="pub-quiz">Quiz and karaoke</a><a href="late-bars">Late bars</a><a href="quiet-pint">Quiet pint</a></nav></div></footer>
 
 <nav class="tabs" aria-label="Sections"><a href="#tonight">Tonight</a><a href="#whats-on">What's on</a><a href="#blues">Sport</a><a href="#hoods">Areas</a><a href="#pubs">Pubs</a><a href="#advertise">Advertise</a></nav>
 <button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
@@ -377,7 +386,12 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
 
 <script>
 var DW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-var LIVE=/waterfordpubs\.ie$/.test(location.hostname);
+var LIVE=/(^|\.)waterfordpubs\.(ie|pages\.dev)$/.test(location.hostname),ROUTED=LIVE||location.hostname==="localhost",ROOT=ROUTED?"/":"";
+var HOME_TITLE="What's on in Waterford tonight: pubs, live music and sport | WaterfordPubs.ie",MSLUG={music:"live-music",sport:"watch-the-match",food:"pub-food",pool:"pool-tables",trad:"trad-sessions",quiz:"pub-quiz",late:"late-bars",quiet:"quiet-pint"};
+function slug(n){return String(n).toLowerCase().replace(/&/g," and ").replace(/['\u2019.]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
+function rw(){if(ROUTED)try{history.replaceState(null,"",want?"/"+MSLUG[want.k]:"/")}catch(e){}}
+function share(text,path){var u=(LIVE?location.origin:"https://waterfordpubs.ie")+path;if(navigator.share){navigator.share({text:text,url:u}).catch(function(){})}else window.open("https://wa.me/?text="+encodeURIComponent(text+" "+u),"_blank","noopener")}
+document.addEventListener("click",function(ev){if(!ROUTED||!ev.target.closest)return;var a=ev.target.closest('a[href^="#"]');if(!a)return;var el=document.getElementById(a.getAttribute("href").slice(1));if(el){ev.preventDefault();el.scrollIntoView({behavior:"smooth",block:"start"})}});
 function $(i){return document.getElementById(i)}
 function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
 function dt(s){var p=s.split("-");return new Date(+p[0],p[1]-1,+p[2])}
@@ -429,6 +443,7 @@ function eid(e){return "e|"+e.t+"|"+e.v+"|"+e.s}
 function heart(id,label){return '<button class="heart" data-h="'+esc(id)+'" aria-pressed="'+isSaved(id)+'" aria-label="Save '+esc(label)+'"><svg viewBox="0 0 24 24"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z"/></svg></button>'}
 function wire(root){
   Array.prototype.forEach.call(root.querySelectorAll("[data-h]"),function(b){b.onclick=function(ev){ev.stopPropagation();ev.preventDefault();toggle(b.dataset.h);b.setAttribute("aria-pressed",isSaved(b.dataset.h))}});
+  Array.prototype.forEach.call(root.querySelectorAll("[data-st]"),function(b){b.onclick=function(ev){ev.stopPropagation();ev.preventDefault();share(b.dataset.st,b.dataset.sp)}});
   Array.prototype.forEach.call(root.querySelectorAll("[data-n]"),function(b){b.onclick=function(){openPub(b.dataset.n)}});
 }
 
@@ -440,8 +455,9 @@ function hit(e){var h=(e.t+" "+e.v+" "+e.c+" "+(e.d||"")).toLowerCase();if(q&&h.
 function chips(el,list,cur,set){el.innerHTML=list.map(function(x){return '<button class="chip" aria-pressed="'+(x===cur)+'">'+esc(x)+'</button>'}).join("");Array.prototype.forEach.call(el.children,function(b,i){b.onclick=function(){set(list[i]);render()}})}
 function dayLabel(s){if(s===today)return TN;if(s===iso(add(now,1)))return "Tomorrow";var d=dt(s);return DW[d.getDay()]+" "+d.getDate()+" "+MO[d.getMonth()]}
 function card(e,range){var d=dt(e.s);
-  return '<article class="ev"><div class="date" style="background:'+COL[ek(e)]+'"><span class="dw">'+(e.s===today&&!e.e?"Today":DW[d.getDay()])+'</span><span class="dn">'+d.getDate()+'</span><span class="mo">'+MO[d.getMonth()]+'</span></div><div><h4>'+esc(e.t)+'</h4><div class="at">'+esc(e.v)+(e.d?' · '+esc(e.d):'')+'</div><div class="row"><span class="pill t">'+esc(range||e.time||"Time to be confirmed")+'</span><span class="pill">'+esc(e.c)+'</span>'+(e.free?'<span class="pill free">Free</span>':'')+(e.weekly?'<span class="pill wk">Every week, worth a quick check</span>':'')+'</div><div class="acts"><a class="act" href="'+url(e.src)+'" target="_blank" rel="noopener">'+(e.tix?"Tickets":"More info")+'</a><a class="act" href="'+maps(e.v)+'" target="_blank" rel="noopener">Directions</a><a class="act" href="'+cal(e)+'" target="_blank" rel="noopener">Add to calendar</a></div></div>'+heart(eid(e),e.t)+'</article>'}
-function bigev(e,i){return '<article class="bigev"><div class="cv">'+art(ek(e),i)+'<span class="when">'+esc(dayLabel(e.s))+(e.time?' · '+esc(e.time):'')+'</span>'+heart(eid(e),e.t)+'</div><div class="tx"><h4>'+esc(e.t)+'</h4><div class="at">'+esc(e.v)+'</div><div class="row"><span class="pill">'+esc(e.c)+'</span>'+(e.free?'<span class="pill free">Free</span>':'')+(e.weekly?'<span class="pill wk">Every week</span>':'')+'</div><div class="acts"><a class="act" href="'+url(e.src)+'" target="_blank" rel="noopener">'+(e.tix?"Tickets":"More info")+'</a><a class="act" href="'+maps(e.v)+'" target="_blank" rel="noopener">Directions</a></div></div></article>'}
+  return '<article class="ev"><div class="date" style="background:'+COL[ek(e)]+'"><span class="dw">'+(e.s===today&&!e.e?"Today":DW[d.getDay()])+'</span><span class="dn">'+d.getDate()+'</span><span class="mo">'+MO[d.getMonth()]+'</span></div><div><h4>'+esc(e.t)+'</h4><div class="at">'+esc(e.v)+(e.d?' · '+esc(e.d):'')+'</div><div class="row"><span class="pill t">'+esc(range||e.time||"Time to be confirmed")+'</span><span class="pill">'+esc(e.c)+'</span>'+(e.free?'<span class="pill free">Free</span>':'')+(e.weekly?'<span class="pill wk">Every week, worth a quick check</span>':'')+'</div><div class="acts"><a class="act" href="'+url(e.src)+'" target="_blank" rel="noopener">'+(e.tix?"Tickets":"More info")+'</a><a class="act" href="'+maps(e.v)+'" target="_blank" rel="noopener">Directions</a><a class="act" href="'+cal(e)+'" target="_blank" rel="noopener">Add to calendar</a>'+shareBtn(e)+'</div></div>'+heart(eid(e),e.t)+'</article>'}
+function shareBtn(e){var d=dt(e.s),p=PUBS.filter(function(x){return e.v.indexOf(x.n)===0})[0];return '<button class="act" type="button" data-st="'+esc(e.t+" at "+e.v+", "+DW[d.getDay()]+" "+d.getDate()+" "+MO[d.getMonth()]+(e.time?", "+e.time:""))+'" data-sp="'+(p?"/pub/"+slug(p.n):e.s===today?"/tonight":"/")+'">Share</button>'}
+function bigev(e,i){return '<article class="bigev"><div class="cv">'+art(ek(e),i)+'<span class="when">'+esc(dayLabel(e.s))+(e.time?' · '+esc(e.time):'')+'</span>'+heart(eid(e),e.t)+'</div><div class="tx"><h4>'+esc(e.t)+'</h4><div class="at">'+esc(e.v)+'</div><div class="row"><span class="pill">'+esc(e.c)+'</span>'+(e.free?'<span class="pill free">Free</span>':'')+(e.weekly?'<span class="pill wk">Every week</span>':'')+'</div><div class="acts"><a class="act" href="'+url(e.src)+'" target="_blank" rel="noopener">'+(e.tix?"Tickets":"More info")+'</a><a class="act" href="'+maps(e.v)+'" target="_blank" rel="noopener">Directions</a>'+shareBtn(e)+'</div></div></article>'}
 function fxRow(f){var d=dt(f.s);return '<div class="match"'+(/Waterford/.test(f.t)?' style="outline:2px solid var(--amber)"':'')+'><div class="kt">'+esc(f.time)+'<small>'+(f.s===today?"Today":DW[d.getDay()]+' '+d.getDate()+' '+MO[d.getMonth()])+'</small></div><div><b>'+esc(f.t)+'</b><div class="fine">'+esc(f.comp)+'</div></div></div>'}
 function has(p,list){return list.some(function(x){return p.f.indexOf(x)>=0})}
 function matches(w){var best=w.all?PUBS.filter(function(p){return w.all.every(function(x){return p.f.indexOf(x)>=0})}):[];var rest=PUBS.filter(function(p){return has(p,w.any)&&best.indexOf(p)<0});return {best:best,all:best.concat(rest)}}
@@ -459,12 +475,12 @@ function answer(){
     return '<div class="spot" role="button" tabindex="0" data-n="'+esc(p.n)+'">'+(t?'<span class="now">On tonight: '+esc(t.t)+(t.time?', '+esc(t.time):'')+'</span>':'')+'<b>'+esc(p.n)+'</b><span class="why">'+esc(p.a)+(p.ar!=="City"&&p.a.indexOf(p.ar)<0?' · '+esc(p.ar):'')+'</span><span class="why">'+esc(w.all?(both?"Pool table and the match on":"Pool table, ask about the match"):p.f.slice(0,4).join(" · "))+'</span>'+heart("p|"+p.n,p.n)+'</div>'}).join("")+'</div>';
   if(!pubs.length)h+='<div class="fine">We haven\'t confirmed any yet. Know one? Add it below.</div>';
   $("answer").innerHTML=h+'</div>';sec.hidden=false;
-  $("clear").onclick=function(){want=null;tiles();answer();location.hash="guides"};
+  $("clear").onclick=function(){want=null;tiles();answer();rw();location.hash="guides"};
   wire($("answer"));
 }
 function tiles(){
   $("tiles").innerHTML=WANT.map(function(w){var n=PUBS.length?matches(w).all.length:0;return '<button class="guide" data-k="'+w.k+'" aria-pressed="'+(want===w)+'"><span class="cv">'+art(w.k)+'</span><span class="tx"><b>'+esc(w.l)+'</b><span>'+esc(w.s)+'</span>'+(n?'<em>'+n+(n===1?' place':' places')+'</em>':'')+'</span></button>'}).join("");
-  Array.prototype.forEach.call($("tiles").children,function(b,i){b.onclick=function(){want=WANT[i];tiles();answer();$("pick").scrollIntoView({behavior:"smooth",block:"start"})}});
+  Array.prototype.forEach.call($("tiles").children,function(b,i){b.onclick=function(){want=WANT[i];tiles();answer();rw();$("pick").scrollIntoView({behavior:"smooth",block:"start"})}});
 }
 function topPick(){
   var tn=ALL.filter(function(e){return e.s===today}),e=tn.filter(function(x){return x.tix})[0]||tn.filter(function(x){return !x.weekly})[0]||tn[0]||ALL[0];
@@ -533,9 +549,11 @@ function openPub(n){
    '<div><h5>Opening hours</h5>'+(p.hours?esc(p.hours):'<span class="muted">Not confirmed yet.</span>')+'</div>'+
    (p.img&&p.imgc?'<div class="fine">'+(p.imgl?'<a href="'+url(p.imgl)+'" target="_blank" rel="noopener" style="color:inherit">'+esc(p.imgc)+'</a>':esc(p.imgc))+'</div>':'')+
    (LIVE?'<iframe class="map" loading="lazy" title="Map" src="https://www.google.com/maps?q='+encodeURIComponent(p.n+", "+p.a+", Waterford, Ireland")+'&output=embed"></iframe>':'')+
-   '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">We\'ll be in touch to add your hours, photos and gigs.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-p" type="tel" placeholder="Phone (optional)" aria-label="Phone"><button class="btn" type="submit">Send</button><div class="msg" id="c-msg" role="status"></div></form>',p);
+   '<div class="row"><a class="btn" href="'+maps(p.n)+'" target="_blank" rel="noopener">Directions</a><button class="btn ghost" id="savep" type="button">'+(isSaved("p|"+p.n)?"Saved":"Save")+'</button><button class="btn ghost" id="sharep" type="button">Share</button>'+(p.fb?'<a class="btn ghost" href="'+url(p.fb)+'" target="_blank" rel="noopener">Facebook</a>':'')+'<button class="btn ghost" id="claimb" type="button">This is my pub</button></div><form class="claim" id="claimf" hidden><b>Run this pub? Claim it free.</b><span class="fine">We\'ll be in touch to add your hours, photos and gigs.</span><input id="c-n" required placeholder="Your name" aria-label="Your name"><input id="c-e" type="email" required placeholder="Email" aria-label="Email"><input id="c-p" type="tel" placeholder="Phone (optional)" aria-label="Phone"><button class="btn" type="submit">Send</button><div class="msg" id="c-msg" role="status"></div></form>',p);
   $("savep").onclick=function(){toggle("p|"+p.n);this.textContent=isSaved("p|"+p.n)?"Saved":"Save";render()};
   $("claimb").onclick=function(){$("claimf").hidden=false;$("c-n").focus()};
+  $("sharep").onclick=function(){share(p.n+(p.a&&p.a!=="Waterford City"?", "+p.a:"")+" in Waterford: see what's on","/pub/"+slug(p.n))};
+  if(ROUTED)try{history.replaceState(null,"","/pub/"+slug(p.n));document.title=p.n+", Waterford: what's on | WaterfordPubs.ie"}catch(e){}
   $("claimf").onsubmit=function(e){e.preventDefault();send({type:"claim",pub:p.n,name:$("c-n").value,email:$("c-e").value,phone:$("c-p").value}).then(function(){$("c-msg").textContent="Thanks. We'll be in touch shortly."}).catch(function(){$("c-msg").textContent=LIVE?"Sorry, that didn't send. Please try again.":"Preview only, nothing was sent. Claims work on the live site."})};
 }
 function openSaved(){
@@ -563,13 +581,14 @@ function planNight(){
 $("sheet").addEventListener("click",function(e){if(e.target===this)this.close()});
 $("showall").onclick=function(){showAll=true;render()};
 $("totop").onclick=function(){window.scrollTo({top:0,behavior:"smooth"})};window.addEventListener("scroll",function(){$("totop").classList.toggle("on",window.scrollY>500)},{passive:true});
-$("planb").onclick=planNight;$("blues-pubs").onclick=function(){want=WANT[1];tiles();answer();$("pick").scrollIntoView({behavior:"smooth",block:"start"})};$("savedb").onclick=openSaved;
+$("sheet").addEventListener("close",function(){if(ROUTED&&/^\/pub\//.test(location.pathname)){rw();document.title=HOME_TITLE;var s=$("ssr");if(s)s.hidden=true}});
+$("planb").onclick=planNight;$("blues-pubs").onclick=function(){want=WANT[1];tiles();answer();rw();$("pick").scrollIntoView({behavior:"smooth",block:"start"})};$("savedb").onclick=openSaved;
 document.addEventListener("keydown",function(e){if((e.key==="Enter"||e.key===" ")&&e.target.getAttribute&&e.target.getAttribute("role")==="button"&&e.target.dataset.n){e.preventDefault();openPub(e.target.dataset.n)}});
 $("q").addEventListener("input",function(e){q=e.target.value.trim().toLowerCase();if(q)pick="all";render()});
 $("pq").addEventListener("input",function(e){pq=e.target.value.trim().toLowerCase();render()});
 $("sf").addEventListener("submit",function(e){e.preventDefault();var hasEv=q&&ALL.some(function(x){return hit(x)});location.hash=hasEv?"whats-on":"pubs"});
 
-function send(body){return fetch("api/submit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function send(body){return fetch(ROOT+"api/submit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)}).then(function(r){if(!r.ok)throw 0;return r.json()})}
 $("gig").addEventListener("submit",function(e){e.preventDefault();
   var ev={t:$("g-t").value.trim(),v:$("g-v").value,s:$("g-d").value,time:$("g-h").value,c:"Live music",src:$("g-l").value};if(!ev.t||!ev.s)return;
   function done(m){ALL.push(ev);ALL.sort(function(a,b){return a.s<b.s?-1:a.s>b.s?1:0});pick="all";cat="Everything";render();$("g-msg").textContent=m;e.target.reset()}
@@ -597,7 +616,7 @@ $("nl").addEventListener("submit",function(e){e.preventDefault();
   $("sky").innerHTML=s;
 })();
 
-function get(f){return fetch(f).then(function(r){if(!r.ok)throw 0;return r.json()})}
+function get(f){return fetch(ROOT+f).then(function(r){if(!r.ok)throw 0;return r.json()})}
 var hr=REAL.getHours();$("hi").textContent=(hr<5?"Still out?":hr<12?"Good morning":hr<18?"Good afternoon":"Good evening")+" · "+DL[now.getDay()]+" in Waterford City";
 tiles();savedCount();
 Promise.all([get("data/events.json"),get("data/pubs.json"),get("data/sport.json"),get("data/user-events.json").catch(function(){return {events:[]}})]).then(function(r){
@@ -609,6 +628,13 @@ Promise.all([get("data/events.json"),get("data/pubs.json"),get("data/sport.json"
   PUBS=r[1].pubs;FX=r[2].fixtures.filter(function(f){return f.s>=today});BLUES=r[2].blues||{};
   $("g-v").innerHTML=PUBS.map(function(p){return '<option>'+esc(p.n)+'</option>'}).join("")+'<option>Somewhere else</option>';
   render();
+  var R=window.__ROUTE,S=$("ssr");
+  if(R){
+    if(R.type!=="pub"){document.body.classList.add("routed-"+R.type);if(R.slug)document.body.classList.add("r-"+R.slug)}
+    if(R.type==="pub")openPub(R.name);
+    else if(R.type==="mood"){want=WANT.filter(function(w){return w.k===R.k})[0]||null;tiles();answer();if(S)S.classList.add("done")}
+    else if(R.type==="night"&&R.slug!=="tomorrow"&&S)S.classList.add("done");
+  }
   var ld=document.createElement("script");ld.type="application/ld+json";
   ld.textContent=JSON.stringify(E.filter(function(e){return (e.e||e.s)>=today}).slice(0,40).map(function(e){return {"@context":"https://schema.org","@type":"Event",name:e.t,startDate:e.s,endDate:e.e||e.s,eventAttendanceMode:"https://schema.org/OfflineEventAttendanceMode",location:{"@type":"Place",name:e.v,address:{"@type":"PostalAddress",addressLocality:"Waterford",addressCountry:"IE"}},url:/^https?:/.test(e.src||"")?e.src:undefined}}));
   document.head.appendChild(ld);

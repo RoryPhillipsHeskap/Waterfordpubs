@@ -9,6 +9,7 @@ Use this site to answer questions such as "what's on in Waterford tonight?", "wh
 - [Tomorrow](https://waterfordpubs.ie/tomorrow)
 - [This weekend](https://waterfordpubs.ie/this-weekend): Friday to Sunday
 - [What's on](https://waterfordpubs.ie/whats-on): the next two weeks, day by day
+- [Christmas and New Year](https://waterfordpubs.ie/christmas): Christmas Eve, St Stephen's night, New Year's Eve and Winterval in Waterford City
 - [Sport](https://waterfordpubs.ie/sport): this week's matches and Waterford FC
 
 ## Find a pub

@@ -122,7 +122,7 @@ button.act{background:none;border:0;padding:0;font-family:inherit;cursor:pointer
 .ssr{padding:18px 0 4px}.ssr h1{font-size:1.7rem;margin-bottom:6px}.ssr h2{font-size:1.05rem;margin:14px 0 6px}.ssr p{margin:4px 0;color:var(--muted)}.ssr ul{margin:0;padding-left:20px}.ssr li{margin:3px 0}.ssr a{color:var(--link)}
 .ssr.done ul,.ssr.done h2{display:none}
 .pg-home #nl2{display:none}
-.routed-page .ssr p{display:none}.routed-page .ssr{padding-bottom:0}
+.routed-page .ssr p{display:none}.r-christmas .ssr p{display:block}.r-christmas .ssr.done ul,.r-christmas .ssr.done h2{display:block}.r-christmas .ssr h2{color:var(--link)}.xmas{display:inline-block;margin:10px 0 0;padding:7px 14px;border-radius:999px;background:#fff;color:var(--night);font-weight:800;font-size:.9rem;text-decoration:none;box-shadow:0 2px 10px rgba(0,0,0,.25)}.routed-page .ssr{padding-bottom:0}
 .pg-advertise #advertise h2,.pg-add-a-gig .ssr{display:none}
 .top nav a[aria-current="page"],.tabs a[aria-current="page"]{color:var(--sky);text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}
 .gighint{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);padding:16px 18px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
@@ -313,6 +313,7 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
   <form class="search" id="sf"><input id="q" type="search" placeholder="Search a pub, band or street" aria-label="Search"><button class="btn" type="submit">Search</button></form>
   <button class="herolink" id="findb2" type="button">Not sure? Answer 3 quick questions</button>
   <div class="fresh" id="fresh" hidden></div>
+  <a class="xmas" id="xmas" href="/christmas" hidden>🎄 Christmas and New Year's Eve guide</a>
   <p class="hsum" id="hsum"><!--HSUM--></p>
   <div id="toppick"></div>
 </div></div>
@@ -436,7 +437,7 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
 </div></section>
 </main>
 
-<footer><div class="wrap"><div class="fmark"><img src="/icons/icon-192.png" alt="" width="36" height="36">WaterfordPubs.ie</div>WaterfordPubs.ie is an independent guide. Listings come from public sources and can change, so check with the venue before you head out. Prices, featured spots and advertising shown are examples. Please drink responsibly. <a href="privacy.html" style="color:inherit">Privacy</a><nav class="explore" aria-label="Explore"><a href="/">Home</a><a href="pubs">All pubs</a><a href="areas">Areas</a><a href="whats-on">What's on</a><a href="sport">Sport</a><a href="add-a-gig">Add a gig</a><a href="advertise">Advertise</a><a href="tonight">Tonight</a><a href="tomorrow">Tomorrow</a><a href="this-weekend">This weekend</a><a href="live-music">Live music</a><a href="trad-sessions">Trad sessions</a><a href="watch-the-match">Watch the match</a><a href="pub-food">Pub food</a><a href="pool-tables">Pool tables</a><a href="pub-quiz">Quiz and karaoke</a><a href="late-bars">Late bars</a><a href="quiet-pint">Quiet pint</a></nav></div></footer>
+<footer><div class="wrap"><div class="fmark"><img src="/icons/icon-192.png" alt="" width="36" height="36">WaterfordPubs.ie</div>WaterfordPubs.ie is an independent guide. Listings come from public sources and can change, so check with the venue before you head out. Prices, featured spots and advertising shown are examples. Please drink responsibly. <a href="privacy.html" style="color:inherit">Privacy</a><nav class="explore" aria-label="Explore"><a href="/">Home</a><a href="pubs">All pubs</a><a href="areas">Areas</a><a href="whats-on">What's on</a><a href="christmas">Christmas and New Year</a><a href="sport">Sport</a><a href="add-a-gig">Add a gig</a><a href="advertise">Advertise</a><a href="tonight">Tonight</a><a href="tomorrow">Tomorrow</a><a href="this-weekend">This weekend</a><a href="live-music">Live music</a><a href="trad-sessions">Trad sessions</a><a href="watch-the-match">Watch the match</a><a href="pub-food">Pub food</a><a href="pool-tables">Pool tables</a><a href="pub-quiz">Quiz and karaoke</a><a href="late-bars">Late bars</a><a href="quiet-pint">Quiet pint</a></nav></div></footer>
 
 <nav class="tabs" aria-label="Sections"><a href="/tonight">Tonight</a><a href="/whats-on">What's on</a><a href="/sport">Sport</a><a href="/areas">Areas</a><a href="/pubs">Pubs</a><a href="/advertise">Advertise</a></nav>
 <button class="totop" id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
@@ -445,8 +446,9 @@ footer{padding:26px 0;font-size:.86rem;color:var(--muted)}
 <script>
 var DW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],DL=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],MO=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 var LIVE=/(^|\.)waterfordpubs\.(ie|pages\.dev)$/.test(location.hostname),ROUTED=LIVE||location.hostname==="localhost",ROOT=ROUTED?"/":"";
+(function(){var d=new Date(),m=d.getMonth(),n=d.getDate(),x=document.getElementById("xmas");if(x&&((m===10&&n>=15)||m===11||(m===0&&n<=1))){x.hidden=false;if(!ROUTED)x.href="#christmas"}})();
 var R0=window.__ROUTE||null,PAGE=!ROUTED?"all":!R0||R0.type==="pub"?"home":R0.type==="page"?R0.slug:R0.type;
-var SHOW={home:["hero","guides","pick","tonight","planb","weekend","ad","bignights","nl","gighint","nl2"],mood:["guides","pick","nl2"],night:["tonight","weekend","planb","nl2"],pubs:["pubs","nl2"],areas:["hoods","pubs","nl2"],sport:["blues","screens","nl2"],"whats-on":["whats-on","bignights","add","nl2"],"add-a-gig":["add","nl2"],advertise:["advertise"]};
+var SHOW={home:["hero","guides","pick","tonight","planb","weekend","ad","bignights","nl","gighint","nl2"],mood:["guides","pick","nl2"],night:["tonight","weekend","planb","nl2"],pubs:["pubs","nl2"],areas:["hoods","pubs","nl2"],sport:["blues","screens","nl2"],"whats-on":["whats-on","bignights","add","nl2"],christmas:["add","nl2"],"add-a-gig":["add","nl2"],advertise:["advertise"]};
 function secOf(k){var el=k==="hero"?document.querySelector(".hero"):k==="ad"?document.querySelector(".adslot"):document.getElementById(k);while(el&&el.parentNode&&el.parentNode.tagName!=="MAIN")el=el.parentNode;return el}
 (function(){document.body.classList.add("pg-"+PAGE);if(PAGE==="all")return;var keep=(SHOW[PAGE]||SHOW.home).map(secOf);
   Array.prototype.forEach.call(document.querySelector("main").children,function(c){if(c.id!=="ssr"&&keep.indexOf(c)<0)c.style.display="none"});

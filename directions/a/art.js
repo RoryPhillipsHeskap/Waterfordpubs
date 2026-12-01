@@ -12,9 +12,10 @@ function signArt(p) {
   if (k === 3) for (i = 0; i < 18; i++) { var a = i * Math.PI / 9, b = a + Math.PI / 18; s += '<path d="M200 150 L' + (200 + 400 * Math.cos(a)) + " " + (150 + 400 * Math.sin(a)) + " L" + (200 + 400 * Math.cos(b)) + " " + (150 + 400 * Math.sin(b)) + 'Z" fill="' + fg + '"/>'; }
   if (k === 4) for (i = 0; i < 9; i++) s += '<path d="M-20 ' + (i * 38 + 6) + ' q35 -22 70 0 t70 0 t70 0 t70 0 t70 0 t70 0 t70 0" fill="none" stroke="' + fg + '" stroke-width="11"/>';
   var sh = (h >> 8) % 3, plate = bg === W || bg === L ? N : W, ink = plate === W ? N : W;
+  s += '<g class="plate">';
   s += sh === 0 ? '<circle cx="200" cy="150" r="96" fill="' + plate + '" stroke="' + ink + '" stroke-width="6"/><circle cx="200" cy="150" r="82" fill="none" stroke="' + ink + '" stroke-width="2"/>'
     : sh === 1 ? '<path d="M112 62h176v96c0 52-44 78-88 92-44-14-88-40-88-92z" fill="' + plate + '" stroke="' + ink + '" stroke-width="6"/>'
       : '<rect x="96" y="76" width="208" height="148" fill="' + plate + '" stroke="' + ink + '" stroke-width="6"/><rect x="108" y="88" width="184" height="124" fill="none" stroke="' + ink + '" stroke-width="2"/>';
-  s += '<text x="200" y="' + (sh === 1 ? 172 : 184) + '" text-anchor="middle" font-family="Archivo,Arial Narrow,sans-serif" font-stretch="62%" font-weight="900" font-size="' + (ini.length > 1 ? 104 : 120) + '" fill="' + ink + '">' + WP.esc(ini) + "</text></svg>";
+  s += '<text x="200" y="' + (sh === 1 ? 172 : 184) + '" text-anchor="middle" font-family="Archivo,Arial Narrow,sans-serif" font-stretch="62%" font-weight="900" font-size="' + (ini.length > 1 ? 104 : 120) + '" fill="' + ink + '">' + WP.esc(ini) + "</text></g></svg>";
   return s + (p.img ? '<img src="' + WP.esc(p.img) + '" alt="' + WP.esc(p.n) + '" loading="lazy" onerror="this.remove()">' : "");
 }

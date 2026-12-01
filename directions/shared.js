@@ -95,12 +95,12 @@
 
   /* Review strip so the three samples are easy to compare. Not part of any design. */
   function reviewBar(cur) {
-    var names = { a: "Tonight's Bill", b: "The River", c: "Blue & White" }, isPub = /pub\.html/.test(location.pathname);
+    var names = { a: "Tonight's Bill", b: "The River", c: "Blue & White", d: "The mix (C top, A body)" }, isPub = /pub\.html/.test(location.pathname);
     var dark = document.documentElement.getAttribute("data-theme") || (window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
     var el = document.createElement("div"); el.className = "reviewbar";
     el.style.cssText = "display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;justify-content:center;padding:6px 10px;background:#000;color:#fff;font:600 12px/1.6 system-ui,sans-serif;position:relative;z-index:50";
     el.innerHTML = '<span style="opacity:.7">Sample ' + cur.toUpperCase() + ": " + names[cur] + "</span>" +
-      ["a", "b", "c"].filter(function (k) { return k !== cur; }).map(function (k) { return '<a style="color:#8fc0ff" href="../' + k + "/" + (isPub ? "pub.html" + location.search.replace(/[?&](now|theme)=[^&]*/g, "") : "") + '">See ' + k.toUpperCase() + "</a>"; }).join("") +
+      ["a", "b", "c", "d"].filter(function (k) { return k !== cur; }).map(function (k) { return '<a style="color:#8fc0ff" href="../' + k + "/" + (isPub ? "pub.html" + location.search.replace(/[?&](now|theme)=[^&]*/g, "") : "") + '">See ' + k.toUpperCase() + "</a>"; }).join("") +
       '<a style="color:#8fc0ff" href="?' + (isPub ? "p=" + (qs.get("p") || "") + "&" : "") + "theme=" + (dark === "dark" ? "light" : "dark") + '">' + (dark === "dark" ? "Light version" : "Dark version") + "</a>" +
       '<a style="color:#8fc0ff" href="?' + (isPub ? "p=" + (qs.get("p") || "") + "&" : "") + "now=" + (fake ? "off" : "21:10") + '">' + (fake ? "Back to real time" : "Pretend it's 9:10pm") + "</a>" +
       '<a style="color:#8fc0ff" href="../">All samples</a>';

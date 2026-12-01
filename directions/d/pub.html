@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-IE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Sample D: pub page | WaterfordPubs.ie</title>
+<meta name="theme-color" content="#0b2147">
+<link rel="icon" type="image/png" href="/icons/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Unbounded:wght@900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../a/style.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar"><div class="wrap">
+  <a class="brand" href="./"><img src="/icons/icon-192.png" alt="" width="36" height="36"><span>Waterford<b>Pubs</b>.ie</span></a>
+  <nav class="top" aria-label="Main"><a href="./">Tonight</a><a href="#" data-sample="opens What's on">What's on</a><a href="#" data-sample="opens Sport">Sport</a><a href="#" data-sample="opens Areas">Areas</a><a href="#" data-sample="opens Pubs" aria-current="page">Pubs</a><a href="#" data-sample="opens Advertise">Advertise</a></nav>
+  <button class="saved" type="button" data-sample="opens your saved pubs and gigs" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z"/></svg>Saved <span data-savedcount></span></button>
+</div></header>
+
+<main class="wrap" id="page"></main>
+
+<nav class="tabs" aria-label="Sections"><a href="./">Tonight</a><a href="#" data-sample="opens What's on">What's on</a><a href="#" data-sample="opens Sport">Sport</a><a href="#" data-sample="opens Areas">Areas</a><a href="#" data-sample="opens Pubs" aria-current="page">Pubs</a><a href="#" data-sample="opens Advertise">Advertise</a></nav>
+<button id="totop" type="button" aria-label="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="../shared.js"></script>
+<script src="../a/art.js"></script>
+<script>
+WP.reviewBar("d");
+var e = WP.esc;
+WP.load().then(function (S) {
+  var p = WP.pubBySlug(WP.qs.get("p") || "tullys-bar") || WP.pubBySlug("tullys-bar"), up = WP.eventsAt(p).slice(0, 8), good = WP.goodFor(p);
+  var where = e(p.a) + (p.ar !== "City" && p.a.indexOf(p.ar) < 0 ? "</span><span>" + e(p.ar) : "");
+  var chk = [p.checked, p.igchecked].filter(Boolean).sort().pop();
+  document.title = p.n + " | Sample D";
+  document.getElementById("page").innerHTML =
+    '<a class="back" href="./">&larr;&nbsp; Back to tonight</a>' +
+    '<div class="phero"><div class="sign" id="sign">' + signArt(p) + '</div><section class="phead"><p class="kicker" style="margin-top:18px"><span>' + where + "</span></p>" +
+    '<h1 class="c" style="--n:' + Math.max(6, Math.min(p.n.length, 12)) + '">' + e(p.n) + "</h1>" + (p.d ? '<p class="desc">' + e(p.d) + "</p>" : "") +
+    '<div class="acts"><a class="btn" href="' + WP.maps(p.n) + '" target="_blank" rel="noopener">Directions</a>' + WP.heart("p|" + p.n, p.n).replace("</button>", "Save</button>") +
+    '<button class="btn line" type="button" data-sample="opens your phone\'s share menu">Share</button>' + (p.fb ? '<a class="btn line" href="' + e(p.fb) + '" target="_blank" rel="noopener">Facebook</a>' : "") + "</div></section></div>" +
+    '<div class="pcols"><section class="sec"><h2 class="c">On here<small>' + (up.length ? "The next two weeks at " + e(p.n) + "." : "Nothing listed yet.") + '</small></h2><div class="evs" style="margin-top:14px">' +
+    (up.map(function (x, i) { var st = WP.status(x), d = WP.dt(x.s);
+      return '<article class="ev" style="--i:' + i + '"><span class="t">' + d.getDate() + "<small>" + WP.DW[d.getDay()].toUpperCase() + "</small></span><div>" + (st ? '<span class="stick">' + (st.k === "now" ? "<i></i>" : "") + st.t + "</span>" : "") +
+        '<span class="lnk">' + e(x.t) + '</span><span class="v">' + e(x.time || "Time to be confirmed") + " &middot; " + e(x.c) + (x.weekly ? " &middot; Every week" : "") + "</span></div>" + WP.heart("e|" + x.t + "|" + x.v + "|" + x.s, x.t) + "</article>"; }).join("") || '<p class="empty">Run this pub? Claim it below and your gigs show here the moment you add them.</p>') + "</div></section>" +
+    '<section class="sec"><h2 class="c">Good for</h2><div class="goodfor c">' + (good.map(function (m) { return '<a href="#" data-sample="opens the ' + e(m.l) + ' page">' + e(m.l) + "</a>"; }).join("") || '<span style="font:400 1rem var(--body);text-transform:none;color:var(--mute)">Still gathering details.</span>') + "</div>" +
+    '<ul class="facts">' + p.facts.map(function (f) { return "<li>" + e(f) + "</li>"; }).join("") + "<li>Opening hours: " + (p.hours ? e(p.hours) : "not confirmed yet") + "</li></ul>" +
+    '<p class="fine">' + (p.verified ? "Details confirmed by the pub itself." : chk ? "Details checked on the pub's own page, " + e(WP.shortDate(chk)) + "." : "Details come from public guides and may be out of date.") + "</p></section></div>" +
+    '<section class="claim rv"><h2 class="c">Is this your pub?</h2><p>Claim this page free. Add your hours, photos and gigs, and see how many people looked you up. Nothing changes until we have checked with you.</p>' +
+    '<button class="btn" type="button" id="claimb">This is my pub</button><form class="field" id="claimf" hidden><input required placeholder="Your name" aria-label="Your name"><select required aria-label="Your role"><option value="">Your role at the pub</option><option>Owner</option><option>Manager</option><option>Staff</option><option>Promoter or band</option></select><input type="tel" required placeholder="Mobile number" aria-label="Mobile number"><input type="email" required placeholder="Email" aria-label="Email"><button class="btn" type="submit">Send for checking</button><div class="msg" role="status" style="color:#fff"></div></form></section>' +
+    "<footer>WaterfordPubs.ie is an independent guide. Check with the venue before you head out. Please drink responsibly.</footer>";
+  document.getElementById("claimb").onclick = function () { document.getElementById("claimf").hidden = false; this.hidden = true; };
+  /* The sign tilts towards the pointer on a PC. */
+  var sg = document.getElementById("sign");
+  if (window.matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) {
+    sg.addEventListener("pointermove", function (ev) { var r = sg.getBoundingClientRect(); sg.style.setProperty("--ry", (((ev.clientX - r.left) / r.width - .5) * 16).toFixed(1) + "deg"); sg.style.setProperty("--rx", (-((ev.clientY - r.top) / r.height - .5) * 12).toFixed(1) + "deg"); });
+    sg.addEventListener("pointerleave", function () { sg.style.setProperty("--ry", "0deg"); sg.style.setProperty("--rx", "0deg"); });
+  }
+  WP.count(); WP.reveal(); WP.toTop();
+});
+</script>
+</body>
+</html>

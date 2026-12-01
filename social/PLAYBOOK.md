@@ -95,3 +95,7 @@ day as failed; mention it in the report.
 ## F. Report
 
 In the report email, add one line: `Playbook followed: section <B+C or D>, story <scheduled / failed / skipped>`.
+
+Then add a short block headed `Facebook: tag these by hand after 5pm` listing each venue named in today's
+caption, one per line. Where that pub has an `fb` address in `data/pubs.json`, put the address after the name.
+(Automatic posts cannot tag Facebook pages, so Rory does this himself when he has a minute.)

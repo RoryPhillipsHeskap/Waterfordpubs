@@ -42,8 +42,11 @@ Line 2: the date, as `<Weekday D Month>`. From 1 to 23 December add ` · <N> sle
 Then a blank line, then up to 5 lines: `• <title> at <venue>, <time>` (leave the time out if there is none).
 Prefer ticketed shows, named acts and trad sessions.
 
-**Tagging (Instagram caption only).** Open `data/pubs.json`. If the venue's entry has an `ig` value, write the
-venue as `<venue> (@handle)`. Use only handles found in that file. Never guess a handle.
+**Tagging (Instagram caption only).** Open `social/handles.json`. It is a list of `"pub name": "handle"`.
+Match the listing's venue to a pub name there (the feed's venue may add a room in brackets, e.g.
+"The Granville Hotel (Meagher Bar)"; match on the pub). If there is a match, write the venue as
+`<venue> (@handle)`. If the pub is not in that file, also check its `ig` value in `data/pubs.json`.
+Use only handles found in those two files. Never guess a handle; no match means no tag.
 
 Then a blank line and one question to get replies. Rotate by day of the month so it is not the same every day:
 - "Who are you bringing? Tag them 👇"

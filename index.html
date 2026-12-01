@@ -13,9 +13,10 @@
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data/events.json" as="fetch" crossorigin><link rel="preload" href="/data/pubs.json" as="fetch" crossorigin><link rel="preload" href="/data/sport.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
+<script>try{var t=localStorage.getItem("wp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script>addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__A2HS=e});</script>
-<script src="/assets/site.js?v=8" defer></script>
+<script src="/assets/site.js?v=9" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the listings</a>
@@ -23,6 +24,7 @@
   <a class="brand" href="/" aria-label="WaterfordPubs.ie home"><img src="/icons/icon-192.png" alt="" width="36" height="36"><span>Waterford<b>Pubs</b>.ie</span></a>
   <nav class="top" aria-label="Main"><a href="/tonight">Tonight</a><a href="/whats-on">What's on</a><a href="/sport">Sport</a><a href="/areas">Areas</a><a href="/pubs">Pubs</a><a href="/advertise">Advertise</a></nav>
   <a class="ib soc" href="https://www.facebook.com/profile.php?id=61597116749640" target="_blank" rel="noopener" aria-label="WaterfordPubs.ie on Facebook"><svg class="fl" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.3 0-3.9 1.4-3.9 3.9v2.300H8v3h2.5V21z"/></svg></a><a class="ib soc" href="https://www.instagram.com/waterfordpubs/" target="_blank" rel="noopener" aria-label="WaterfordPubs.ie on Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17" cy="7" r=".6"/></svg></a>
+  <button class="ib" id="themeb" type="button" data-act="theme" aria-label="Switch between light and dark"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 1 1 9.4 4a6.6 6.6 0 0 0 10.6 10.6z"/></svg></button>
   <button class="ib" type="button" data-act="search" aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button>
   <button class="ib" id="savedb" type="button" data-act="saved" aria-label="Saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z"/></svg><span id="savedn"></span></button>
 </div></header>

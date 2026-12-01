@@ -22,6 +22,22 @@
 "tix": 1
 },
 {
+"t": "SETU Xmas Session",
+"v": "Tully's Bar",
+"s": "2026-12-01",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
+},
+{
+"t": "Luke Donnelly",
+"v": "Tully's Bar",
+"s": "2026-12-02",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
+},
+{
 "t": "Sleeping Beauty, sensory-friendly panto performance",
 "v": "Theatre Royal",
 "s": "2026-12-02",
@@ -51,6 +67,14 @@
 "tix": 1
 },
 {
+"t": "Darren & Shane",
+"v": "Tully's Bar",
+"s": "2026-12-03",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
+},
+{
 "t": "Sleeping Beauty, the Waterford Panto",
 "v": "Theatre Royal",
 "s": "2026-12-03",
@@ -70,11 +94,45 @@
 "time": "9pm"
 },
 {
+"t": "Cróga",
+"v": "Tully's Bar",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
+},
+{
 "t": "Drag Queens Christmas Party",
 "v": "Bank Lane",
 "s": "2026-12-04",
 "c": "Theatre",
 "src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/"
+},
+{
+"t": "Live Music Fridays: acoustic set, then DJ Shay Searson",
+"v": "The Reg",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "8pm",
+"d": "Acoustic in the main bar, DJ till late."
+},
+{
+"t": "Scáthach",
+"v": "The Reg",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm",
+"d": "In The Reg Venue."
+},
+{
+"t": "Daria",
+"v": "Tully's Bar",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
 },
 {
 "t": "Fever 105 (80s band), then Chris & Billy",

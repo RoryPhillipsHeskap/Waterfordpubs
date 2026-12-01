@@ -41,6 +41,18 @@
   function pubHref(p) { return "/pub/" + slug(p.n); }
   function where(p) { return esc(p.a) + (p.ar !== "City" && p.a.indexOf(p.ar) < 0 ? " &middot; " + esc(p.ar) : ""); }
   function maps(n) { return "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(n + ", Waterford, Ireland"); }
+  /* Directions open a map on the page; the phone's own maps app only opens if they tap Walk or Drive. */
+  function dirLink(cls, n) { return '<a class="' + cls + '" href="' + maps(n) + '" target="_blank" rel="noopener" data-dir="' + esc(n) + '">Directions</a>'; }
+  function openDir(v) {
+    var p = PUBS.filter(function (x) { return v.indexOf(x.n) === 0; })[0], n = p ? p.n : v, ad = p && p.a && p.a !== "Waterford City" ? p.a : "";
+    var q = n + (ad ? ", " + ad : "") + ", Waterford, Ireland", Q = encodeURIComponent(q);
+    var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (/Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1);
+    var go = function (mode) { return ios ? "https://maps.apple.com/?daddr=" + Q + "&dirflg=" + (mode === "walking" ? "w" : "d") : "https://www.google.com/maps/dir/?api=1&destination=" + Q + "&travelmode=" + mode; };
+    sheet(esc(n), esc((ad ? ad + ", " : "") + "Waterford City"),
+      '<iframe class="gmap dmap" title="Map showing ' + esc(n) + '" src="https://www.google.com/maps?q=' + Q + '&z=16&output=embed"></iframe>' +
+      '<div class="btns" style="margin-top:16px"><a class="btn" href="' + go("walking") + '" target="_blank" rel="noopener">Walk there</a><a class="btn line" href="' + go("driving") + '" target="_blank" rel="noopener">Drive there</a></div>' +
+      '<p class="fine" style="margin-top:12px">The map stays here. Walk there or Drive there opens step-by-step directions in your ' + (ios ? "Maps app" : "maps app") + '.</p>');
+  }
   function cal(e) { var a = e.s.replace(/-/g, ""), b = iso(add(dt(e.s), 1)).replace(/-/g, ""); return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(e.t) + "&dates=" + a + "/" + b + "&location=" + encodeURIComponent(e.v + ", Waterford"); }
   function share(text, path) { var u = (LIVE ? location.origin : "https://waterfordpubs.ie") + path; if (navigator.share) { navigator.share({ text: text, url: u }).catch(function () { }); } else window.open("https://wa.me/?text=" + encodeURIComponent(text + " " + u), "_blank", "noopener"); }
   function dayLabel(s) { if (s === today) return TN; if (s === tomorrow) return "Tomorrow"; var d = dt(s); return DW[d.getDay()] + " " + d.getDate() + " " + MO[d.getMonth()]; }
@@ -118,7 +130,7 @@
       (p && !o.noVenue ? '<a class="lnk" href="' + pubHref(p) + '">' + esc(e.t) + "</a>" : '<span class="lnk">' + esc(e.t) + "</span>") + '<span class="v">' + meta + "</span>" +
       (e.free ? '<span class="tag">Free</span>' : "") + (e.tix ? '<span class="tag">Tickets</span>' : "") + (e.weekly ? '<span class="tag">Every week, worth a quick check</span>' : "") +
       "</div>" + heart(eid(e), e.t) +
-      (o.lean ? "" : '<div class="acts"><a class="act" href="' + url(e.src) + '" target="_blank" rel="noopener">' + (e.tix ? "Tickets" : "Event info") + '</a><a class="act" href="' + maps(e.v) + '" target="_blank" rel="noopener">Directions</a><a class="act" href="' + cal(e) + '" target="_blank" rel="noopener" aria-label="Add to calendar">Calendar</a>' +
+      (o.lean ? "" : '<div class="acts"><a class="act" href="' + url(e.src) + '" target="_blank" rel="noopener">' + (e.tix ? "Tickets" : "Event info") + '</a>' + dirLink("act", e.v) + '<a class="act" href="' + cal(e) + '" target="_blank" rel="noopener" aria-label="Add to calendar">Calendar</a>' +
         '<button class="act" type="button" data-st="' + esc(e.t + " at " + e.v + ", " + DW[d.getDay()] + " " + d.getDate() + " " + MO[d.getMonth()] + (e.time ? ", " + e.time : "")) + '" data-sp="' + (p ? pubHref(p) : e.s === today ? "/tonight" : "/") + '">Share</button></div>') + "</article>";
   }
   function pubRow(p, i, note, noThumb) {
@@ -229,7 +241,7 @@
       var chk = [p.checked, p.igchecked].filter(Boolean).sort().pop(), lead = hd.querySelector("p");
       document.querySelector(".ph").classList.add("pubph"); if (lead) lead.textContent = p.d || "A pub in Waterford City.";
       hd.insertAdjacentHTML("afterbegin", '<a class="back" href="/pubs">&larr;&nbsp; All pubs</a><p class="kick">' + where(p) + (p.verified ? ' <span class="vfy" title="Details confirmed by the pub">Verified by the pub</span>' : "") + "</p>");
-      hd.insertAdjacentHTML("beforeend", '<div class="btns"><a class="btn wh" href="' + maps(p.n) + '" target="_blank" rel="noopener">Directions</a>' + heart("p|" + p.n, p.n, 1) + '<button class="btn lw" type="button" data-st="' + esc(p.n + (p.a && p.a !== "Waterford City" ? ", " + p.a : "") + " in Waterford: see what's on") + '" data-sp="' + pubHref(p) + '">Share</button>' + (p.fb ? '<a class="btn lw" href="' + url(p.fb) + '" target="_blank" rel="noopener">Facebook</a>' : "") + '</div><div class="sign' + (p.img ? " hasph" : "") + '" id="sign">' + signArt(p) + "</div>");
+      hd.insertAdjacentHTML("beforeend", '<div class="btns">' + dirLink("btn wh", p.n) + heart("p|" + p.n, p.n, 1) + '<button class="btn lw" type="button" data-st="' + esc(p.n + (p.a && p.a !== "Waterford City" ? ", " + p.a : "") + " in Waterford: see what's on") + '" data-sp="' + pubHref(p) + '">Share</button>' + (p.fb ? '<a class="btn lw" href="' + url(p.fb) + '" target="_blank" rel="noopener">Facebook</a>' : "") + '</div><div class="sign' + (p.img ? " hasph" : "") + '" id="sign">' + signArt(p) + "</div>");
       app.innerHTML = '<div class="cols"><section class="sec"><h2 class="c m">Coming up here</h2><div class="evs" style="margin-top:14px">' + (up.map(function (e, i) { return evRow(e, i, { date: 1, noVenue: 1 }); }).join("") || '<p class="empty">Nothing listed yet. Run this pub? Claim it below and add your gigs.</p>') + "</div></section>" +
         '<section class="sec"><h2 class="c m">Perfect for</h2><div class="goodfor c">' + (good.map(function (w) { return '<a href="/' + w.slug + '">' + esc(w.l) + "</a>"; }).join("") || '<span class="fine" style="font:500 1rem var(--body);text-transform:none">We\'re still gathering the details for this pub.</span>') + "</div>" +
         (p.f.length ? "<p>" + p.f.map(function (x) { return '<span class="tag">' + esc(x) + "</span>"; }).join("") + "</p>" : "") +
@@ -303,7 +315,7 @@
     if (e) stops.push(["7pm", "Start with a bite", e.n, e.a + ". " + e.d, e.n]);
     if (ev) stops.push([ev.time || "9pm", "Then catch this", ev.t, "At " + ev.v + ".", ev.v]); else if (mu) stops.push(["9pm", "Then some music", mu.n, mu.a + ". " + mu.d, mu.n]);
     if (l) stops.push(["Late", "Finish up here", l.n, l.a + ". " + l.d, l.n]);
-    sheet("Your night, sorted", esc(DL[dt(sel).getDay()]) + " in Waterford", stops.map(function (s) { var p = pubFor(s[4]); return '<div class="stop"><div class="t">' + esc(s[0]) + '</div><div><span class="v" style="margin:0">' + esc(s[1]) + "</span>" + (p ? '<a class="lnk" href="' + pubHref(p) + '">' + esc(s[2]) + "</a>" : '<span class="lnk">' + esc(s[2]) + "</span>") + '<span class="v">' + esc(s[3]) + '</span><div class="acts"><a class="act" href="' + maps(s[4]) + '" target="_blank" rel="noopener">Directions</a></div></div></div>'; }).join("") + '<div class="btns"><button class="btn" type="button" data-act="plan">Try another</button></div><p class="fine">Times are a suggestion. Check the venue before you head out.</p>');
+    sheet("Your night, sorted", esc(DL[dt(sel).getDay()]) + " in Waterford", stops.map(function (s) { var p = pubFor(s[4]); return '<div class="stop"><div class="t">' + esc(s[0]) + '</div><div><span class="v" style="margin:0">' + esc(s[1]) + "</span>" + (p ? '<a class="lnk" href="' + pubHref(p) + '">' + esc(s[2]) + "</a>" : '<span class="lnk">' + esc(s[2]) + "</span>") + '<span class="v">' + esc(s[3]) + '</span><div class="acts">' + dirLink("act", s[4]) + '</div></div></div>'; }).join("") + '<div class="btns"><button class="btn" type="button" data-act="plan">Try another</button></div><p class="fine">Times are a suggestion. Check the venue before you head out.</p>');
   }
   var FWHO = [["solo", "Just me", "A stool at the bar"], ["two", "Two of us", "Date night or a catch-up"], ["few", "A few friends", "Three to six of us"], ["big", "A big group", "Seven or more"]];
   var FTAGS = { solo: ["Historic", "Open fire", "Trad", "Craft beer", "Sport on TV"], two: ["Food", "Cocktails", "Historic", "Open fire", "Live music"], few: ["Live music", "Sport on TV", "Pool & games", "Outdoor seating", "Food", "Quiz"], big: ["Late bar", "Nightclub", "Food", "Live music", "Sport on TV", "Outdoor seating"] };
@@ -355,6 +367,7 @@
     var t = ev.target, b;
     if (!t.closest) return;
     if ((b = t.closest("[data-h]"))) { ev.preventDefault(); toggle(b.dataset.h); var on = isSaved(b.dataset.h); all('[data-h="' + b.dataset.h.replace(/"/g, '\\"') + '"]').forEach(function (x) { x.setAttribute("aria-pressed", on); var sp = x.querySelector("span"); if (sp) sp.textContent = on ? "Saved" : "Save"; }); b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); return; }
+    if ((b = t.closest("[data-dir]")) && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey) { ev.preventDefault(); openDir(b.dataset.dir); return; }
     if ((b = t.closest("[data-st]"))) { share(b.dataset.st, b.dataset.sp); return; }
     if ((b = t.closest("[data-act]"))) { var a = b.dataset.act; if (a === "saved") openSaved(); if (a === "search") openSearch(); if (a === "find") finder(); if (a === "plan") planNight(); if (a === "close") sh.close(); if (a === "showall") { showAll = true; drawPubs(); } if (a === "claim") { $("claimf").hidden = false; b.hidden = true; $("c-n").focus(); } return; }
     if ((b = t.closest("#days [data-d]"))) { sel = b.dataset.d; app.classList.remove("anim"); drawDay(PAGE === "home"); return; }

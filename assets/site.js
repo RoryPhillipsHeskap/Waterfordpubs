@@ -137,7 +137,7 @@
       '<input class="hp" id="g-x" tabindex="-1" autocomplete="off" aria-hidden="true"><div><button class="btn" type="submit">Add my gig</button></div><div class="msg" id="g-msg" role="status"></div></form></section>';
   }
   function ownerTwo() { return '<section class="two rv"><div><h3 class="c">Got a gig on?</h3><p>Run a pub or play in a band? List it free and it goes live straight away.</p><a class="btn" href="/add-a-gig">Add my gig</a></div><div><h3 class="c">Run a pub?</h3><p>Every pub is listed free. Claim your page to add hours and photos, or take a featured spot. Paid spots are always labelled.</p><a class="btn line" href="/advertise">For pub owners</a></div></section>'; }
-  function a2hs() { return '<div class="a2hs" id="a2hs" hidden><img src="/icons/icon-192.png" alt="" width="44" height="44"><div><b>Keep it handy</b><span id="a2hs-t">Add WaterfordPubs to your home screen and it opens like an app.</span></div><button class="btn" id="a2hs-b" type="button" hidden>Add</button></div>'; }
+  function a2hs() { return '<div class="a2hs" id="a2hs" hidden><img src="/icons/icon-192.png" alt="" width="44" height="44"><div><b id="a2hs-h">Save WaterfordPubs to your phone</b><span id="a2hs-t">Add it to your home screen and tonight\'s list is one tap away, just like an app.</span></div><button class="btn" id="a2hs-b" type="button" hidden>Add</button></div>'; }
   function listing(lean) { return dayKeys("days", 7) + '<h2 class="h2 u"><span id="lh"></span><small id="lc"></small></h2><div class="evs" id="evs"></div>'; }
 
   /* ---------- pages ---------- */
@@ -389,10 +389,18 @@
     if (location.hash.length > 1) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
     /* Add to home screen */
     var box = $("a2hs"); if (box && !(window.matchMedia("(display-mode: standalone)").matches || navigator.standalone)) {
-      var btn = $("a2hs-b"), dp = window.__A2HS || null; if (dp) { box.hidden = false; btn.hidden = false; }
-      window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); dp = e; box.hidden = false; btn.hidden = false; });
+      var btn = $("a2hs-b"), hd = $("a2hs-h"), tx = $("a2hs-t"), dp = window.__A2HS || null, ua = navigator.userAgent;
+      var ios = /iphone|ipad|ipod/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1), android = /android/i.test(ua), mob = ios || android || /mobi/i.test(ua);
+      var shareIc = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-label="Share" style="vertical-align:-2px"><path d="M12 3v12M7 8l5-5 5 5M5 12v8h14v-8"/></svg>';
+      function oneTap() { box.hidden = false; btn.hidden = false;
+        if (mob) { hd.textContent = "Save WaterfordPubs to your phone"; tx.textContent = "Tap Add and it goes on your home screen, so tonight's list is one tap away."; btn.textContent = "Add"; }
+        else { hd.textContent = "Keep WaterfordPubs one click away"; tx.textContent = "Install it on this computer and it opens in its own window, like an app."; btn.textContent = "Install"; } }
+      if (ios) { box.hidden = false; tx.innerHTML = "In Safari, tap the Share button " + shareIc + " at the bottom of the screen, then <b style=\"display:inline\">Add to Home Screen</b>. Tonight's list is then one tap away."; }
+      else if (android) { box.hidden = false; tx.innerHTML = "Tap the <b style=\"display:inline\">&#8942;</b> menu at the top right of your browser, then <b style=\"display:inline\">Add to Home screen</b>. Tonight's list is then one tap away."; }
+      else if (!mob) { box.hidden = false; hd.textContent = "Keep WaterfordPubs one click away"; tx.innerHTML = "Bookmark this page: press <b style=\"display:inline\">" + (/Mac/.test(navigator.platform || ua) ? "Cmd + D" : "Ctrl + D") + "</b> on your keyboard."; }
+      if (dp) oneTap();
+      window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); dp = e; oneTap(); });
       btn.onclick = function () { if (dp) { dp.prompt(); dp = null; box.hidden = true; } };
-      if (/iphone|ipad|ipod/i.test(navigator.userAgent)) { box.hidden = false; $("a2hs-t").textContent = "On iPhone: tap the Share button, then Add to Home Screen, and it opens like an app."; }
     }
     var ld = document.createElement("script"); ld.type = "application/ld+json";
     ld.textContent = JSON.stringify(EV.filter(function (e) { return (e.e || e.s) >= today; }).slice(0, 40).map(function (e) { return { "@context": "https://schema.org", "@type": "Event", name: e.t, startDate: e.s, endDate: e.e || e.s, eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode", location: { "@type": "Place", name: e.v, address: { "@type": "PostalAddress", addressLocality: "Waterford", addressCountry: "IE" } }, url: /^https?:/.test(e.src || "") ? e.src : undefined }; }));

@@ -96,6 +96,9 @@ day as failed; mention it in the report.
 
 In the report email, add one line: `Playbook followed: section <B+C or D>, story <scheduled / failed / skipped>`.
 
+One-off check (remove once reported): run `ffmpeg -version` and `python3 -c "import imageio, cv2"` and add a
+line `Video tools: ffmpeg <yes/no, first line of output>; imageio/cv2 <yes/no>`. Do not install anything.
+
 Then add a short block headed `Facebook tags`. A separate task on Rory's PC adds a tagged comment after 5pm
 for pubs listed in `social/facebook-pages.json`. List each venue in today's caption, one per line, marked
 `will be tagged automatically` if it is in that file, or `no Facebook page on file (tag by hand if you like)`

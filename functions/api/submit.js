@@ -66,7 +66,8 @@ export async function onRequestPost({ request, env }) {
   if (data.type === "alerts") {
     const email = clean(data.email, 200);
     const pubs = [...new Set((Array.isArray(data.pubs) ? data.pubs : []).map((p) => clean(p, 80)).filter(Boolean))];
-    if (!EMAIL_RE.test(email) || !pubs.length || pubs.length > 60) return json(false, 400);
+    // update: true is the automatic list refresh after a pub is saved or removed; it may empty the list.
+    if (!EMAIL_RE.test(email) || (!pubs.length && data.update !== true) || pubs.length > 60) return json(false, 400);
     const groups = data.newsletter ? [GROUP_ALERTS, GROUP_NEWSLETTER] : [GROUP_ALERTS];
     // MailerLite text fields hold 1024 characters; keep whole pub names only.
     let followed = "";

@@ -58,7 +58,19 @@
 
   /* ---------- saved (same storage key as always: wp_saved) ---------- */
   function isSaved(id) { return SAVED.indexOf(id) >= 0; }
-  function toggle(id) { var i = SAVED.indexOf(id); if (i >= 0) SAVED.splice(i, 1); else SAVED.push(id); try { localStorage.setItem("wp_saved", JSON.stringify(SAVED)); } catch (e) { } savedCount(); }
+  function toggle(id) { var i = SAVED.indexOf(id); if (i >= 0) SAVED.splice(i, 1); else SAVED.push(id); try { localStorage.setItem("wp_saved", JSON.stringify(SAVED)); } catch (e) { } savedCount(); if (id.indexOf("p|") === 0) alertSyncSoon(); }
+  /* Gig alerts: once someone has signed up on this device, keep their pub list in step with their saved pubs. */
+  function lsGet(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lsSet(k, v) { try { if (v == null) localStorage.removeItem(k); else localStorage.setItem(k, v); } catch (e) { } }
+  var alertT = null;
+  function alertSyncSoon() { if (!lsGet("wp_alert_email")) return; lsSet("wp_alert_pending", "1"); clearTimeout(alertT); alertT = setTimeout(alertSync, 5000); }
+  function alertSync() {
+    var em = lsGet("wp_alert_email"); if (!em || !lsGet("wp_alert_pending")) return;
+    var pubs = SAVED.filter(function (s) { return s.indexOf("p|") === 0; }).map(function (s) { return s.slice(2); });
+    fetch("/api/submit", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: "alerts", email: em, pubs: pubs, update: true }) })
+      .then(function (r) { if (r.ok) lsSet("wp_alert_pending", null); }).catch(function () { });
+  }
+  window.addEventListener("pagehide", function () { if (alertT) { clearTimeout(alertT); alertT = null; alertSync(); } });
   function savedCount() { $("savedn").textContent = SAVED.length ? SAVED.length : ""; $("savedb").setAttribute("aria-label", "Saved" + (SAVED.length ? ", " + SAVED.length : "")); }
   function eid(e) { return "e|" + e.t + "|" + e.v + "|" + e.s; }
   var HEART = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-7.5-10A4.5 4.5 0 0 1 12 7.6a4.5 4.5 0 0 1 7.5 2.9c0 5.4-7.5 10-7.5 10z"/></svg>';
@@ -281,7 +293,7 @@
       (!ps.length && !es.length ? '<p class="fine" style="font-size:1rem">Nothing saved yet. Tap the heart on any pub or gig and it lands here.</p>' : "") +
       (es.length ? '<h3>Gigs and events</h3><div class="evs">' + es.map(function (e, i) { return evRow(e, i, { date: 1 }); }).join("") + "</div>" : "") +
       (ps.length ? '<h3>Pubs</h3><div class="plist">' + ps.map(function (p, i) { return pubRow(p, i, "", 1); }).join("") + "</div>" : "") +
-      (ps.length ? '<form class="form" data-f="alerts" id="alertf"><h3 style="color:var(--ink);font-size:1.3rem;margin:14px 0 0">Never miss a gig at your pubs</h3><p class="fine" style="margin:0">We\'ll email you when ' + (ps.length === 1 ? esc(ps[0].n) + " announces" : "any of your " + ps.length + " saved pubs announce") + ' something new. No other emails unless you ask.</p><input id="a-e" type="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email"><label class="chk"><input id="a-n" type="checkbox"> Also send me the Thursday round-up</label><div><button class="btn" type="submit">Email me about these pubs</button></div><div class="msg" id="a-msg" role="status"></div></form>' : '<p class="fine">Save a pub and you can get an email whenever it announces a gig.</p>'));
+      (ps.length ? '<form class="form" data-f="alerts" id="alertf"><h3 style="color:var(--ink);font-size:1.3rem;margin:14px 0 0">Never miss a gig at your pubs</h3><p class="fine" style="margin:0">We\'ll email you when ' + (ps.length === 1 ? esc(ps[0].n) + " announces" : "any of your " + ps.length + " saved pubs announce") + ' something new. No other emails unless you ask.</p>' + (lsGet("wp_alert_email") ? '<p class="fine" style="margin:0;color:var(--ink)">Alerts are on for ' + esc(lsGet("wp_alert_email")) + '. Your list updates by itself when you save or remove a pub.</p>' : '') + '<input id="a-e" type="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email" value="' + esc(lsGet("wp_alert_email") || "") + '"><label class="chk"><input id="a-n" type="checkbox"> Also send me the Thursday round-up</label><div><button class="btn" type="submit">Email me about these pubs</button></div><div class="msg" id="a-msg" role="status"></div></form>' : '<p class="fine">Save a pub and you can get an email whenever it announces a gig.</p>'));
   }
   function openSearch() { sheet("Search", "A pub, a band or a street.", '<form class="form" id="sf" role="search"><input id="q" type="search" placeholder="Search a pub, band or street" aria-label="Search" autocomplete="off"><div><button class="btn" type="submit">Search</button></div></form>'); $("q").focus(); }
   function planNight() {
@@ -330,7 +342,7 @@
     if (!k) return; ev.preventDefault();
     function fail(live, prev) { return function () { msg.textContent = LIVE ? live : prev; }; }
     if (k === "newsletter") send({ type: "newsletter", email: f.querySelector("input[type=email]").value }).then(function () { msg.textContent = "You're in. See you Thursday."; f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Sign-ups work on the live site."));
-    if (k === "alerts") { var ps = PUBS.filter(function (p) { return isSaved("p|" + p.n); }); send({ type: "alerts", email: $("a-e").value, pubs: ps.map(function (p) { return p.n; }), newsletter: $("a-n").checked }).then(function () { msg.textContent = "Done. We'll email you when there's news."; }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Alerts switch on when the site is live.")); }
+    if (k === "alerts") { var ps = PUBS.filter(function (p) { return isSaved("p|" + p.n); }), em = $("a-e").value.trim(); send({ type: "alerts", email: em, pubs: ps.map(function (p) { return p.n; }), newsletter: $("a-n").checked }).then(function () { lsSet("wp_alert_email", em); lsSet("wp_alert_pending", null); msg.textContent = "Done. We'll email you when there's news. From now on, any pub you save or remove on this phone updates your alerts automatically."; }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Alerts switch on when the site is live.")); }
     if (k === "gig") {
       var g = { t: $("g-t").value.trim(), v: $("g-v").value, s: $("g-d").value, time: $("g-h").value, c: "Live music", src: $("g-l").value }; if (!g.t || !g.s) return;
       send({ type: "gig", hp: $("g-x").value, gig: g }).then(function () { ALL.push(g); ALL.sort(byDate); msg.textContent = "Thanks. Your gig is live."; f.reset(); if (PAGE === "whats-on") { pick = "all"; cat = "Everything"; drawList(); } }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. On the live site it saves for everyone."));
@@ -387,6 +399,7 @@
     /* Reveal on scroll */
     if ("IntersectionObserver" in window) { var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }); }, { rootMargin: "0px 0px -8% 0px" }); all(".rv").forEach(function (el) { io.observe(el); }); } else all(".rv").forEach(function (el) { el.classList.add("in"); });
     if (location.hash.length > 1) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+    if (lsGet("wp_alert_pending")) setTimeout(alertSync, 3000); /* finish an alert-list update that didn't get through last time */
     /* Add to home screen */
     var box = $("a2hs"); if (box && !(window.matchMedia("(display-mode: standalone)").matches || navigator.standalone)) {
       var btn = $("a2hs-b"), hd = $("a2hs-h"), tx = $("a2hs-t"), dp = window.__A2HS || null, ua = navigator.userAgent;

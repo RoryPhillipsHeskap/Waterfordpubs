@@ -395,7 +395,8 @@
       function oneTap() { box.hidden = false; btn.hidden = false;
         if (mob) { hd.textContent = "Save WaterfordPubs to your phone"; tx.textContent = "Tap Add and it goes on your home screen, so tonight's list is one tap away."; btn.textContent = "Add"; }
         else { hd.textContent = "Keep WaterfordPubs one click away"; tx.textContent = "Install it on this computer and it opens in its own window, like an app."; btn.textContent = "Install"; } }
-      if (ios) { box.hidden = false; tx.innerHTML = "In Safari, tap the Share button " + shareIc + " at the bottom of the screen, then <b style=\"display:inline\">Add to Home Screen</b>. Tonight's list is then one tap away."; }
+      var menuIc = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-label="menu" style="vertical-align:-2px"><path d="M4 7h16M4 12h12M4 17h9"/></svg>';
+      if (ios) { box.hidden = false; tx.innerHTML = "In Safari, tap the " + menuIc + " button beside the web address, then <b style=\"display:inline\">Share</b> " + shareIc + ", then <b style=\"display:inline\">Add to Home Screen</b> (tap <b style=\"display:inline\">More</b> if you don't see it). On older iPhones, tap " + shareIc + " at the bottom of the screen first. Tonight's list is then one tap away."; }
       else if (android) { box.hidden = false; tx.innerHTML = "Tap the <b style=\"display:inline\">&#8942;</b> menu at the top right of your browser, then <b style=\"display:inline\">Add to Home screen</b>. Tonight's list is then one tap away."; }
       else if (!mob) { box.hidden = false; hd.textContent = "Keep WaterfordPubs one click away"; tx.innerHTML = "Bookmark this page: press <b style=\"display:inline\">" + (/Mac/.test(navigator.platform || ua) ? "Cmd + D" : "Ctrl + D") + "</b> on your keyboard."; }
       if (dp) oneTap();

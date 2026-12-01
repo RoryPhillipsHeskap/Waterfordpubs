@@ -32,6 +32,15 @@ h1 .w.long{font-size:72px}
 .ev b{font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:50px;line-height:.92;letter-spacing:.3px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .ev span{display:block;font-size:29px;font-weight:600;color:#a3b5d6;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:770px}
 .more{font-stretch:75%;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:30px;color:#7db1ff;margin-top:16px}
+.fill{padding-top:38px}.ev+.fill{border-top:4px solid #fff}
+.hi{display:flex;flex-wrap:wrap;align-items:center;gap:20px 26px;padding-left:6px}
+.hi b{font-family:"Unbounded",sans-serif;font-weight:900;text-transform:uppercase;font-size:42px;letter-spacing:-1px;line-height:1;background:#fff;color:#0b2147;padding:14px 20px 8px;transform:rotate(-2deg);box-shadow:8px 8px 0 #1f6fe5}
+.hi i{font-style:normal;font-stretch:75%;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:32px;line-height:1;background:#1f6fe5;padding:12px 18px 8px;transform:rotate(1.5deg);box-shadow:6px 6px 0 #0d47a8}
+.uph{margin-top:40px;font-stretch:75%;font-weight:800;text-transform:uppercase;letter-spacing:3px;font-size:28px;color:#7db1ff;padding-bottom:10px;border-bottom:2px solid rgba(255,255,255,.3)}
+.up{display:flex;align-items:baseline;gap:22px;padding:15px 0 11px;border-bottom:2px solid rgba(255,255,255,.3)}
+.up u{text-decoration:none;flex:none;width:128px;font-family:"Unbounded",sans-serif;font-weight:900;font-size:23px;text-transform:uppercase;color:#7db1ff}
+.up b{flex:0 1 auto;min-width:0;font-stretch:62%;font-weight:900;text-transform:uppercase;font-size:40px;line-height:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.up span{flex:0 0 auto;max-width:290px;font-size:26px;font-weight:600;color:#a3b5d6;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .empty{font-size:44px;font-weight:600;color:#a3b5d6;line-height:1.3;border-top:4px solid #fff;border-bottom:4px solid #fff;padding:40px 0}
 .foot{flex:none;display:flex;justify-content:space-between;align-items:center;padding:22px 72px 44px 64px;font-stretch:75%;font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:34px}
 .foot em{font-style:normal;font-stretch:100%;letter-spacing:0;text-transform:none;background:#fff;color:#0b2147;padding:15px 28px 12px;font-size:38px;box-shadow:8px 8px 0 #1f6fe5}
@@ -60,7 +69,22 @@ fetch("/feed/week.json").then(function(r){return r.json()}).then(function(j){
   if(day!==j.from){var tm=new Date(new Date(j.from+"T12:00:00Z").getTime()+864e5).toISOString().slice(0,10),w=document.getElementById("w");w.textContent=day===tm?"Tomorrow":DL[dd.getUTCDay()];if(w.textContent.length>8)w.className="w long"}
   document.getElementById("d").textContent=DL[dd.getUTCDay()]+" "+dd.getUTCDate()+" "+MO[dd.getUTCMonth()]+" · "+ev.length+(ev.length===1?" thing":" things")+" on";
   document.getElementById("l").innerHTML=show.length?show.map(function(e){return '<div class="ev">'+tile(e.time||(day===j.from?"Tonight":DL[dd.getUTCDay()].slice(0,3)))+'<div style="min-width:0"><b>'+esc(e.title)+'</b><span>'+esc(e.venue)+'</span></div></div>'}).join("")+(ev.length>show.length?'<div class="more">+ '+(ev.length-show.length)+' more on the site</div>':''):'<div class="empty">Nothing listed yet. Check the site later for tonight\'s line-up.</div>';
-  function fit(){var L=document.getElementById("l"),n=show.length;while(L.scrollHeight>L.clientHeight&&n>1){n--;var r=L.querySelectorAll(".ev");L.removeChild(r[r.length-1]);var m=L.querySelector(".more");if(!m){m=document.createElement("div");m.className="more";L.appendChild(m)}m.textContent="+ "+(ev.length-n)+" more on the site"}ready()}
+  function fit(){var L=document.getElementById("l"),n=show.length;while(L.scrollHeight>L.clientHeight&&n>1){n--;var r=L.querySelectorAll(".ev");L.removeChild(r[r.length-1]);var m=L.querySelector(".more");if(!m){m=document.createElement("div");m.className="more";L.appendChild(m)}m.textContent="+ "+(ev.length-n)+" more on the site"}filler(L);ready()}
+  // Quiet day: fill the empty space with a greeting and a taste of what's coming up, as far as it fits.
+  function filler(L){
+    var last=L.lastElementChild,box=L.getBoundingClientRect();if(box.bottom-(last?last.getBoundingClientRect().bottom:box.top)<240)return;
+    var HI=["Easy like Sunday","Monday, sorted","Happy Tuesday","Halfway there","Nearly the weekend","It's Friday","Saturday night"],mo=dd.getUTCMonth(),dn=dd.getUTCDate(),sub="";
+    if(mo===11&&dn<24){var s=25-dn;sub=s+" sleeps to Christmas"}else if(mo===11&&dn===24)sub="It's Christmas Eve";else if(mo===11&&dn===25)sub="Happy Christmas";else if(mo===11&&dn===26)sub="Happy St Stephen's Day";else if(mo===11&&dn===31)sub="New Year's Eve";else if(mo===0&&dn===1)sub="Happy New Year";else if(mo===2&&dn===17)sub="Happy St Patrick's Day";
+    var later=j.events.filter(function(e){return e.date>day&&!e.end_date&&e.title});
+    if(!sub&&later.length)sub=later.length+" more things on this fortnight";
+    var F=document.createElement("div");F.className="fill";F.innerHTML='<div class="hi"><b>'+HI[dd.getUTCDay()]+'</b>'+(sub?'<i>'+esc(sub)+'</i>':'')+'</div>';L.appendChild(F);
+    if(L.scrollHeight>L.clientHeight){L.removeChild(F);return}
+    var seen={},up=later.sort(function(a,b){return (b.tickets?1:0)-(a.tickets?1:0)||(a.weekly?1:0)-(b.weekly?1:0)||(a.date<b.date?-1:a.date>b.date?1:0)}).filter(function(e){var k=e.title.toLowerCase();if(seen[k])return false;seen[k]=1;return true}).slice(0,4).sort(function(a,b){return a.date<b.date?-1:a.date>b.date?1:mins(a.time)-mins(b.time)});
+    if(!up.length)return;
+    var H=document.createElement("div");H.className="uph";H.textContent="Coming up";F.appendChild(H);var added=0;
+    for(var i=0;i<up.length;i++){var e=up[i],d2=new Date(e.date+"T12:00:00Z"),R=document.createElement("div");R.className="up";R.innerHTML='<u>'+DL[d2.getUTCDay()].slice(0,3)+' '+d2.getUTCDate()+'</u><b>'+esc(e.title)+'</b><span>'+esc(e.venue)+'</span>';F.appendChild(R);if(L.scrollHeight>L.clientHeight){F.removeChild(R);break}added++}
+    if(!added)F.removeChild(H);
+  }
   if(document.fonts&&document.fonts.load)Promise.all([document.fonts.load('900 50px Archivo'),document.fonts.load('900 50px Unbounded')]).then(fit,fit);else fit();
 }).catch(function(){document.getElementById("l").innerHTML='<div class="empty">Listings could not load.</div>';ready()});
 </script>

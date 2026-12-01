@@ -38,6 +38,7 @@ body[class*="pg-"]:not(.pg-home) .homeonly { display: none; }
 .top a:hover, .top a[aria-current] { border-color: var(--blue); }
 .ib { display: flex; align-items: center; justify-content: center; gap: 6px; min-width: 44px; min-height: 44px; font-weight: 700; font-size: .95rem; }
 .ib svg { width: 22px; height: 22px; fill: none; stroke: #fff; stroke-width: 2.2; stroke-linecap: round; }
+.ib svg.fl { fill: #fff; stroke: none; } .ib.soc { color: #fff; } @media (max-width: 440px) { .bar .wrap { gap: 0; } .bar .ib { min-width: 36px; gap: 3px; } .brand { font-size: 1rem; gap: 7px; } .brand img { width: 32px; height: 32px; } }
 @media (max-width: 380px) { .brand { font-size: 1rem; } .brand img { width: 32px; height: 32px; } }
 @media (min-width: 900px) { .bar { position: sticky; top: 0; z-index: 20; } .top { display: flex; } body { padding-bottom: 0; } }
 

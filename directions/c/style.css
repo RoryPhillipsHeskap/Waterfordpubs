@@ -9,6 +9,7 @@
 :root[data-theme="light"] { --bg: #ffffff; --band: #eaf1fd; --ink: #0b2147; --mute: #475a80; --bluet: #1557c0; --alt: #ffffff; --altink: #0b2147; --edge: #0b2147; color-scheme: light; }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 html { -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--bg); color: var(--ink); font: 500 1.0625rem/1.5 var(--body); padding-bottom: calc(66px + env(safe-area-inset-bottom)); }
 a { color: inherit; }

@@ -50,13 +50,13 @@ body[class*="pg-"]:not(.pg-home) .homeonly { display: none; }
 .hero h1 .w { display: inline-block; background: #fff; color: var(--navy); text-shadow: none; padding: .06em .14em 0; margin: .1em 0 0 -.04em; transform: rotate(-2deg); box-shadow: 6px 6px 0 var(--navy); }
 .hero h1 .w.long { font-size: .78em; }
 #pint { position: absolute; right: 14px; top: 36px; perspective: 500px; }
-.pint { width: clamp(80px, 23vw, 210px); display: block; transform: rotateY(-14deg) rotate(-3deg); filter: drop-shadow(8px 10px 0 rgba(11,33,71,.45)); }
+.pint { width: clamp(80px, 23vw, 210px); display: block; transform: rotateY(-14deg) rotate(-3deg); }
 .pint text { font-family: var(--disp); font-weight: 900; fill: #fff; }
 .stick { display: inline-flex; align-items: center; gap: 7px; background: #fff; color: var(--navy); font-weight: 800; font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; padding: 5px 10px 4px; border: 3px solid var(--navy); transform: rotate(-2deg); box-shadow: 4px 4px 0 var(--navy); }
 .stick.b { background: var(--navy); color: #fff; border-color: #fff; transform: rotate(1.5deg); box-shadow: 4px 4px 0 rgba(11,33,71,.5); }
 .stick i { width: 9px; height: 9px; border-radius: 50%; background: var(--blue); } .stick.b i { background: #fff; }
 .row2 { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: center; margin-top: 10px; }
-.hsum { font-size: .9rem; font-weight: 500; line-height: 1.4; max-width: 60ch; margin-top: 10px; } .hsum:empty { display: none; }
+.hsum { font-size: .86rem; font-weight: 500; line-height: 1.4; max-width: 60ch; margin-top: 10px; } .hsum:empty { display: none; }
 .xmas { display: inline-flex; align-items: center; min-height: 44px; font-weight: 800; color: #fff; text-underline-offset: 4px; }
 .rib { position: relative; z-index: 2; overflow: hidden; padding: 12px 0 18px; margin: -28px 0 -10px; pointer-events: none; }
 .ticker { margin: 0 -12px; transform: rotate(-1.3deg); background: var(--navy); color: #fff; overflow: hidden; border-top: 3px solid #fff; border-bottom: 3px solid #fff; box-shadow: 0 8px 0 rgba(0,0,0,.28); min-height: 46px; }
@@ -113,7 +113,7 @@ a.lnk:hover { color: var(--bluet); }
 .tag.pd { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .acts { display: flex; flex-wrap: wrap; gap: 0 22px; margin-top: 2px; }
 .ev > .acts { grid-column: 1 / -1; margin: -4px 0 -8px; }
-@media (max-width: 979px) { .ready .hsum { display: none; } }
+#app { min-height: 100vh; }
 .act { display: inline-flex; align-items: center; min-height: 40px; font-family: var(--cond); font-stretch: 75%; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; font-size: .88rem; color: var(--bluet); text-decoration: none; }
 .act:hover { text-decoration: underline; text-underline-offset: 4px; }
 .heart { position: relative; z-index: 1; width: 44px; height: 44px; display: grid; place-items: center; }
@@ -304,7 +304,7 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
   @keyframes pour { from { transform: scaleY(0); } }
   .pint .head { animation: fadein .5s 1.6s both; } .pint text { animation: fadein .4s 1.8s both; }
   @keyframes fadein { from { opacity: 0; } }
-  .pint .bub { animation: bub 2.6s ease-in infinite; animation-delay: calc(var(--i) * -.5s); }
+  .pint .bub { opacity: 0; animation: bub 2.6s ease-in 3; animation-delay: calc(1.6s + var(--i) * .3s); }
   @keyframes bub { from { transform: translateY(0); opacity: 0; } 20% { opacity: .7; } to { transform: translateY(-100px); opacity: 0; } }
   .ticker { animation: ribbon .6s .2s cubic-bezier(.2,.9,.2,1) both; }
   @keyframes ribbon { from { transform: rotate(-1.3deg) translateX(-104%); } }
@@ -329,8 +329,8 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
   .moods.rv li { opacity: 0; transform: rotateX(-75deg); transform-origin: 50% 0; transition: opacity .45s, transform .6s cubic-bezier(.2,1.1,.4,1); transition-delay: calc(var(--i) * 60ms); }
   .moods.rv.in li { opacity: 1; transform: none; }
   .paid.rv, .coupon.rv { transform: perspective(900px) rotateX(24deg) translateY(30px); transform-origin: 50% 100%; } .paid.rv.in, .coupon.rv.in { transform: none; }
-  .ph .plate { transform-box: view-box; transform-origin: 200px 0; animation: swing 4.5s ease-in-out infinite; }
-  @keyframes swing { 0%, 100% { transform: rotate(-2.6deg); } 50% { transform: rotate(2.6deg); } }
+  .ph .sign svg.plate { transform-origin: 50% 0; animation: swing 4.5s ease-in-out infinite; }
+  @keyframes swing { 0%, 100% { transform: rotate(-2.6deg) scale(1.04); } 50% { transform: rotate(2.6deg) scale(1.04); } }
   dialog[open] { animation: sheet .3s cubic-bezier(.2,.9,.2,1); } dialog[open]::backdrop { animation: fadein .25s; }
   @keyframes sheet { from { opacity: 0; transform: translateY(40px) scale(.97); } }
   @supports (animation-timeline: scroll()) {

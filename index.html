@@ -12,6 +12,7 @@
 <meta property="og:type" content="website"><meta property="og:site_name" content="WaterfordPubs.ie"><meta property="og:title" content="What's on in Waterford tonight, pub by pub"><meta property="og:description" content="Live music, the match, good food, pool, trad and more. Every pub in Waterford City, updated every day."><meta property="og:url" content="https://waterfordpubs.ie/">
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/data/events.json" as="fetch" crossorigin><link rel="preload" href="/data/pubs.json" as="fetch" crossorigin><link rel="preload" href="/data/sport.json" as="fetch" crossorigin>
 <link rel="stylesheet" href="/assets/site.css">
 <script>addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__A2HS=e});</script>
 <script src="/assets/site.js" defer></script>
@@ -26,15 +27,15 @@
 </div></header>
 
 <main id="top">
-<section class="hero homeonly"><div class="wrap">
+<!--HOME--><section class="hero homeonly"><div class="wrap">
   <p class="eyebrow" id="date">Waterford City</p>
   <h1 class="u"><span style="--i:0">What's</span><span style="--i:1">on</span><span style="--i:2"><span class="w" id="word">tonight?</span></span></h1>
   <div id="pint"></div>
   <div class="row2"><span class="stick"><i></i><span id="fresh">Updated every day</span></span><span class="stick b" id="live" hidden></span></div>
   <p class="hsum" id="hsum"><!--HSUM--></p>
-  <a class="xmas" id="xmas" href="/christmas" hidden>Christmas and New Year's Eve guide &rarr;</a>
+  <a class="xmas" id="xmas" href="/christmas" hidden>Christmas and New Year's Eve guide &rarr;</a><script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===10&&n>=15)||m===11||(m===0&&n<=1))document.getElementById("xmas").hidden=false})()</script>
 </div></section>
-<div class="rib homeonly" aria-hidden="true"><div class="ticker"><div id="tick"></div></div></div>
+<div class="rib homeonly" aria-hidden="true"><div class="ticker"><div id="tick"></div></div></div><!--/HOME-->
 <!--SSR-->
 <div class="wrap" id="app"></div>
 </main>

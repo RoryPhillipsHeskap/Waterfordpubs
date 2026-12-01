@@ -77,10 +77,10 @@
     if (k === 3) for (i = 0; i < 18; i++) { var a = i * Math.PI / 9, b = a + Math.PI / 18; s += '<path d="M200 150L' + (200 + 400 * Math.cos(a)).toFixed(0) + " " + (150 + 400 * Math.sin(a)).toFixed(0) + "L" + (200 + 400 * Math.cos(b)).toFixed(0) + " " + (150 + 400 * Math.sin(b)).toFixed(0) + 'Z" fill="' + fg + '"/>'; }
     if (k === 4) for (i = 0; i < 9; i++) s += '<path d="M-20 ' + (i * 38 + 6) + 'q35 -22 70 0t70 0t70 0t70 0t70 0t70 0t70 0" fill="none" stroke="' + fg + '" stroke-width="11"/>';
     var sh = (h >> 8) % 3, plate = bg === W || bg === L ? N : W, ink = plate === W ? N : W;
-    s += '<g class="plate">' + (sh === 0 ? '<circle cx="200" cy="150" r="96" fill="' + plate + '" stroke="' + ink + '" stroke-width="6"/><circle cx="200" cy="150" r="82" fill="none" stroke="' + ink + '" stroke-width="2"/>'
+    s += (thumb ? '<g class="plate">' : '</svg><svg class="plate" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">') + (sh === 0 ? '<circle cx="200" cy="150" r="96" fill="' + plate + '" stroke="' + ink + '" stroke-width="6"/><circle cx="200" cy="150" r="82" fill="none" stroke="' + ink + '" stroke-width="2"/>'
       : sh === 1 ? '<path d="M112 62h176v96c0 52-44 78-88 92-44-14-88-40-88-92z" fill="' + plate + '" stroke="' + ink + '" stroke-width="6"/>'
         : '<rect x="96" y="76" width="208" height="148" fill="' + plate + '" stroke="' + ink + '" stroke-width="6"/><rect x="108" y="88" width="184" height="124" fill="none" stroke="' + ink + '" stroke-width="2"/>');
-    s += '<text x="200" y="' + (sh === 1 ? 172 : 184) + '" text-anchor="middle" font-family="Archivo,Arial Narrow,sans-serif" font-stretch="62%" font-weight="900" font-size="' + (ini.length > 1 ? 104 : 120) + '" fill="' + ink + '">' + esc(ini) + "</text></g></svg>";
+    s += '<text x="200" y="' + (sh === 1 ? 172 : 184) + '" text-anchor="middle" font-family="Archivo,Arial Narrow,sans-serif" font-stretch="62%" font-weight="900" font-size="' + (ini.length > 1 ? 104 : 120) + '" fill="' + ink + '">' + esc(ini) + "</text>" + (thumb ? "</g>" : "") + "</svg>";
     return s + (p.img ? '<img src="' + url(p.img) + '" alt="' + (thumb ? "" : esc(p.n)) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove(\'hasph\');this.remove()">' : "");
   }
   function pintArt(n) {
@@ -106,7 +106,7 @@
       (p && !o.noVenue ? '<a class="lnk" href="' + pubHref(p) + '">' + esc(e.t) + "</a>" : '<span class="lnk">' + esc(e.t) + "</span>") + '<span class="v">' + meta + "</span>" +
       (e.free ? '<span class="tag">Free</span>' : "") + (e.tix ? '<span class="tag">Tickets</span>' : "") + (e.weekly ? '<span class="tag">Every week, worth a quick check</span>' : "") +
       "</div>" + heart(eid(e), e.t) +
-      (o.lean ? "" : '<div class="acts"><a class="act" href="' + url(e.src) + '" target="_blank" rel="noopener">' + (e.tix ? "Tickets" : "More info") + '</a><a class="act" href="' + maps(e.v) + '" target="_blank" rel="noopener">Directions</a><a class="act" href="' + cal(e) + '" target="_blank" rel="noopener" aria-label="Add to calendar">Calendar</a>' +
+      (o.lean ? "" : '<div class="acts"><a class="act" href="' + url(e.src) + '" target="_blank" rel="noopener">' + (e.tix ? "Tickets" : "Event info") + '</a><a class="act" href="' + maps(e.v) + '" target="_blank" rel="noopener">Directions</a><a class="act" href="' + cal(e) + '" target="_blank" rel="noopener" aria-label="Add to calendar">Calendar</a>' +
         '<button class="act" type="button" data-st="' + esc(e.t + " at " + e.v + ", " + DW[d.getDay()] + " " + d.getDate() + " " + MO[d.getMonth()] + (e.time ? ", " + e.time : "")) + '" data-sp="' + (p ? pubHref(p) : e.s === today ? "/tonight" : "/") + '">Share</button></div>') + "</article>";
   }
   function pubRow(p, i, note, noThumb) {
@@ -116,7 +116,7 @@
       (p.f.length ? '<span class="v">' + esc(p.f.slice(0, 4).join(" · ")) + "</span>" : "") + "</div>" + heart("p|" + p.n, p.n) + "</article>";
   }
   function fxRow(f) { var d = dt(f.s); return '<div class="match' + (/Waterford/.test(f.t) ? " wfc" : "") + '"><div class="kt">' + esc(f.time) + "<small>" + (f.s === today ? "Today" : DW[d.getDay()] + " " + d.getDate() + " " + MO[d.getMonth()]) + "</small></div><div><b>" + esc(f.t) + '</b><div class="v">' + esc(f.comp) + "</div></div></div>"; }
-  function dayKeys(id, n) { var h = ""; for (var i = 0; i < n; i++) { var d = add(now, i), k = iso(d); h += '<button type="button" style="--i:' + i + '" data-d="' + k + '" aria-pressed="' + (k === sel) + '" aria-label="' + esc(longDate(k)) + '">' + (i === 0 ? TN : DW[d.getDay()]) + "<b>" + d.getDate() + "</b></button>"; } return '<div class="daybox" id="' + id + '" role="group" aria-label="Pick a day">' + h + "</div>"; }
+  function dayKeys(id, n) { var h = ""; for (var i = 0; i < n; i++) { var d = add(now, i), k = iso(d); h += '<button type="button" style="--i:' + i + '" data-d="' + k + '" aria-pressed="' + (k === sel) + '" title="' + esc(longDate(k)) + '">' + (i === 0 ? TN : DW[d.getDay()]) + "<b>" + d.getDate() + "</b></button>"; } return '<div class="daybox" id="' + id + '" role="group" aria-label="Pick a day">' + h + "</div>"; }
   function chips(id, label, list, cur) { return '<div class="chips" id="' + id + '" role="group" aria-label="' + label + '">' + list.map(function (x) { return '<button class="chip" type="button" data-c="' + esc(x) + '" aria-pressed="' + (x === cur) + '">' + esc(x) + "</button>"; }).join("") + "</div>"; }
 
   /* ---------- shared blocks ---------- */
@@ -246,7 +246,7 @@
   function drawList() {
     var cnt = {}; ALL.forEach(function (e) { cnt[e.s] = (cnt[e.s] || 0) + 1; });
     var s = '<button type="button" class="wide" data-p="2w" aria-pressed="' + (pick === "2w") + '">All</button><button type="button" class="wide" data-p="we" aria-pressed="' + (pick === "we") + '">Weekend</button>';
-    for (var i = 0; i < 14; i++) { var d = add(now, i), k = iso(d); s += '<button type="button" data-p="' + k + '" aria-pressed="' + (pick === k) + '" aria-label="' + DL[d.getDay()] + " " + d.getDate() + " " + MO[d.getMonth()] + (cnt[k] ? ", " + cnt[k] + " on" : "") + '">' + (i === 0 ? "Today" : DW[d.getDay()]) + "<b>" + d.getDate() + "</b><em>" + (cnt[k] ? cnt[k] + " on" : "") + "</em></button>"; }
+    for (var i = 0; i < 14; i++) { var d = add(now, i), k = iso(d); s += '<button type="button" data-p="' + k + '" aria-pressed="' + (pick === k) + '" title="' + DL[d.getDay()] + " " + d.getDate() + " " + MO[d.getMonth()] + '">' + (i === 0 ? "Today" : DW[d.getDay()]) + "<b>" + d.getDate() + "</b><em>" + (cnt[k] ? cnt[k] + " on" : "") + "</em></button>"; }
     $("strip").innerHTML = s + '<button type="button" class="wide" data-p="all" aria-pressed="' + (pick === "all") + '">Later</button>';
     var cats = ["Everything", "Free"]; ALL.forEach(function (e) { if (cats.indexOf(e.c) < 0) cats.push(e.c); });
     $("catbox").innerHTML = chips("cats", "Type of event", cats, cat);
@@ -379,7 +379,7 @@
     ALL.sort(byDate);
     RUNS = EV.filter(function (e) { return e.e && e.e >= today; });
     PUBS = r[1].pubs; FX = r[2].fixtures.filter(function (f) { return f.s >= today; }); BLUES = r[2].blues || {};
-    var up = [r[0].updated, r[1].updated].filter(Boolean).sort().pop(); if (up && $("fresh")) { $("fresh").textContent = "Listings checked " + niceDate(up); $("freshf").textContent = "Listings last checked " + niceDate(up) + "."; }
+    var up = [r[0].updated, r[1].updated].filter(Boolean).sort().pop(); if (up) { if ($("fresh")) $("fresh").textContent = "Listings checked " + niceDate(up); $("freshf").textContent = "Listings last checked " + niceDate(up) + "."; }
     if (window.__Q) { if (PAGE === "pubs") pq = window.__Q.toLowerCase(); else { q = window.__Q.toLowerCase(); pick = "all"; } }
     app.classList.add("anim"); document.body.classList.add("ready");
     (VIEW[PAGE] || VIEW.home)();

@@ -159,7 +159,7 @@
     home: function () {
       app.innerHTML = '<div class="cols"><section id="tonight" aria-label="Listings">' + listing() + '<a class="cbtn" href="/whats-on">See the next two weeks</a></section>' + moodsBlock() + "</div>" + weekendBlock() + nudge() + sponsor() +
         newsletter("nl", "The Thursday round-up", "Every Thursday: who's playing, what's on and where the match is. Free, and short.") + ownerTwo() + a2hs();
-      var big = ALL.filter(function (e) { return e.tix && e.s > today; }).slice(0, 8).map(function (e) { return "<span>" + esc(e.t) + " &middot; " + esc(e.v) + " &middot; " + esc(dayLabel(e.s)) + "</span>"; }).join("");
+      var big = ALL.filter(function (e) { return e.tix && e.s > today; }).slice(0, 8).map(function (e) { return "<span>" + esc(e.t) + " &middot; <b>" + esc(e.v) + "</b> &middot; " + esc(dayLabel(e.s)) + "</span>"; }).join("");
       $("tick").innerHTML = big + big; drawDay(true);
     },
     night: function () {

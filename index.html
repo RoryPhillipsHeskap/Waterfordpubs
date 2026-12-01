@@ -13,9 +13,9 @@
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data/events.json" as="fetch" crossorigin><link rel="preload" href="/data/pubs.json" as="fetch" crossorigin><link rel="preload" href="/data/sport.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=3">
+<link rel="stylesheet" href="/assets/site.css?v=4">
 <script>addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__A2HS=e});</script>
-<script src="/assets/site.js?v=3" defer></script>
+<script src="/assets/site.js?v=4" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the listings</a>
@@ -34,7 +34,7 @@
   <div id="pint"></div>
   <div class="row2"><span class="stick"><i></i><span id="fresh">Updated every day</span></span><span class="stick b" id="live" hidden></span></div>
   <p class="hsum" id="hsum"><!--HSUM--></p>
-  <a class="xmas" id="xmas" href="/christmas" hidden>Christmas and New Year's Eve guide &rarr;</a><script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===10&&n>=15)||m===11||(m===0&&n<=1))document.getElementById("xmas").hidden=false})()</script>
+  <a class="xmas" id="xmas" href="/christmas" hidden>Christmas and New Year's Eve guide &rarr;</a><script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===10&&n>=15)||m===11||(m===0&&n<=1))document.getElementById("xmas").hidden=false;if(m===11||(m===0&&n<=6))document.querySelector(".hero").classList.add("snow")})()</script>
 </div></section>
 <div class="rib homeonly" aria-hidden="true"><div class="ticker"><div id="tick"></div></div></div><!--/HOME-->
 <!--SSR-->

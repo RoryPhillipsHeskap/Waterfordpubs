@@ -1,54 +1,6 @@
 {
-"updated": "2026-11-28",
+"updated": "2026-12-01",
 "fixtures": [
-{
-"s": "2026-11-28",
-"time": "3pm",
-"t": "Leeds United v Coventry City",
-"comp": "Premier League"
-},
-{
-"s": "2026-11-28",
-"time": "3pm",
-"t": "Manchester United v Brentford",
-"comp": "Premier League"
-},
-{
-"s": "2026-11-28",
-"time": "4:40pm",
-"t": "England v New Zealand",
-"comp": "Nations Championship third-place play-off"
-},
-{
-"s": "2026-11-28",
-"time": "5:30pm",
-"t": "Ipswich Town v Aston Villa",
-"comp": "Premier League"
-},
-{
-"s": "2026-11-29",
-"time": "12pm",
-"t": "Everton v Liverpool",
-"comp": "Premier League"
-},
-{
-"s": "2026-11-29",
-"time": "2:05pm",
-"t": "Sunderland v Tottenham Hotspur",
-"comp": "Premier League"
-},
-{
-"s": "2026-11-29",
-"time": "4:30pm",
-"t": "Arsenal v Manchester City",
-"comp": "Premier League"
-},
-{
-"s": "2026-11-29",
-"time": "4:40pm",
-"t": "France v South Africa",
-"comp": "Nations Championship Grand Final"
-},
 {
 "s": "2026-12-02",
 "time": "7:30pm",
@@ -87,7 +39,15 @@
 }
 ],
 "blues": {
-"note": "The 2026 season is over. The 2027 League of Ireland fixtures are due out before Christmas and every Blues game will be listed here. Home games are at the RSC on the Cork Road, and 2027 season tickets are on early-bird prices until 31 December.",
-"fixtures": []
+"note": "The 2026 league season is over. The 2027 League of Ireland fixtures are due out before Christmas; first up is a Munster Senior Cup tie on 17 January.",
+"fixtures": [
+{
+"s": "2027-01-17",
+"time": "2pm",
+"t": "Waterford FC v College Corinthians",
+"comp": "Munster Senior Cup",
+"venue": "TBC"
+}
+]
 }
 }

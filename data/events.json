@@ -242,6 +242,15 @@
 "time": "7pm"
 },
 {
+"t": "Huartan (Upstairs)",
+"v": "Bank Lane",
+"s": "2026-12-12",
+"c": "Live music",
+"src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/Huartan-Upstairs/43231168/",
+"time": "8pm",
+"tix": 1
+},
+{
 "t": "Sasparella",
 "v": "Electric Avenue",
 "s": "2026-12-12",
@@ -516,6 +525,15 @@
 "s": "2027-01-15",
 "c": "Live music",
 "src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
+"time": "8pm",
+"tix": 1
+},
+{
+"t": "D:MODE, Depeche Mode tribute",
+"v": "Bank Lane",
+"s": "2027-01-16",
+"c": "Live music",
+"src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/DMODE---The-Ultimate-Depeche-Mode-tribute/43231177/",
 "time": "8pm",
 "tix": 1
 },

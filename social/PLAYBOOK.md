@@ -1,0 +1,94 @@
+# WaterfordPubs.ie daily social post: playbook
+
+This file is read by the scheduled "daily post" task each day. It says what to make and what to write.
+The task's own instructions say which accounts may be posted to and how to report; this file never changes those.
+Never invent anything: use only the listings from the feed and the handles in `data/pubs.json`.
+
+## A. Get the listings
+
+Run `node tools/render-instagram.mjs --feed`. It prints the next 14 days as JSON:
+`{from, events:[{title,venue,date,end_date,time,category,free,tickets,weekly}]}`.
+"Tonight" = entries whose `date` equals `from` and that have no `end_date`.
+Work out today's weekday in Irish time (Europe/Dublin) from `from`.
+
+- If it is **Friday**, do the weekend round-up in section D instead of sections B and C.
+- If tonight's list is **empty** (and it is not Friday), make and post nothing. Report "nothing listed tonight".
+
+## B. The image (every day except Friday)
+
+1. Run `node tools/render-instagram.mjs social/out/instagram-today.jpg`.
+2. Read the image and check it: text readable, nothing cut off, today's date in Irish time.
+   On quiet nights the lower part shows a greeting, a countdown and a "Coming up" list; that is intended.
+   If it looks wrong or the render fails, post nothing and report the error.
+3. Commit only `social/out/instagram-today.jpg` and push to `main` (see the task's own rules for how to push).
+4. Public address: `https://waterfordpubs.ie/social/out/instagram-today.jpg?v=<YYYYMMDD>`.
+
+## C. The caption (every day except Friday)
+
+Line 1, the greeting. Use the weekday:
+
+| Day | Line 1 |
+|---|---|
+| Monday | Monday, sorted 🍻 Tonight in Waterford |
+| Tuesday | Happy Tuesday, Waterford 🍻 Here's tonight |
+| Wednesday | Halfway there 🍻 Tonight in Waterford |
+| Thursday | Nearly the weekend 🍻 Tonight in Waterford |
+| Saturday | Saturday night in Waterford 🍻 |
+| Sunday | Easy like Sunday 🍻 Tonight in Waterford |
+
+Line 2: the date, as `<Weekday D Month>`. From 1 to 23 December add ` · <N> sleeps to Christmas`
+(N = 25 minus the day of the month). On 24 December add ` · Christmas Eve`.
+
+Then a blank line, then up to 5 lines: `• <title> at <venue>, <time>` (leave the time out if there is none).
+Prefer ticketed shows, named acts and trad sessions.
+
+**Tagging (Instagram caption only).** Open `data/pubs.json`. If the venue's entry has an `ig` value, write the
+venue as `<venue> (@handle)`. Use only handles found in that file. Never guess a handle.
+
+Then a blank line and one question to get replies. Rotate by day of the month so it is not the same every day:
+- "Who are you bringing? Tag them 👇"
+- "Where's your local? Tell us 👇"
+- "Which one are you heading to?"
+- "Know a gig we missed? Add it free at waterfordpubs.ie/add-a-gig"
+
+Then the link line:
+- Instagram: `Full list for every pub: link in bio`
+- Facebook: `Full list for every pub 👉 https://waterfordpubs.ie`
+
+Then 6 to 10 hashtags, such as `#Waterford #WaterfordCity #WhatsOnWaterford #LiveMusicIreland #IrishPubs
+#TradSession #PubQuiz`. Use `#Winterval` only until 23 December.
+
+Alt text for the image: `Tonight in Waterford: <the acts and venues listed>`.
+
+Schedule both posts for 17:00 Irish time (post straight away if 17:00 has passed).
+
+## D. Friday: the weekend round-up (a swipeable set of images)
+
+1. Work out the three dates: Friday (`from`), Saturday, Sunday.
+2. For each date that has at least one listing (no `end_date`), render an image:
+   - `node tools/render-instagram.mjs social/out/weekend-1.jpg <Friday date>`
+   - `node tools/render-instagram.mjs social/out/weekend-2.jpg <Saturday date>`
+   - `node tools/render-instagram.mjs social/out/weekend-3.jpg <Sunday date>`
+   Skip a day with nothing listed. Read each image and check it as in section B.
+3. Also copy the Friday image to `social/out/instagram-today.jpg` so that address stays current.
+4. Commit only the files in `social/out/` that you made today and push to `main`.
+5. Public addresses: `https://waterfordpubs.ie/social/out/weekend-1.jpg?v=<YYYYMMDD>` and so on.
+6. Post **one** post per platform with all the images, in order, in `mediaUrls` (a carousel on Instagram,
+   a multi-photo post on Facebook). If a platform refuses several images, post the Friday image alone there
+   and say so in the report.
+7. Caption: line 1 `It's Friday, Waterford 🍻 Your weekend, sorted`; line 2 the date range
+   (`Fri D to Sun D Month`, plus the Christmas countdown as in section C); then for each day a heading line
+   (`TONIGHT`, `SATURDAY`, `SUNDAY`) with up to 3 lines `• <title> at <venue>, <time>` under it, tagging as in
+   section C; then `Swipe for all three nights 👉`; then the link line and hashtags as in section C, adding
+   `#WeekendInWaterford`.
+8. If only Friday has listings, fall back to sections B and C.
+
+## E. Instagram Story (every day something was posted)
+
+After the feed post is scheduled, also schedule the first image as an Instagram **story**
+(`mediaType` "story") for the same time, with no caption. If this fails, do not retry and do not treat the
+day as failed; mention it in the report.
+
+## F. Report
+
+In the report email, add one line: `Playbook followed: section <B+C or D>, story <scheduled / failed / skipped>`.

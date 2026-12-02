@@ -118,6 +118,13 @@
 "time": "6pm"
 },
 {
+"t": "Pat Comerford",
+"v": "Pier 37 at the Tower Hotel",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://wlrfm.com/whats-on-in-waterford/november-30th-december-6th-2026-4540849/"
+},
+{
 "t": "Ruby's Rewind & Reload with DJ Derek",
 "v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
 "s": "2026-12-04",
@@ -195,12 +202,29 @@
 "time": "7pm"
 },
 {
+"t": "Ray O'Brien",
+"v": "Pier 37 at the Tower Hotel",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://wlrfm.com/whats-on-in-waterford/november-30th-december-6th-2026-4540849/"
+},
+{
 "t": "Groove Republic",
 "v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
 "s": "2026-12-05",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/groove-republic-3/",
 "time": "9:30pm"
+},
+{
+"t": "Sounds of the Season",
+"v": "The Apple Market",
+"s": "2026-12-05",
+"time": "1pm",
+"c": "Live music",
+"src": "https://waterfordinyourpocket.com/event/sounds-of-the-season-winterval-2026/",
+"free": 1,
+"d": "Free Winterval afternoon music on the Apple Market stage."
 },
 {
 "t": "Shoestompers",
@@ -253,6 +277,16 @@
 "time": "7:30pm",
 "d": "Theatre Royal external event. Tickets €25.",
 "tix": 1
+},
+{
+"t": "Sounds of the Season",
+"v": "The Apple Market",
+"s": "2026-12-06",
+"time": "1pm",
+"c": "Live music",
+"src": "https://waterfordinyourpocket.com/event/sounds-of-the-season-winterval-2026/",
+"free": 1,
+"d": "Free Winterval afternoon music on the Apple Market stage."
 },
 {
 "t": "Anthony Roche",
@@ -373,6 +407,15 @@
 "time": "9pm"
 },
 {
+"t": "Blindboy",
+"v": "The Hive, Park Road",
+"s": "2026-12-11",
+"c": "Talks",
+"src": "https://winterval.ie/event/blindboy",
+"tix": 1,
+"d": "Winterval live show in the big top by the People's Park."
+},
+{
 "t": "Barry Kav",
 "v": "The Hub",
 "s": "2026-12-11",
@@ -438,6 +481,22 @@
 "tix": 1
 },
 {
+"t": "K-POP: Superslayers Live!",
+"v": "The Hive, Park Road",
+"s": "2026-12-12",
+"c": "Family",
+"src": "https://winterval.ie/event/k-pop-superslayers-live",
+"tix": 1
+},
+{
+"t": "The Big Beat Christmas Party",
+"v": "The Hive, Park Road",
+"s": "2026-12-12",
+"c": "Live music",
+"src": "https://winterval.ie/event/the-big-beat-christmas-party",
+"tix": 1
+},
+{
 "t": "Harvest",
 "v": "The Hub",
 "s": "2026-12-12",
@@ -488,6 +547,14 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/john-mullins-101/",
 "time": "9pm"
+},
+{
+"t": "The Christmas Family: An Evening With Julian Walton",
+"v": "Medieval Museum",
+"s": "2026-12-17",
+"c": "Talks",
+"src": "https://winterval.ie/event/the-christmas-family-an-evening-with-julian-walton",
+"tix": 1
 },
 {
 "t": "The Mighty Bear",
@@ -708,6 +775,14 @@
 "src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
 "time": "5:30pm",
 "tix": 1
+},
+{
+"t": "Post-box Collection Show",
+"v": "The Apple Market",
+"s": "2026-12-23",
+"c": "Family",
+"src": "https://winterval.ie/event/post-box-collection-show",
+"free": 1
 },
 {
 "t": "Anthony Roche",

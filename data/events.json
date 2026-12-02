@@ -336,7 +336,8 @@
 "v": "Bishop's Palace",
 "s": "2026-12-08",
 "c": "Workshops",
-"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026"
+"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026",
+"time": "11am"
 },
 {
 "t": "A Little Room Presents: Class Fool",
@@ -372,7 +373,8 @@
 "v": "Bishop's Palace",
 "s": "2026-12-10",
 "c": "Workshops",
-"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026"
+"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026",
+"time": "11am"
 },
 {
 "t": "Winterval Jingle Bells Cycle",
@@ -575,7 +577,8 @@
 "s": "2026-12-17",
 "c": "Talks",
 "src": "https://winterval.ie/event/the-christmas-family-an-evening-with-julian-walton",
-"tix": 1
+"tix": 1,
+"time": "7pm"
 },
 {
 "t": "The Mighty Bear",
@@ -677,6 +680,15 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/stevie-fergal-8/",
 "time": "9pm"
+},
+{
+"t": "Jingle Bell Rock Christmas Party (Part 2!)",
+"v": "The Reg",
+"s": "2026-12-19",
+"time": "5pm",
+"c": "Live music",
+"src": "https://www.eventbrite.ie/e/jingle-bell-rock-christmas-party-part-2-tickets-2004473651651",
+"tix": 1
 },
 {
 "t": "Christmas Music Bingo, then Anthony Roche and DJ Nicky",
@@ -1045,6 +1057,34 @@
 "src": "https://garterlane.ie/events/david-hennessys-stage-school-presents-frozen/",
 "tix": 1,
 "d": "Weekend matinees at 2pm."
+},
+{
+"t": "Americhord & Ikeaboy",
+"v": "Luca Records & Decks",
+"s": "2027-01-29",
+"time": "8pm",
+"c": "Live music",
+"src": "https://www.eventbrite.com/e/americhord-ikeaboy-tickets-2004548683072",
+"tix": 1
+},
+{
+"t": "Darkroom Data",
+"v": "Phil Grimes",
+"s": "2027-01-30",
+"time": "8pm",
+"c": "Live music",
+"src": "https://www.eventbrite.com/e/darkroom-data-tickets-2004548795408",
+"tix": 1,
+"d": "In The Upstairs Room."
+},
+{
+"t": "Sound Bath & Flow State",
+"v": "St Patrick's Gateway",
+"s": "2027-01-30",
+"time": "9:30am",
+"c": "Workshops",
+"src": "https://www.eventbrite.com/e/sound-bath-flow-state-combined-ticket-tickets-2004548817474",
+"tix": 1
 }
 ],
 "weekly": [

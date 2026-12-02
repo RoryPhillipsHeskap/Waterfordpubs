@@ -1,6 +1,6 @@
 // The link in the "One tap to confirm" email lands here. Opening it shows a small page that finishes the job.
 // (The page does the confirming, not the link itself, so email scanners that open links don't confirm things by accident.)
-import { GROUP, clean, count, followed, json, ml, moderation, sameSite, sha, storedGigs, subscriber, token } from "../../lib/guard.js";
+import { apply, deviceKey, json, sameSite } from "../../lib/guard.js";
 
 export function onRequestGet({ request }) {
   const t = (new URL(request.url).searchParams.get("t") || "").replace(/[^a-f0-9]/g, "").slice(0, 40);
@@ -13,7 +13,7 @@ export function onRequestGet({ request }) {
 <script>(function(){var h=document.getElementById("h"),p=document.getElementById("p"),go=document.getElementById("go");
 function show(a,b,link,label){h.textContent=a;p.textContent=b;if(link){go.href=link;go.textContent=label}go.hidden=false}
 fetch("/api/confirm",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({t:"${t}"})}).then(function(r){return r.json()}).then(function(d){
-if(d.alert){try{localStorage.setItem("wp_alert_email",d.alert.email);localStorage.setItem("wp_alert_key",d.alert.key);localStorage.removeItem("wp_alert_pending")}catch(e){}}
+if(d.me){try{localStorage.setItem("wp_me",JSON.stringify(d.me));if(d.alerts){localStorage.setItem("wp_alert_email",d.me.e);localStorage.removeItem("wp_alert_pending")}}catch(e){}}
 show(d.title||"That didn't work",d.text||"Please try again from the site.",d.link,d.label)}).catch(function(){show("That didn't work","Please check your connection and open the link again.")})})()</script>
 </body></html>`;
   return new Response(html, { headers: { "Content-Type": "text/html; charset=utf-8", "Cache-Control": "no-store", "X-Robots-Tag": "noindex", "Referrer-Policy": "no-referrer" } });
@@ -23,61 +23,23 @@ export async function onRequestPost({ request, env }) {
   if (!sameSite(request)) return json(false, 403);
   let t = "";
   try { t = String((await request.json()).t || "").replace(/[^a-f0-9]/g, ""); } catch (e) { /* handled below */ }
-  const gone = { ok: false, title: "This link has been used", text: "Each link works once and lasts 7 days. If you still need to, send the form again from the site." };
+  const gone = { ok: false, title: "This link has expired", text: "Links last 7 days. If you still need to, send the form again from the site and we'll email you a new one." };
   if (t.length !== 40 || !env.WP) return json(gone);
-  const p = await env.WP.get("pend:" + t, "json");
-  if (!p) return json(gone);
-  await env.WP.delete("pend:" + t);
-  const email = p.email, d = p.payload || {};
-
-  if (p.kind === "newsletter") {
-    if (!(await subscriber(env, email, [GROUP.newsletter]))) return json(retry(env, t, p));
-    await count(env, "newsletter");
-    return json({ ok: true, title: "You're in", text: "See you Thursday. One short email a week with the weekend ahead in Waterford." });
+  const c = await env.WP.get("conf:" + t, "json");
+  if (!c) return json(gone);
+  const me = { e: c.email, k: await deviceKey(env, c.h, true) };
+  const q = (await env.WP.get("q:" + c.h, "json")) || [];
+  if (!q.length) return json({ ok: true, me, title: "You're all set", text: "Nothing was waiting on this link. This device is confirmed, so anything you send us from it goes straight through." });
+  await env.WP.delete("q:" + c.h);
+  const done = [], failed = [];
+  for (const item of q) {
+    const r = await apply(env, request, c.email, c.h, item);
+    (r.ok ? done : failed).push({ item, r });
   }
-
-  if (p.kind === "alerts") {
-    if (!(await subscriber(env, email, d.newsletter ? [GROUP.alerts, GROUP.newsletter] : [GROUP.alerts], { followed_pubs: followed(d.pubs) }))) return json(retry(env, t, p));
-    const key = token();
-    await env.WP.put("akey:" + (await sha(email)), key);
-    await count(env, "alerts");
-    return json({ ok: true, title: "Gig alerts are on", text: "We'll email you when one of your saved pubs announces something new. Pubs you save or remove on this device update your alerts automatically.", alert: { email, key } });
-  }
-
-  if (p.kind === "gig") {
-    const mod = await moderation(env, request);
-    const trusted = mod.trusted.some((x) => x.h === d.by);
-    const held = !trusted && d.flags && d.flags.length > 0;
-    const ev = { ...d.gig, id: "g" + token().slice(0, 10), added: new Date().toISOString(), by: d.by, st: held ? "held" : "live", ...(held ? { flags: d.flags } : {}) };
-    const events = await storedGigs(env);
-    events.push(ev);
-    await env.WP.put("user-events", JSON.stringify({ events }));
-    if (held) {
-      // Pass it to the scheduled check: this sender's waiting gigs, on their MailerLite record.
-      const mine = events.filter((e) => e.by === d.by && e.st === "held" && !mod.approve.has(e.id) && !mod.remove.has(e.id)).slice(-4)
-        .map((e) => ({ id: e.id, t: e.t, v: e.v, s: e.s, time: e.time, src: clean(e.src, 120), why: (e.flags || []).join("; ").slice(0, 90) }));
-      let q = JSON.stringify(mine);
-      while (q.length > 1000 && mine.length > 1) { mine.shift(); q = JSON.stringify(mine); }
-      await subscriber(env, email, [GROUP.check], { wp_gig_queue: q.slice(0, 1000) });
-    }
-    await count(env, held ? "gig_held" : "gig_live");
-    return json(held
-      ? { ok: true, title: "Thanks, we have it", text: "We give some gigs a quick check before they show. Yours should be up within a few hours.", link: "/whats-on", label: "See what's on" }
-      : { ok: true, title: "Your gig is live", text: ev.t + " at " + ev.v + " is now on WaterfordPubs.ie.", link: "/whats-on", label: "See it on the site" });
-  }
-
-  if (p.kind === "claim") {
-    const row = { ...d, at: new Date().toISOString(), status: "pending", confirmed: true };
-    await env.WP.put("claim:" + row.at + ":" + token().slice(0, 8), JSON.stringify(row));
-    await subscriber(env, email, [GROUP.claims], { name: row.name, phone: row.phone, claim_pub: row.pub, claim_role: row.role, claim_page: row.page, claim_note: row.note });
-    await count(env, "claim");
-    return json({ ok: true, title: "Thanks, " + row.name.split(" ")[0], text: "We'll contact " + row.pub + " to confirm before anything changes on the listing." });
-  }
-  return json(gone);
-}
-
-// If MailerLite was unreachable, put the request back so the same link can be tried again.
-function retry(env, t, p) {
-  env.WP.put("pend:" + t, JSON.stringify(p), { expirationTtl: 3 * 86400 }).catch(() => {});
-  return { ok: false, title: "That didn't go through", text: "Something went wrong on our side. Please open the link again in a minute." };
+  if (failed.length) await env.WP.put("q:" + c.h, JSON.stringify(failed.map((x) => x.item)), { expirationTtl: 7 * 86400 });
+  if (!done.length) return json({ ...failed[0].r, me });
+  const last = done[done.length - 1].r;
+  return json(done.length === 1 && !failed.length
+    ? { ...last, me, alerts: !!last.alerts }
+    : { ok: true, me, alerts: done.some((x) => x.r.alerts), title: "All confirmed", text: done.map((x) => x.r.title + ". " + x.r.text).join(" "), link: last.link, label: last.label });
 }

@@ -77,7 +77,7 @@
   var alertT = null;
   function alertSyncSoon() { if (!lsGet("wp_alert_email")) return; lsSet("wp_alert_pending", "1"); clearTimeout(alertT); alertT = setTimeout(alertSync, 5000); }
   function alertSync() {
-    var em = lsGet("wp_alert_email"), ak = lsGet("wp_alert_key"); if (!em || !ak || !lsGet("wp_alert_pending")) return;
+    var em = lsGet("wp_alert_email"), ak = me().k; if (!em || !ak || String(me().e).toLowerCase() !== em.toLowerCase() || !lsGet("wp_alert_pending")) return;
     var pubs = SAVED.filter(function (s) { return s.indexOf("p|") === 0; }).map(function (s) { return s.slice(2); });
     fetch("/api/submit", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: "alerts", email: em, pubs: pubs, update: true, key: ak }) })
       .then(function (r) { if (r.ok) lsSet("wp_alert_pending", null); }).catch(function () { });
@@ -348,7 +348,7 @@
   }
 
   /* ---------- forms: same endpoint, same four types, same field names ---------- */
-  var SF = null, CONF = "Nearly there. We've emailed you a link: tap it to confirm.";
+  var SF = null, CONF = "Nearly there. We've emailed you a link: tap it to confirm. (Check your spam folder if you don't see it.)";
   /* The bot check (Cloudflare Turnstile) only loads when someone sends a form, and only shows itself if it has doubts. */
   function tsToken(form) { return new Promise(function (res) { if (!window.__TS) return res("");
     function run() { var box = document.createElement("div"), done = false, id; box.className = "tsbox"; (form || document.body).appendChild(box);
@@ -357,20 +357,23 @@
       setTimeout(fin, 60000); }
     if (window.turnstile) return run();
     var sc = document.createElement("script"); sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"; sc.onload = run; sc.onerror = function () { res(""); }; document.head.appendChild(sc); }); }
-  function send(body) { var f = SF; return tsToken(f).then(function (ts) { body.ts = ts; return fetch("/api/submit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  function me() { try { return JSON.parse(lsGet("wp_me") || "null") || {}; } catch (e) { return {}; } }
+  /* A device that has confirmed an email address before holds a private key for it, so it is not asked to confirm again. */
+  function said(d, first) { return d.done ? d.title + ". " + d.text : d.again ? "We emailed you a link earlier today. Open that email and tap the link again to confirm this one too." : first; }
+  function send(body) { var f = SF, m = me(); if (body.email && m.k && String(m.e).toLowerCase() === String(body.email).toLowerCase()) body.key = m.k; return tsToken(f).then(function (ts) { body.ts = ts; return fetch("/api/submit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   document.addEventListener("submit", function (ev) {
     var f = ev.target, k = f.dataset.f, msg = f.querySelector(".msg");
     if (f.id === "sf") { ev.preventDefault(); var s = $("q").value.trim().toLowerCase(); if (!s) return; var hasEv = ALL.some(function (x) { return (x.t + " " + x.v + " " + x.c + " " + (x.d || "")).toLowerCase().indexOf(s) >= 0; }); location.href = (hasEv ? "/whats-on" : "/pubs") + "?q=" + encodeURIComponent(s); return; }
     if (!k) return; ev.preventDefault(); SF = f;
     function fail(live, prev) { return function () { msg.textContent = LIVE ? live : prev; }; }
-    if (k === "newsletter") send({ type: "newsletter", email: f.querySelector("input[type=email]").value }).then(function () { msg.textContent = CONF; f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Sign-ups work on the live site."));
-    if (k === "alerts") { var ps = PUBS.filter(function (p) { return isSaved("p|" + p.n); }), em = $("a-e").value.trim(); send({ type: "alerts", email: em, pubs: ps.map(function (p) { return p.n; }), newsletter: $("a-n").checked }).then(function () { msg.textContent = "Nearly there. We've emailed you a link: tap it on this phone to switch your alerts on."; }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Alerts switch on when the site is live.")); }
+    if (k === "newsletter") send({ type: "newsletter", email: f.querySelector("input[type=email]").value.trim() }).then(function (d) { msg.textContent = said(d, CONF); f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Sign-ups work on the live site."));
+    if (k === "alerts") { var ps = PUBS.filter(function (p) { return isSaved("p|" + p.n); }), em = $("a-e").value.trim(); send({ type: "alerts", email: em, pubs: ps.map(function (p) { return p.n; }), newsletter: $("a-n").checked }).then(function (d) { if (d.done) { lsSet("wp_alert_email", em); lsSet("wp_alert_pending", null); } msg.textContent = said(d, "Nearly there. We've emailed you a link: tap it on this phone to switch your alerts on."); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Alerts switch on when the site is live.")); }
     if (k === "gig") {
       var g = { t: $("g-t").value.trim(), v: $("g-v").value, s: $("g-d").value, time: $("g-h").value, c: "Live music", src: $("g-l").value }; if (!g.t || !g.s) return;
-      send({ type: "gig", hp: $("g-x").value, email: $("g-e").value.trim(), gig: g }).then(function (d) { msg.textContent = d.dup ? "Good news: that one is already listed." : CONF + " Most gigs are live within minutes of that."; f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. On the live site it saves for everyone."));
+      send({ type: "gig", hp: $("g-x").value, email: $("g-e").value.trim(), gig: g }).then(function (d) { msg.textContent = d.dup ? "Good news: that one is already listed." : said(d, CONF + " Most gigs are live within minutes of that."); f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. On the live site it saves for everyone."));
     }
     if (k === "report") send({ type: "report", hp: $("r-x").value, text: $("r-t").value, email: $("r-e").value.trim(), page: location.pathname }).then(function () { msg.textContent = "Thanks. We'll look into it."; f.reset(); }).catch(fail("Sorry, that didn't send. Please try again.", "Preview only, nothing was sent."));
-    if (k === "claim") send({ type: "claim", pub: f.dataset.pub, name: $("c-n").value, role: $("c-r").value, email: $("c-e").value, phone: $("c-p").value, page: $("c-g").value, note: $("c-o").value }).then(function () { msg.textContent = CONF + " Then we'll be in touch before anything changes on the listing."; f.querySelector("button").disabled = true; }).catch(fail("Sorry, that didn't send. Please try again.", "Preview only, nothing was sent. Claims work on the live site."));
+    if (k === "claim") send({ type: "claim", pub: f.dataset.pub, name: $("c-n").value, role: $("c-r").value, email: $("c-e").value, phone: $("c-p").value, page: $("c-g").value, note: $("c-o").value }).then(function (d) { msg.textContent = said(d, CONF + " Then we'll be in touch before anything changes on the listing."); f.querySelector("button").disabled = true; }).catch(fail("Sorry, that didn't send. Please try again.", "Preview only, nothing was sent. Claims work on the live site."));
   });
 
   /* ---------- one click handler for everything ---------- */

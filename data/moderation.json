@@ -2,5 +2,6 @@
  "approve": [],
  "remove": [],
  "handled": [],
- "trusted": []
+ "trusted": [],
+ "blocked": []
 }

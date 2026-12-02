@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "events": [
 {
 "t": "Winterval 2026",
@@ -20,14 +20,6 @@
 "time": "From 1pm most days",
 "d": "Selected dates. Book ahead, walk-ins accepted.",
 "tix": 1
-},
-{
-"t": "SETU Xmas Session",
-"v": "Tully's Bar",
-"s": "2026-12-01",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "9pm"
 },
 {
 "t": "Luke Donnelly",

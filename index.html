@@ -13,7 +13,7 @@
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data/events.json" as="fetch" crossorigin><link rel="preload" href="/data/pubs.json" as="fetch" crossorigin><link rel="preload" href="/data/sport.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=6">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <script>try{var t=localStorage.getItem("wp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script>addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__A2HS=e});</script>
 <script src="/assets/site.js?v=9" defer></script>
@@ -37,6 +37,27 @@
   <div class="row2"><span class="stick"><i></i><span id="fresh">Updated every day</span></span><span class="stick b" id="live" hidden></span></div>
   <p class="hsum" id="hsum"><!--HSUM--></p>
   <a class="xmas" id="xmas" href="/christmas" hidden>Christmas and New Year's Eve guide &rarr;</a><script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===10&&n>=15)||m===11||(m===0&&n<=1))document.getElementById("xmas").hidden=false;if(m===11||(m===0&&n<=6))document.querySelector(".hero").classList.add("snow")})()</script>
+  <!-- Countdown. To change what it counts down to, edit the list below: ["Name", "date and time in UTC", "greeting shown on the day"].
+       It uses the first one that hasn't passed, shows the greeting for that day, then moves to the next. Irish winter time is UTC (ends in Z); in summer use +01:00 instead of Z. -->
+  <div class="cd" id="cd" hidden data-events='[["Christmas","2026-12-25T00:00:00Z","Happy Christmas, Waterford!"],["the New Year","2027-01-01T00:00:00Z","Happy New Year, Waterford!"]]'>
+    <p class="cdl"><span id="cdw">Countdown to</span> <b id="cdn"></b></p>
+    <p class="vh" id="cds"></p>
+    <div class="cdr" id="cdr" aria-hidden="true"><span class="cdu"><b data-u="d">00</b><i>Days</i></span><span class="cdu"><b data-u="h">00</b><i>Hrs</i></span><span class="cdu"><b data-u="m">00</b><i>Mins</i></span><span class="cdu"><b data-u="s">00</b><i>Secs</i></span></div>
+  </div>
+  <script>(function(){var box=document.getElementById("cd");if(!box)return;var ev;try{ev=JSON.parse(box.getAttribute("data-events"))}catch(e){return}
+  var row=document.getElementById("cdr"),nm=document.getElementById("cdn"),lead=document.getElementById("cdw"),say=document.getElementById("cds"),cells={},last={},lastMin=-1,timer;
+  [].forEach.call(row.querySelectorAll("b"),function(b){cells[b.getAttribute("data-u")]=b});
+  function p2(n){return n<10?"0"+n:""+n}
+  function put(k,v){if(last[k]===v)return;var first=last[k]===undefined;last[k]=v;var b=cells[k];b.textContent=v;if(!first){b.classList.remove("fl");void b.offsetWidth;b.classList.add("fl")}}
+  function tick(){var now=Date.now(),cur=null,i,t;for(i=0;i<ev.length;i++){t=Date.parse(ev[i][1]);if(isNaN(t))continue;if(now<t+864e5){cur=ev[i];break}}
+    if(!cur){box.hidden=true;clearInterval(timer);return}
+    box.hidden=false;var left=t-now;
+    if(left<=0){lead.textContent="";nm.textContent=cur[2]||cur[0];row.hidden=true;say.textContent="";box.classList.add("day");return}
+    box.classList.remove("day");row.hidden=false;lead.textContent="Countdown to";nm.textContent=cur[0];
+    var s=Math.floor(left/1e3),d=Math.floor(s/86400),h=Math.floor(s%86400/3600),m=Math.floor(s%3600/60);
+    put("d",p2(d));put("h",p2(h));put("m",p2(m));put("s",p2(s%60));
+    if(m!==lastMin){lastMin=m;say.textContent=d+(d===1?" day, ":" days, ")+h+(h===1?" hour and ":" hours and ")+m+(m===1?" minute":" minutes")+" to "+cur[0]+"."}}
+  tick();timer=setInterval(tick,1000)})()</script>
 </div></section>
 <div class="rib homeonly" aria-hidden="true"><div class="ticker"><div id="tick"></div></div></div><!--/HOME-->
 <!--SSR-->

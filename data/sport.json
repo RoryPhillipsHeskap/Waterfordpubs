@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-01",
+"updated": "2026-12-02",
 "fixtures": [
 {
 "s": "2026-12-02",
@@ -68,26 +68,26 @@
 "comp": "Premier League"
 },
 {
-"s": "2026-12-05",
-"time": "3pm",
-"t": "Aston Villa v Crystal Palace",
-"comp": "Premier League"
+"s": "2026-12-08",
+"time": "8pm",
+"t": "Barcelona v Manchester City",
+"comp": "Champions League"
 },
 {
-"s": "2026-12-05",
-"time": "3pm",
-"t": "Everton v Fulham",
-"comp": "Premier League"
+"s": "2026-12-08",
+"time": "8pm",
+"t": "Aston Villa v Paris Saint-Germain",
+"comp": "Champions League"
 },
 {
-"s": "2026-12-05",
-"time": "3pm",
-"t": "Leeds United v Ipswich Town",
-"comp": "Premier League"
+"s": "2026-12-08",
+"time": "8pm",
+"t": "Manchester United v RB Leipzig",
+"comp": "Champions League"
 }
 ],
 "blues": {
-"note": "The 2026 league season is over. The 2027 League of Ireland fixtures are due out before Christmas; first up is a Munster Senior Cup tie on 17 January.",
+"note": "The 2026 League of Ireland season is over. 2027 league fixtures are expected before Christmas; first up is a Munster Senior Cup tie on 17 January.",
 "fixtures": [
 {
 "s": "2027-01-17",

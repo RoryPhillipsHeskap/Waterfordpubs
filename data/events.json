@@ -11,6 +11,16 @@
 "d": "Christmas markets, lights, family attractions and weekend live music."
 },
 {
+"t": "Christmas Craft Fair",
+"v": "Garter Lane Arts Centre",
+"s": "2026-11-20",
+"e": "2026-12-21",
+"c": "Festival",
+"src": "https://garterlane.ie/events/christmas-craft-fair-3/",
+"free": 1,
+"d": "Local makers' gifts in the Garter Lane Gallery, daily."
+},
+{
 "t": "Santa's Grotto upstairs at BroadStreet",
 "v": "BroadStreet Bar & Grill",
 "s": "2026-11-28",
@@ -549,6 +559,17 @@
 "time": "9pm"
 },
 {
+"t": "Newtown Junior School Play",
+"v": "Garter Lane Arts Centre",
+"s": "2026-12-15",
+"e": "2026-12-16",
+"time": "12pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/newtown-junior-school-play/",
+"tix": 1,
+"d": "Extra 6pm show on Tuesday 15th."
+},
+{
 "t": "The Christmas Family: An Evening With Julian Walton",
 "v": "Medieval Museum",
 "s": "2026-12-17",
@@ -943,6 +964,15 @@
 "time": "9pm"
 },
 {
+"t": "CRÓNÁN",
+"v": "Theatre Royal",
+"s": "2027-01-08",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/cronan/",
+"tix": 1
+},
+{
 "t": "John Mullins",
 "v": "Uisce Beatha",
 "s": "2027-01-11",
@@ -994,6 +1024,27 @@
 "src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
 "time": "2pm",
 "tix": 1
+},
+{
+"t": "An Evening with Soul Dance Arts",
+"v": "Theatre Royal",
+"s": "2027-01-24",
+"time": "7:30pm",
+"c": "Family",
+"src": "https://theatreroyal.ie/event/soul-dance-arts/",
+"tix": 1,
+"d": "Local dance school showcase."
+},
+{
+"t": "David Hennessy's Stage School presents Frozen",
+"v": "Garter Lane Arts Centre",
+"s": "2027-01-28",
+"e": "2027-01-31",
+"time": "7:30pm",
+"c": "Family",
+"src": "https://garterlane.ie/events/david-hennessys-stage-school-presents-frozen/",
+"tix": 1,
+"d": "Weekend matinees at 2pm."
 }
 ],
 "weekly": [

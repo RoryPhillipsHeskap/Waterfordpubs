@@ -1,6 +1,8 @@
 {
  "approve": [],
- "remove": [],
+ "remove": [
+  "gf23658138e"
+ ],
  "handled": [],
  "trusted": [],
  "blocked": []

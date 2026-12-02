@@ -77,9 +77,9 @@
   var alertT = null;
   function alertSyncSoon() { if (!lsGet("wp_alert_email")) return; lsSet("wp_alert_pending", "1"); clearTimeout(alertT); alertT = setTimeout(alertSync, 5000); }
   function alertSync() {
-    var em = lsGet("wp_alert_email"); if (!em || !lsGet("wp_alert_pending")) return;
+    var em = lsGet("wp_alert_email"), ak = me().k; if (!em || !ak || String(me().e).toLowerCase() !== em.toLowerCase() || !lsGet("wp_alert_pending")) return;
     var pubs = SAVED.filter(function (s) { return s.indexOf("p|") === 0; }).map(function (s) { return s.slice(2); });
-    fetch("/api/submit", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: "alerts", email: em, pubs: pubs, update: true }) })
+    fetch("/api/submit", { method: "POST", keepalive: true, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ type: "alerts", email: em, pubs: pubs, update: true, key: ak }) })
       .then(function (r) { if (r.ok) lsSet("wp_alert_pending", null); }).catch(function () { });
   }
   window.addEventListener("pagehide", function () { if (alertT) { clearTimeout(alertT); alertT = null; alertSync(); } });
@@ -155,12 +155,12 @@
   function newsletter(id, h, p) { return '<section class="coupon rv"' + (id === "nl" ? ' id="subscribe"' : "") + '><div><h2 class="c">' + h + "</h2><p>" + p + '</p></div><form data-f="newsletter" id="' + id + '"><input type="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email"><button class="btn" type="submit">Sign me up</button><div class="fine">One email a week from WaterfordPubs.ie. Unsubscribe any time. <a href="/privacy.html">Privacy</a></div><div class="msg" role="status"></div></form></section>'; }
   function nl2() { return newsletter("nl2", "Never miss a good night", "Your night out, sorted. One short email every Thursday with the weekend's music, sport and what's on.") + a2hs(); }
   function gigForm() {
-    return '<section class="sec rv" id="add"><h2 class="c m">Got a gig on? Tell the town.<small>Run a pub or play in a band? List your night free. It goes live straight away.</small></h2><form class="form" data-f="gig" id="gig">' +
+    return '<section class="sec rv" id="add"><h2 class="c m">Got a gig on? Tell the town.<small>Run a pub or play in a band? List your night free. Most gigs are live within minutes.</small></h2><form class="form" data-f="gig" id="gig">' +
       '<label>What\'s on<input id="g-t" required maxlength="120" placeholder="Band, session or event name"></label><label>Where<select id="g-v">' + PUBS.map(function (p) { return "<option>" + esc(p.n) + "</option>"; }).join("") + "<option>Somewhere else</option></select></label>" +
-      '<div class="f2"><label>Date<input id="g-d" type="date" required min="' + iso(REAL) + '"></label><label>Start time<input id="g-h" type="time"></label></div><label>Link to the post or tickets (optional)<input id="g-l" type="url" placeholder="https://"></label>' +
+      '<div class="f2"><label>Date<input id="g-d" type="date" required min="' + iso(REAL) + '"></label><label>Start time<input id="g-h" type="time"></label></div><label>Link to the post or tickets (optional)<input id="g-l" type="url" placeholder="https://"></label><label>Your email<input id="g-e" type="email" required autocomplete="email" placeholder="you@example.com"></label><p class="fine" style="margin:0">We email you a link to confirm it\'s you. Your email is never shown on the site.</p>' +
       '<input class="hp" id="g-x" tabindex="-1" autocomplete="off" aria-hidden="true"><div><button class="btn" type="submit">Add my gig</button></div><div class="msg" id="g-msg" role="status"></div></form></section>';
   }
-  function ownerTwo() { return '<section class="two rv"><div><h3 class="c">Got a gig on?</h3><p>Run a pub or play in a band? List it free and it goes live straight away.</p><a class="btn" href="/add-a-gig">Add my gig</a></div><div><h3 class="c">Run a pub?</h3><p>Every pub is listed free. Claim your page to add hours and photos, or take a featured spot. Paid spots are always labelled.</p><a class="btn line" href="/advertise">For pub owners</a></div></section>'; }
+  function ownerTwo() { return '<section class="two rv"><div><h3 class="c">Got a gig on?</h3><p>Run a pub or play in a band? List it free. Most gigs are live within minutes.</p><a class="btn" href="/add-a-gig">Add my gig</a></div><div><h3 class="c">Run a pub?</h3><p>Every pub is listed free. Claim your page to add hours and photos, or take a featured spot. Paid spots are always labelled.</p><a class="btn line" href="/advertise">For pub owners</a></div></section>'; }
   function a2hs() { return '<div class="a2hs" id="a2hs" hidden><img src="/icons/icon-192.png" alt="" width="44" height="44"><div><b id="a2hs-h">Save WaterfordPubs to your phone</b><span id="a2hs-t">Add it to your home screen and tonight\'s list is one tap away, just like an app.</span></div><button class="btn" id="a2hs-b" type="button" hidden>Add</button></div>'; }
   function listing(lean) { return dayKeys("days", 7) + '<h2 class="h2 u"><span id="lh"></span><small id="lc"></small></h2><div class="evs" id="evs"></div>'; }
 
@@ -264,7 +264,7 @@
         '<div class="plan star"><h3 class="c">Featured pub</h3><div class="price">&euro;39 <small>a month</small></div><span class="who">Limited to 6 pubs</span><ul><li>Shown first in the guides you fit</li><li>Photos, menu and booking button</li><li>Mention in the Thursday email</li></ul></div>' +
         '<div class="plan"><h3 class="c">Guide sponsor</h3><div class="price">&euro;99 <small>a month</small></div><span class="who">One per guide</span><ul><li>"Live music, with thanks to you"</li><li>Your name on that guide all month</li><li>Ideal for drinks brands and taxis</li></ul></div>' +
         '<div class="plan"><h3 class="c">Founding partner</h3><div class="price">&euro;1,900 <small>a year</small></div><span class="who">One local partner</span><ul><li>Your name on every page</li><li>Sponsor of every Thursday email</li><li>Monthly visitor report</li></ul></div></div>' +
-        '<section class="two rv"><div><h3 class="c">Run a pub?</h3><p>Find your pub, open its page and tap "This is my pub". We check with you before anything changes.</p><a class="btn" href="/pubs">Find my pub</a></div><div><h3 class="c">Got a gig on?</h3><p>List it free and it goes live straight away.</p><a class="btn line" href="/add-a-gig">Add my gig</a></div></section>' + sponsor();
+        '<section class="two rv"><div><h3 class="c">Run a pub?</h3><p>Find your pub, open its page and tap "This is my pub". We check with you before anything changes.</p><a class="btn" href="/pubs">Find my pub</a></div><div><h3 class="c">Got a gig on?</h3><p>List it free. Most gigs are live within minutes.</p><a class="btn line" href="/add-a-gig">Add my gig</a></div></section>' + sponsor();
     }
   };
   function drawList() {
@@ -298,6 +298,7 @@
 
   /* ---------- sheets ---------- */
   var sh = $("sheet");
+  function openReport() { sheet("Spot a mistake?", "Wrong time, cancelled gig, something that shouldn\'t be here? Tell us and we\'ll fix it.", '<form class="form" data-f="report"><label>What\'s wrong<textarea id="r-t" required minlength="8" maxlength="400" rows="4" placeholder="Which listing, and what should it say?"></textarea></label><label>Your email (optional, if you\'d like a reply)<input id="r-e" type="email" autocomplete="email"></label><input class="hp" id="r-x" tabindex="-1" autocomplete="off" aria-hidden="true"><div><button class="btn" type="submit">Send</button></div><div class="msg" role="status"></div></form>'); }
   function sheet(title, sub, body) { sh.innerHTML = '<div class="sh-h"><h2 class="c" id="sh-name">' + title + "</h2><p>" + sub + '</p><button class="close" type="button" data-act="close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div><div class="sh-b">' + body + "</div>"; if (sh.showModal) { if (!sh.open) sh.showModal(); } else sh.setAttribute("open", ""); sh.scrollTop = 0; }
   function openSaved() {
     var ps = PUBS.filter(function (p) { return isSaved("p|" + p.n); }), es = ALL.filter(function (e) { return isSaved(eid(e)); });
@@ -347,19 +348,32 @@
   }
 
   /* ---------- forms: same endpoint, same four types, same field names ---------- */
-  function send(body) { return fetch("/api/submit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
+  var SF = null, CONF = "Nearly there. We've emailed you a link: tap it to confirm. (Check your spam folder if you don't see it.)";
+  /* The bot check (Cloudflare Turnstile) only loads when someone sends a form, and only shows itself if it has doubts. */
+  function tsToken(form) { return new Promise(function (res) { if (!window.__TS) return res("");
+    function run() { var box = document.createElement("div"), done = false, id; box.className = "tsbox"; (form || document.body).appendChild(box);
+      function fin(v) { if (done) return; done = true; try { window.turnstile.remove(id); } catch (e) { } box.remove(); res(typeof v === "string" ? v : ""); }
+      try { id = window.turnstile.render(box, { sitekey: window.__TS, appearance: "interaction-only", callback: fin, "error-callback": function () { fin(""); } }); } catch (e) { fin(""); }
+      setTimeout(fin, 60000); }
+    if (window.turnstile) return run();
+    var sc = document.createElement("script"); sc.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit"; sc.onload = run; sc.onerror = function () { res(""); }; document.head.appendChild(sc); }); }
+  function me() { try { return JSON.parse(lsGet("wp_me") || "null") || {}; } catch (e) { return {}; } }
+  /* A device that has confirmed an email address before holds a private key for it, so it is not asked to confirm again. */
+  function said(d, first) { return d.done ? d.title + ". " + d.text : d.again ? "We emailed you a link earlier today. Open that email and tap the link again to confirm this one too." : first; }
+  function send(body) { var f = SF, m = me(); if (body.email && m.k && String(m.e).toLowerCase() === String(body.email).toLowerCase()) body.key = m.k; return tsToken(f).then(function (ts) { body.ts = ts; return fetch("/api/submit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) }); }).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }
   document.addEventListener("submit", function (ev) {
     var f = ev.target, k = f.dataset.f, msg = f.querySelector(".msg");
     if (f.id === "sf") { ev.preventDefault(); var s = $("q").value.trim().toLowerCase(); if (!s) return; var hasEv = ALL.some(function (x) { return (x.t + " " + x.v + " " + x.c + " " + (x.d || "")).toLowerCase().indexOf(s) >= 0; }); location.href = (hasEv ? "/whats-on" : "/pubs") + "?q=" + encodeURIComponent(s); return; }
-    if (!k) return; ev.preventDefault();
+    if (!k) return; ev.preventDefault(); SF = f;
     function fail(live, prev) { return function () { msg.textContent = LIVE ? live : prev; }; }
-    if (k === "newsletter") send({ type: "newsletter", email: f.querySelector("input[type=email]").value }).then(function () { msg.textContent = "You're in. See you Thursday."; f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Sign-ups work on the live site."));
-    if (k === "alerts") { var ps = PUBS.filter(function (p) { return isSaved("p|" + p.n); }), em = $("a-e").value.trim(); send({ type: "alerts", email: em, pubs: ps.map(function (p) { return p.n; }), newsletter: $("a-n").checked }).then(function () { lsSet("wp_alert_email", em); lsSet("wp_alert_pending", null); msg.textContent = "Done. We'll email you when there's news. From now on, any pub you save or remove on this phone updates your alerts automatically."; }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Alerts switch on when the site is live.")); }
+    if (k === "newsletter") send({ type: "newsletter", email: f.querySelector("input[type=email]").value.trim() }).then(function (d) { msg.textContent = said(d, CONF); f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Sign-ups work on the live site."));
+    if (k === "alerts") { var ps = PUBS.filter(function (p) { return isSaved("p|" + p.n); }), em = $("a-e").value.trim(); send({ type: "alerts", email: em, pubs: ps.map(function (p) { return p.n; }), newsletter: $("a-n").checked }).then(function (d) { if (d.done) { lsSet("wp_alert_email", em); lsSet("wp_alert_pending", null); } msg.textContent = said(d, "Nearly there. We've emailed you a link: tap it on this phone to switch your alerts on."); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. Alerts switch on when the site is live.")); }
     if (k === "gig") {
       var g = { t: $("g-t").value.trim(), v: $("g-v").value, s: $("g-d").value, time: $("g-h").value, c: "Live music", src: $("g-l").value }; if (!g.t || !g.s) return;
-      send({ type: "gig", hp: $("g-x").value, gig: g }).then(function () { ALL.push(g); ALL.sort(byDate); msg.textContent = "Thanks. Your gig is live."; f.reset(); if (PAGE === "whats-on") { pick = "all"; cat = "Everything"; drawList(); } }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. On the live site it saves for everyone."));
+      send({ type: "gig", hp: $("g-x").value, email: $("g-e").value.trim(), gig: g }).then(function (d) { msg.textContent = d.dup ? "Good news: that one is already listed." : said(d, CONF + " Most gigs are live within minutes of that."); f.reset(); }).catch(fail("Sorry, that didn't save. Please try again.", "Preview only, nothing was saved. On the live site it saves for everyone."));
     }
-    if (k === "claim") send({ type: "claim", pub: f.dataset.pub, name: $("c-n").value, role: $("c-r").value, email: $("c-e").value, phone: $("c-p").value, page: $("c-g").value, note: $("c-o").value }).then(function () { msg.textContent = "Thanks. We'll contact you to confirm before anything changes on the listing."; f.querySelector("button").disabled = true; }).catch(fail("Sorry, that didn't send. Please try again.", "Preview only, nothing was sent. Claims work on the live site."));
+    if (k === "report") send({ type: "report", hp: $("r-x").value, text: $("r-t").value, email: $("r-e").value.trim(), page: location.pathname }).then(function () { msg.textContent = "Thanks. We'll look into it."; f.reset(); }).catch(fail("Sorry, that didn't send. Please try again.", "Preview only, nothing was sent."));
+    if (k === "claim") send({ type: "claim", pub: f.dataset.pub, name: $("c-n").value, role: $("c-r").value, email: $("c-e").value, phone: $("c-p").value, page: $("c-g").value, note: $("c-o").value }).then(function (d) { msg.textContent = said(d, CONF + " Then we'll be in touch before anything changes on the listing."); f.querySelector("button").disabled = true; }).catch(fail("Sorry, that didn't send. Please try again.", "Preview only, nothing was sent. Claims work on the live site."));
   });
 
   /* ---------- one click handler for everything ---------- */
@@ -369,7 +383,7 @@
     if ((b = t.closest("[data-h]"))) { ev.preventDefault(); toggle(b.dataset.h); var on = isSaved(b.dataset.h); all('[data-h="' + b.dataset.h.replace(/"/g, '\\"') + '"]').forEach(function (x) { x.setAttribute("aria-pressed", on); var sp = x.querySelector("span"); if (sp) sp.textContent = on ? "Saved" : "Save"; }); b.classList.remove("pop"); void b.offsetWidth; b.classList.add("pop"); return; }
     if ((b = t.closest("[data-dir]")) && !ev.ctrlKey && !ev.metaKey && !ev.shiftKey) { ev.preventDefault(); openDir(b.dataset.dir); return; }
     if ((b = t.closest("[data-st]"))) { share(b.dataset.st, b.dataset.sp); return; }
-    if ((b = t.closest("[data-act]"))) { var a = b.dataset.act; if (a === "theme") { var de = document.documentElement, cur = de.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"), nx = cur === "light" ? "dark" : "light"; de.setAttribute("data-theme", nx); lsSet("wp_theme", nx); b.setAttribute("aria-label", nx === "light" ? "Switch to dark mode" : "Switch to light mode"); } if (a === "saved") openSaved(); if (a === "search") openSearch(); if (a === "find") finder(); if (a === "plan") planNight(); if (a === "close") sh.close(); if (a === "showall") { showAll = true; drawPubs(); } if (a === "claim") { $("claimf").hidden = false; b.hidden = true; $("c-n").focus(); } return; }
+    if ((b = t.closest("[data-act]"))) { var a = b.dataset.act; if (a === "theme") { var de = document.documentElement, cur = de.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark"), nx = cur === "light" ? "dark" : "light"; de.setAttribute("data-theme", nx); lsSet("wp_theme", nx); b.setAttribute("aria-label", nx === "light" ? "Switch to dark mode" : "Switch to light mode"); } if (a === "saved") openSaved(); if (a === "search") openSearch(); if (a === "report") openReport(); if (a === "find") finder(); if (a === "plan") planNight(); if (a === "close") sh.close(); if (a === "showall") { showAll = true; drawPubs(); } if (a === "claim") { $("claimf").hidden = false; b.hidden = true; $("c-n").focus(); } return; }
     if ((b = t.closest("#days [data-d]"))) { sel = b.dataset.d; app.classList.remove("anim"); drawDay(PAGE === "home"); return; }
     if ((b = t.closest("#strip [data-p]"))) { pick = b.dataset.p; drawList(); return; }
     if ((b = t.closest("[data-c]"))) { var box = b.parentNode.id; if (box === "cats") { cat = b.dataset.c; drawList(); } else { if (box === "areas") area = b.dataset.c; else feat = b.dataset.c; showAll = true; drawPubs(); } return; }

@@ -198,6 +198,9 @@ input[type="checkbox"] { width: 22px; height: 22px; min-height: 0; accent-color:
 .form label, .claim label { display: grid; gap: 2px; font-family: var(--cond); font-stretch: 75%; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .84rem; color: var(--mute); }
 .f2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
 .hp { position: absolute; left: -9999px; width: 1px; }
+textarea { font: inherit; color: var(--ink); background: transparent; border: 3px solid var(--ink); padding: 10px 12px; border-radius: 0; width: 100%; min-height: 104px; resize: vertical; }
+.tsbox { margin-top: 6px; } .tsbox:empty { display: none; }
+.lk { font: inherit; color: inherit; background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; min-height: 44px; }
 footer { margin-top: 48px; padding: 22px 0 30px; border-top: 1px solid var(--rule); font-size: .88rem; color: var(--mute); }
 .fmark { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; font-weight: 800; font-size: 1.1rem; color: var(--ink); } .fmark img { border-radius: 50%; } .fmark b { color: var(--bluet); }
 .social { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 14px; margin-top: 16px; } .social span { font-family: var(--cond); font-stretch: 75%; font-weight: 800; text-transform: uppercase; letter-spacing: .05em; color: var(--ink); }

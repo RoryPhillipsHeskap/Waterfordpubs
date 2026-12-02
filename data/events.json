@@ -22,12 +22,21 @@
 "tix": 1
 },
 {
-"t": "Luke Donnelly",
-"v": "Tully's Bar",
+"t": "No Roots",
+"v": "The Hub",
 "s": "2026-12-02",
 "c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
+"src": "https://livemusicwaterford.com/events/no-roots-13/",
 "time": "9pm"
+},
+{
+"t": "Students' Christmas Day",
+"v": "The Woodman",
+"s": "2026-12-02",
+"c": "Live music",
+"src": "https://www.facebook.com/thewoodman.waterford/",
+"time": "11am",
+"d": "Live music from 11am, then on into the night."
 },
 {
 "t": "Sleeping Beauty, sensory-friendly panto performance",
@@ -40,13 +49,20 @@
 "tix": 1
 },
 {
-"t": "Students' Christmas Day",
-"v": "The Woodman",
+"t": "Luke Donnelly",
+"v": "Tully's Bar",
 "s": "2026-12-02",
 "c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "11am",
-"d": "Live music from 11am, then on into the night."
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
+},
+{
+"t": "Shane Barry & The Night Post",
+"v": "Henry Downes",
+"s": "2026-12-03",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/shane-barry-the-night-post/",
+"time": "8:30pm"
 },
 {
 "t": "3 On The Bund",
@@ -59,12 +75,13 @@
 "tix": 1
 },
 {
-"t": "Darren & Shane",
-"v": "Tully's Bar",
+"t": "SETU Xmas Day",
+"v": "The Woodman",
 "s": "2026-12-03",
 "c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "9pm"
+"src": "https://livemusicwaterford.com/events/setu-xmas-day/",
+"time": "11am",
+"d": "All-day student party: bands and DJs across every room."
 },
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -78,17 +95,9 @@
 "tix": 1
 },
 {
-"t": "Anthony Pierce, then DJ Mini",
-"v": "The Woodman",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
-},
-{
-"t": "Cróga",
+"t": "Darren & Shane",
 "v": "Tully's Bar",
-"s": "2026-12-04",
+"s": "2026-12-03",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/",
 "time": "9pm"
@@ -99,6 +108,22 @@
 "s": "2026-12-04",
 "c": "Theatre",
 "src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/"
+},
+{
+"t": "3 For The Road",
+"v": "Kazbar",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/3-for-the-road-29/",
+"time": "6pm"
+},
+{
+"t": "Ruby's Rewind & Reload with DJ Derek",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
+"s": "2026-12-04",
+"c": "DJ",
+"src": "https://livemusicwaterford.com/events/rubys-rewind-reload-with-dj-derek/",
+"time": "9pm"
 },
 {
 "t": "Live Music Fridays: acoustic set, then DJ Shay Searson",
@@ -119,29 +144,28 @@
 "d": "In The Reg Venue."
 },
 {
-"t": "Daria",
-"v": "Tully's Bar",
-"s": "2026-12-05",
+"t": "Mark Atkins",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-04",
 "c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
+"src": "https://livemusicwaterford.com/events/mark-atkins-16/",
+"time": "9:30pm"
+},
+{
+"t": "Anthony Pierce, then DJ Mini",
+"v": "The Woodman",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "9pm"
 },
 {
-"t": "Fever 105 (80s band), then Chris & Billy",
-"v": "The Woodman",
-"s": "2026-12-05",
+"t": "Cróga",
+"v": "Tully's Bar",
+"s": "2026-12-04",
 "c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "7pm"
-},
-{
-"t": "Hayao Miyazaki's Dreams by Mystery Ensemble",
-"v": "Franciscan Friary",
-"s": "2026-12-05",
-"c": "Live music",
-"src": "https://entertainment.ie/events/listing/all/waterford/",
-"tix": 1,
-"time": "7pm"
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
 },
 {
 "t": "Madra Salach, Little Grandad, Rua Rí, The Wran and Tanzana",
@@ -160,6 +184,47 @@
 "src": "https://waterfordcouncil.ie/events-festivals/",
 "time": "3pm",
 "d": "Writers at Waterford Libraries series."
+},
+{
+"t": "Hayao Miyazaki's Dreams by Mystery Ensemble",
+"v": "Franciscan Friary",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://entertainment.ie/events/listing/all/waterford/",
+"tix": 1,
+"time": "7pm"
+},
+{
+"t": "Groove Republic",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/groove-republic-3/",
+"time": "9:30pm"
+},
+{
+"t": "Shoestompers",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/shoestompers-18/",
+"time": "9:45pm"
+},
+{
+"t": "Fever 105 (80s band), then Chris & Billy",
+"v": "The Woodman",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://www.facebook.com/thewoodman.waterford/",
+"time": "7pm"
+},
+{
+"t": "Daria",
+"v": "Tully's Bar",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
 },
 {
 "t": "Winterval Olde Worlde Choir",
@@ -190,6 +255,22 @@
 "tix": 1
 },
 {
+"t": "Anthony Roche",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-06",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/anthony-roche-65/",
+"time": "4pm"
+},
+{
+"t": "No Hot Ashes Duo",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-06",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/no-hot-ashes-duo-11/",
+"time": "7pm"
+},
+{
 "t": "Winterval Truck & Tractor Parade",
 "v": "Through the city centre",
 "s": "2026-12-06",
@@ -197,6 +278,21 @@
 "src": "https://www.theirishroadtrip.com/winterval-waterford/",
 "time": "6pm",
 "d": "Trucks and tractors dressed in Christmas lights."
+},
+{
+"t": "John Mullins",
+"v": "Uisce Beatha",
+"s": "2026-12-07",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/john-mullins-100/",
+"time": "9pm"
+},
+{
+"t": "Festive Calligraphy Workshop",
+"v": "Bishop's Palace",
+"s": "2026-12-08",
+"c": "Workshops",
+"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026"
 },
 {
 "t": "A Little Room Presents: Class Fool",
@@ -207,13 +303,6 @@
 "time": "6pm",
 "d": "Theatrical experience in A Little Room studio.",
 "free": 1
-},
-{
-"t": "Festive Calligraphy Workshop",
-"v": "Bishop's Palace",
-"s": "2026-12-08",
-"c": "Workshops",
-"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026"
 },
 {
 "t": "Lindsay LeBlanc glass workshops and open studio",
@@ -235,16 +324,6 @@
 "tix": 1
 },
 {
-"t": "A Very Harmanious Christmas",
-"v": "The Edmund Rice Chapel",
-"s": "2026-12-10",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
-"time": "8pm",
-"d": "In aid of The Helping Hand Waterford.",
-"tix": 1
-},
-{
 "t": "Festive Calligraphy Workshop",
 "v": "Bishop's Palace",
 "s": "2026-12-10",
@@ -260,12 +339,14 @@
 "time": "7pm"
 },
 {
-"t": "Dean Hayes, then DJ Mini",
-"v": "The Woodman",
-"s": "2026-12-11",
+"t": "A Very Harmanious Christmas",
+"v": "The Edmund Rice Chapel",
+"s": "2026-12-10",
 "c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
+"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
+"time": "8pm",
+"d": "In aid of The Helping Hand Waterford.",
+"tix": 1
 },
 {
 "t": "The Frank and Walters: Grand Parade 30th anniversary",
@@ -276,20 +357,36 @@
 "time": "8pm"
 },
 {
-"t": "Christmas Carol Concert",
-"v": "Cathedral of the Most Holy Trinity, Barronstrand Street",
-"s": "2026-12-12",
+"t": "3 For The Road",
+"v": "Kazbar",
+"s": "2026-12-11",
 "c": "Live music",
-"src": "https://www.winterval.ie/",
-"free": 1
+"src": "https://livemusicwaterford.com/events/3-for-the-road-30/",
+"time": "6pm"
 },
 {
-"t": "Christmas Music Bingo, then DJ Miny",
+"t": "Ruby's Rewind & Reload with DJ Derek",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
+"s": "2026-12-11",
+"c": "DJ",
+"src": "https://livemusicwaterford.com/events/rubys-rewind-reload-with-dj-derek-2/",
+"time": "9pm"
+},
+{
+"t": "Barry Kav",
+"v": "The Hub",
+"s": "2026-12-11",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/barry-kav-19/",
+"time": "9pm"
+},
+{
+"t": "Dean Hayes, then DJ Mini",
 "v": "The Woodman",
-"s": "2026-12-12",
-"c": "Quiz",
+"s": "2026-12-11",
+"c": "Live music",
 "src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "7pm"
+"time": "9pm"
 },
 {
 "t": "Huartan (Upstairs)",
@@ -301,6 +398,21 @@
 "tix": 1
 },
 {
+"t": "Shane Johnson",
+"v": "Bank Lane",
+"s": "2026-12-12",
+"c": "Live music",
+"src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/"
+},
+{
+"t": "Christmas Carol Concert",
+"v": "Cathedral of the Most Holy Trinity, Barronstrand Street",
+"s": "2026-12-12",
+"c": "Live music",
+"src": "https://www.winterval.ie/",
+"free": 1
+},
+{
 "t": "Sasparella",
 "v": "Electric Avenue",
 "s": "2026-12-12",
@@ -309,11 +421,12 @@
 "tix": 1
 },
 {
-"t": "Shane Johnson",
-"v": "Bank Lane",
+"t": "The Replacements",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
 "s": "2026-12-12",
 "c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/"
+"src": "https://livemusicwaterford.com/events/the-replacements-2/",
+"time": "9:30pm"
 },
 {
 "t": "Snow White",
@@ -323,6 +436,30 @@
 "src": "https://www.winterval.ie/",
 "d": "Winterval ticketed show.",
 "tix": 1
+},
+{
+"t": "Harvest",
+"v": "The Hub",
+"s": "2026-12-12",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/harvest-23/",
+"time": "9pm"
+},
+{
+"t": "Christmas Music Bingo, then DJ Miny",
+"v": "The Woodman",
+"s": "2026-12-12",
+"c": "Quiz",
+"src": "https://www.facebook.com/thewoodman.waterford/",
+"time": "7pm"
+},
+{
+"t": "Tequila Sunrise",
+"v": "The Hub",
+"s": "2026-12-13",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/tequila-sunrise-2/",
+"time": "7pm"
 },
 {
 "t": "Tommy Sands: Every County on the Island Tour",
@@ -345,11 +482,35 @@
 "tix": 1
 },
 {
-"t": "Bad Shirts Duo, then DJ Nicky",
-"v": "The Woodman",
+"t": "John Mullins",
+"v": "Uisce Beatha",
+"s": "2026-12-14",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/john-mullins-101/",
+"time": "9pm"
+},
+{
+"t": "The Mighty Bear",
+"v": "The Hub",
+"s": "2026-12-17",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/the-mighty-bear-8/",
+"time": "9pm"
+},
+{
+"t": "3 For The Road",
+"v": "Kazbar",
 "s": "2026-12-18",
 "c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
+"src": "https://livemusicwaterford.com/events/3-for-the-road-31/",
+"time": "6pm"
+},
+{
+"t": "Ruby's Rewind & Reload with DJ Derek",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
+"s": "2026-12-18",
+"c": "DJ",
+"src": "https://livemusicwaterford.com/events/rubys-rewind-reload-with-dj-derek-3/",
 "time": "9pm"
 },
 {
@@ -362,13 +523,20 @@
 "tix": 1
 },
 {
-"t": "Bob Geldof and The Boomtown Rats",
-"v": "The Hive, Park Road",
-"s": "2026-12-19",
+"t": "Knockadollys",
+"v": "The Hub",
+"s": "2026-12-18",
 "c": "Live music",
-"src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
-"d": "Winterval headline show.",
-"tix": 1
+"src": "https://livemusicwaterford.com/events/knockadollys-8/",
+"time": "9pm"
+},
+{
+"t": "Bad Shirts Duo, then DJ Nicky",
+"v": "The Woodman",
+"s": "2026-12-18",
+"c": "Live music",
+"src": "https://www.facebook.com/thewoodman.waterford/",
+"time": "9pm"
 },
 {
 "t": "Candlelight: Christmas Classics",
@@ -398,6 +566,49 @@
 "tix": 1
 },
 {
+"t": "Delorean",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
+"s": "2026-12-19",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/delorean-17/",
+"time": "9:30pm"
+},
+{
+"t": "Bob Geldof and The Boomtown Rats",
+"v": "The Hive, Park Road",
+"s": "2026-12-19",
+"c": "Live music",
+"src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
+"d": "Winterval headline show.",
+"tix": 1
+},
+{
+"t": "Stevie & Fergal",
+"v": "The Hub",
+"s": "2026-12-19",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/stevie-fergal-8/",
+"time": "9pm"
+},
+{
+"t": "Christmas Music Bingo, then Anthony Roche and DJ Nicky",
+"v": "The Woodman",
+"s": "2026-12-19",
+"c": "Quiz",
+"src": "https://livemusicwaterford.com/events/christmas-music-bingo-2/",
+"time": "7pm",
+"d": "Bingo in The Yard, DJ in the lounge later."
+},
+{
+"t": "Winter Songs, Winter Stories",
+"v": "GOMA Gallery of Modern Art",
+"s": "2026-12-20",
+"c": "Live music",
+"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
+"time": "5pm",
+"tix": 1
+},
+{
 "t": "Buskaid",
 "v": "John Roberts Square",
 "s": "2026-12-20",
@@ -415,6 +626,14 @@
 "tix": 1
 },
 {
+"t": "Deedo",
+"v": "The Hub",
+"s": "2026-12-20",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/deedo-58/",
+"time": "9pm"
+},
+{
 "t": "Sweep Down to the Sea: The Songs of Percy French",
 "v": "The Seantí",
 "s": "2026-12-20",
@@ -424,13 +643,12 @@
 "tix": 1
 },
 {
-"t": "Winter Songs, Winter Stories",
-"v": "GOMA Gallery of Modern Art",
-"s": "2026-12-20",
+"t": "Baby Root",
+"v": "The Hub",
+"s": "2026-12-21",
 "c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
-"time": "5pm",
-"tix": 1
+"src": "https://livemusicwaterford.com/events/baby-root-17/",
+"time": "9pm"
 },
 {
 "t": "Taylor & Pablo, then a live DJ",
@@ -441,12 +659,20 @@
 "time": "9pm"
 },
 {
-"t": "Anthony Roche, then 3 For The Road",
-"v": "The Woodman",
-"s": "2026-12-22",
+"t": "John Mullins",
+"v": "Uisce Beatha",
+"s": "2026-12-21",
 "c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "7pm"
+"src": "https://livemusicwaterford.com/events/john-mullins-102/",
+"time": "9pm"
+},
+{
+"t": "The Winterval Circus",
+"v": "Park Road, beside the People's Park",
+"s": "2026-12-22",
+"c": "Family",
+"src": "https://www.winterval.ie/",
+"tix": 1
 },
 {
 "t": "Christmas from the Heart",
@@ -459,18 +685,18 @@
 "tix": 1
 },
 {
-"t": "The Winterval Circus",
-"v": "Park Road, beside the People's Park",
+"t": "Ger Burke",
+"v": "The Hub",
 "s": "2026-12-22",
-"c": "Family",
-"src": "https://www.winterval.ie/",
-"tix": 1
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/ger-burke-7/",
+"time": "9pm"
 },
 {
-"t": "Christmas Music Bingo, then Chris & Billy",
+"t": "Anthony Roche, then 3 For The Road",
 "v": "The Woodman",
-"s": "2026-12-23",
-"c": "Quiz",
+"s": "2026-12-22",
+"c": "Live music",
 "src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "7pm"
 },
@@ -484,20 +710,52 @@
 "tix": 1
 },
 {
-"t": "St Stephen's night: Anthony Roche and DJ Mini",
-"v": "The Woodman",
-"s": "2026-12-26",
+"t": "Anthony Roche",
+"v": "The Hub",
+"s": "2026-12-23",
 "c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
+"src": "https://livemusicwaterford.com/events/anthony-roche-57/",
 "time": "9pm"
 },
 {
-"t": "Lebowski Roche, then a live DJ",
+"t": "Christmas Music Bingo, then Chris & Billy",
 "v": "The Woodman",
-"s": "2026-12-27",
-"c": "Live music",
+"s": "2026-12-23",
+"c": "Quiz",
 "src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
+"time": "7pm"
+},
+{
+"t": "Deedo: Christmas Eve",
+"v": "The Hub",
+"s": "2026-12-24",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/deedo-59/",
+"time": "2pm"
+},
+{
+"t": "St. Stephen's Day Party",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
+"s": "2026-12-26",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/st-stephens-day-party-2/",
+"time": "9:30pm"
+},
+{
+"t": "Stevie & Fergal: St Stephen's Day",
+"v": "The Hub",
+"s": "2026-12-26",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/stevie-fergal-9/",
+"time": "4pm"
+},
+{
+"t": "St Stephen's night: Chris & Billy, Definately Indie, DJ Nicky",
+"v": "The Woodman",
+"s": "2026-12-26",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/chris-billy-40/",
+"time": "7pm"
 },
 {
 "t": "Republik Origins #2 with Mano Le Tough",
@@ -509,6 +767,22 @@
 "tix": 1
 },
 {
+"t": "The Two Tommys",
+"v": "The Hub",
+"s": "2026-12-27",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/the-two-tommys/",
+"time": "9pm"
+},
+{
+"t": "Anthony Roche, then DJ Mini",
+"v": "The Woodman",
+"s": "2026-12-27",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/anthony-roche-61/",
+"time": "9pm"
+},
+{
 "t": "Kíla",
 "v": "Bank Lane",
 "s": "2026-12-28",
@@ -517,11 +791,19 @@
 "tix": 1
 },
 {
-"t": "Lebowski Roche, then DJ Mini",
+"t": "Lebowski Duo, then a live DJ",
 "v": "The Woodman",
 "s": "2026-12-28",
 "c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
+"src": "https://livemusicwaterford.com/events/lebowski-duo-21/",
+"time": "9pm"
+},
+{
+"t": "John Mullins",
+"v": "Uisce Beatha",
+"s": "2026-12-28",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/john-mullins-103/",
 "time": "9pm"
 },
 {
@@ -534,12 +816,20 @@
 "tix": 1
 },
 {
-"t": "Christmas Music Bingo, then a live DJ",
+"t": "Anthony Roche, then a live DJ",
 "v": "The Woodman",
 "s": "2026-12-30",
-"c": "Quiz",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "7pm"
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/anthony-roche-62/",
+"time": "9pm"
+},
+{
+"t": "NYE Black & White Party",
+"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/nye-black-white-party/",
+"time": "9pm"
 },
 {
 "t": "New Year's Eve: Chris & Billy and DJ Nicky",
@@ -570,6 +860,22 @@
 "tix": 1
 },
 {
+"t": "John Mullins",
+"v": "Uisce Beatha",
+"s": "2027-01-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/john-mullins-104/",
+"time": "9pm"
+},
+{
+"t": "John Mullins",
+"v": "Uisce Beatha",
+"s": "2027-01-11",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/john-mullins-105/",
+"time": "9pm"
+},
+{
 "t": "Omega Three Orchestra",
 "v": "The Seantí",
 "s": "2027-01-15",
@@ -596,6 +902,14 @@
 "time": "8pm",
 "d": "Polish-language stand-up comedy. Tickets €36.",
 "tix": 1
+},
+{
+"t": "Foster & Allen: Golden Greats Tour",
+"v": "Theatre Royal",
+"s": "2027-01-23",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/foster-allen-golden-greats-tour/",
+"time": "7:30pm"
 },
 {
 "t": "Waterford Whiskey Festival 2027",

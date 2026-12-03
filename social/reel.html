@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en-IE"><head><meta charset="utf-8"><title>Tonight in Waterford: reel</title>
+<!-- The daily short video (Instagram Reel / Facebook Reel). tools/render-reel.py opens this page, sets window.REEL,
+     then calls setTime(seconds) for every frame and films it. Everything on screen is worked out from the time alone. -->
+<style>
+@font-face { font-family: "Unbounded"; src: url("/assets/fonts/unbounded.woff2") format("woff2"); font-weight: 200 900; }
+@font-face { font-family: "Archivo"; src: url("/assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #1f6fe5; }
+body { font-family: "Archivo", system-ui, sans-serif; color: #fff; position: relative; }
+#bg { position: absolute; inset: 0; background: radial-gradient(1200px 900px at 20% 8%, #3d86f2 0, #1f6fe5 55%, #1a5fd0 100%); }
+.dot { position: absolute; width: 10px; height: 10px; border-radius: 50%; background: #fff; opacity: .55; }
+#tag { position: absolute; left: 70px; top: 250px; font-weight: 800; font-size: 40px; letter-spacing: .08em; text-transform: uppercase; }
+#title { position: absolute; left: 70px; top: 330px; transform-origin: 0 0; font-family: "Unbounded"; font-weight: 900; text-transform: uppercase; line-height: .98; }
+#title span { display: block; font-size: 124px; text-shadow: 8px 8px 0 #0b2147; white-space: nowrap; }
+#title .box { display: inline-block; background: #fff; color: #0b2147; text-shadow: none; padding: 14px 26px 8px; margin-top: 18px; box-shadow: 12px 12px 0 #0b2147; transform-origin: 0 50%; }
+#pint { position: absolute; right: 80px; top: 300px; width: 250px; transform-origin: 50% 100%; }
+#rows { position: absolute; left: 60px; right: 60px; top: 620px; }
+.row { display: flex; align-items: stretch; gap: 26px; margin-bottom: 26px; background: #0b2147; border: 5px solid #fff; box-shadow: 12px 12px 0 #06132b; padding: 20px; transform-origin: 0 50%; }
+.when { flex: 0 0 170px; background: #1f6fe5; display: grid; place-items: center; font-family: "Unbounded"; font-weight: 900; font-size: 46px; line-height: 1; text-align: center; padding: 10px 4px; }
+.when small { display: block; font-size: 26px; margin-top: 4px; }
+.what { min-width: 0; align-self: center; }
+.what b { display: block; font-size: 50px; font-weight: 800; line-height: 1.08; }
+.what i { display: block; font-style: normal; font-size: 36px; font-weight: 600; color: #b9d0f7; margin-top: 8px; }
+#more { font-weight: 800; font-size: 38px; margin-top: 8px; }
+#end { position: absolute; left: 0; right: 0; top: 560px; text-align: center; }
+#end img { width: 300px; height: 300px; border-radius: 50%; box-shadow: 14px 14px 0 #0b2147; }
+#end h2 { font-family: "Unbounded"; font-weight: 900; font-size: 84px; text-transform: uppercase; line-height: 1.05; margin-top: 70px; text-shadow: 7px 7px 0 #0b2147; }
+#end .url { display: inline-block; background: #fff; color: #0b2147; font-family: "Unbounded"; font-weight: 900; font-size: 62px; padding: 22px 30px 16px; margin-top: 50px; box-shadow: 12px 12px 0 #0b2147; transform: rotate(-2deg); }
+#end p { font-weight: 800; font-size: 44px; margin-top: 60px; }
+</style></head>
+<body>
+<div id="bg"></div><div id="dots"></div>
+<div id="tag"></div>
+<div id="title"><span id="w1">What's on</span><span class="box" id="w2">Tonight?</span></div>
+<svg id="pint" viewBox="0 0 120 190"><ellipse cx="60" cy="180" rx="50" ry="7" fill="#0b2147" opacity=".35"/><path d="M14 14h92l-10 150a10 10 0 0 1-10 9H34a10 10 0 0 1-10-9z" fill="#0b2147" stroke="#fff" stroke-width="6"/><path d="M14 14h92l-2.4 34H16.4z" fill="#fff"/><rect x="30" y="56" width="7" height="92" rx="3.5" fill="#fff" opacity=".35"/><text id="n" x="60" y="118" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="56" fill="#fff">0</text><text x="60" y="144" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="18" fill="#fff">ON</text></svg>
+<div id="rows"></div>
+<div id="end"><img src="/icons/icon-512.png" alt=""><h2>Every pub.<br>Every night.</h2><div class="url">WaterfordPubs.ie</div><p id="endp">Full list: link in bio</p></div>
+<script>
+var D = window.REEL || { tag: "Thursday 3 Dec · Waterford City", count: 6, more: 0, rows: [] };
+var $ = function (id) { return document.getElementById(id); };
+function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
+$("tag").textContent = D.tag; $("endp").textContent = D.endline || "Full list: link in bio";
+$("rows").innerHTML = D.rows.map(function (r) { var m = /^(\d{1,2}(?::\d{2})?)\s*(am|pm)$/i.exec(r.time || "");
+  return '<div class="row"><div class="when">' + (m ? esc(m[1]) + "<small>" + m[2].toUpperCase() + "</small>" : "<small>" + esc(r.time || "TONIGHT") + "</small>") + '</div><div class="what"><b>' + esc(r.title) + "</b><i>" + esc(r.venue) + "</i></div></div>"; }).join("") + (D.more ? '<div id="more">+ ' + D.more + " more on the site</div>" : "");
+var dots = ""; for (var i = 0; i < 46; i++) { var x = (i * 397) % 1080, y = (i * 733) % 1920; dots += '<i class="dot" data-x="' + x + '" data-y="' + y + '" data-s="' + (30 + (i * 17) % 50) + '"></i>'; } $("dots").innerHTML = dots;
+function clamp(v) { return Math.max(0, Math.min(1, v)); }
+function back(p) { var c = 1.9; p = clamp(p) - 1; return 1 + (c + 1) * p * p * p + c * p * p; }   /* overshoots a little, like a sticker landing */
+function ease(p) { p = clamp(p); return 1 - Math.pow(1 - p, 3); }
+var rowEls = [].slice.call(document.querySelectorAll(".row")), N = rowEls.length;
+var T_LIST = 1.9, STEP = 0.62, T_END = T_LIST + N * STEP + 2.3;
+window.DURATION = T_END + 2.6;
+window.setTime = function (t) {
+  [].forEach.call(document.querySelectorAll(".dot"), function (d) { var y = (+d.dataset.y + t * +d.dataset.s) % 1920; d.style.left = d.dataset.x + "px"; d.style.top = y + "px"; });
+  var out = ease((t - T_END) / 0.45);                       /* everything clears for the end card */
+  var up = ease((t - (T_LIST - 0.5)) / 0.55);                /* title shrinks to the top once the list starts */
+  $("tag").style.opacity = ease(t / 0.3) * (1 - out);
+  $("tag").style.transform = "translateY(" + (-110 * up) + "px)";
+  var s1 = back(t / 0.45), s2 = back((t - 0.35) / 0.5);
+  $("w1").style.transform = "translateX(" + (-900 * (1 - s1)) + "px)";
+  $("w2").style.transform = "rotate(" + (-2 + 10 * (1 - s2)) + "deg) scale(" + (t < 0.35 ? 0 : 0.4 + 0.6 * s2) + ")";
+  $("title").style.transform = "translateY(" + (-110 * up) + "px) scale(" + (1 - 0.3 * up) + ")";
+  $("title").style.opacity = 1 - out;
+  var p = back((t - 0.7) / 0.5);
+  /* the pint lands big under the title, then tucks up beside it when the list starts */
+  $("pint").style.transform = "translate(" + (-290 * (1 - up) + 30 * up) + "px," + (960 * (1 - up) - 130 * up) + "px) scale(" + (t < 0.7 ? 0 : p * (2.1 - 1.4 * up)) + ") rotate(" + (Math.sin(t * 2.2) * 2.5) + "deg)";
+  $("pint").style.opacity = 1 - out;
+  $("n").textContent = Math.round(D.count * ease((t - 0.8) / 0.8));
+  rowEls.forEach(function (el, i) { var a = back((t - T_LIST - i * STEP) / 0.42), on = t >= T_LIST + i * STEP;
+    el.style.opacity = on ? 1 - out : 0; el.style.transform = "translateX(" + (140 * (1 - a) - 80 * out) + "px) rotate(" + ((i % 2 ? 0.6 : -0.6) * a) + "deg)"; });
+  if ($("more")) $("more").style.opacity = ease((t - T_LIST - N * STEP) / 0.4) * (1 - out);
+  var e = back((t - T_END - 0.25) / 0.55);
+  $("end").style.opacity = t < T_END + 0.25 ? 0 : 1; $("end").style.transform = "scale(" + (0.6 + 0.4 * e) + ")";
+};
+window.setTime(window.PREVIEW_T || 0);
+</script></body></html>

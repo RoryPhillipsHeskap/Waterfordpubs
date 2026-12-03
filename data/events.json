@@ -446,7 +446,8 @@
 "c": "Talks",
 "src": "https://winterval.ie/event/blindboy",
 "tix": 1,
-"d": "Winterval live show in the big top by the People's Park."
+"d": "Winterval live show in the big top by the People's Park.",
+"time": "8pm"
 },
 {
 "t": "Barry Kav",
@@ -494,7 +495,8 @@
 "s": "2026-12-12",
 "c": "Live music",
 "src": "https://www.winterval.ie/",
-"free": 1
+"free": 1,
+"time": "4pm"
 },
 {
 "t": "Paul Power",
@@ -751,7 +753,8 @@
 "s": "2026-12-20",
 "c": "Live music",
 "src": "https://www.winterval.ie/",
-"free": 1
+"free": 1,
+"time": "1pm"
 },
 {
 "t": "Mad Ferritt, Oasis tribute",

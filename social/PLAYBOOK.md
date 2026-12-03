@@ -58,8 +58,10 @@ Then the link line:
 - Instagram: `Full list for every pub: link in bio`
 - Facebook: `Full list for every pub 👉 https://waterfordpubs.ie`
 
-Then 6 to 10 hashtags, such as `#Waterford #WaterfordCity #WhatsOnWaterford #LiveMusicIreland #IrishPubs
+Then the hashtags, such as `#Waterford #WaterfordCity #WhatsOnWaterford #LiveMusicIreland #IrishPubs
 #TradSession #PubQuiz`. Use `#Winterval` only until 23 December.
+- Instagram: **exactly 5 hashtags, never more** (Instagram refuses a post with more than 5).
+- Facebook: 6 to 10 hashtags.
 
 Alt text for the image: `Tonight in Waterford: <the acts and venues listed>`.
 

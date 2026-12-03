@@ -1048,6 +1048,26 @@
 "tix": 1
 },
 {
+"t": "Othello by Night",
+"v": "Theatre Royal",
+"s": "2027-01-21",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/othello-by-night/",
+"time": "7:30pm",
+"d": "Evening show of the Shakespeare Review. Tickets €20.50.",
+"tix": 1
+},
+{
+"t": "Jason Byrne: 30 Years Byrning",
+"v": "Theatre Royal",
+"s": "2027-01-22",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/jason-byrne-30-years-byrning/",
+"time": "8pm",
+"d": "Tickets €33.50.",
+"tix": 1
+},
+{
 "t": "Gajda/Paszczyk: Polski Stand-Up",
 "v": "Garter Lane Arts Centre",
 "s": "2027-01-23",
@@ -1121,6 +1141,16 @@
 "time": "9:30am",
 "c": "Workshops",
 "src": "https://www.eventbrite.com/e/sound-bath-flow-state-combined-ticket-tickets-2004548817474",
+"tix": 1
+},
+{
+"t": "The Tumbling Paddies",
+"v": "Theatre Royal",
+"s": "2027-01-30",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/the-tumbling-paddies/",
+"time": "8pm",
+"d": "Tickets €43.",
 "tix": 1
 }
 ],

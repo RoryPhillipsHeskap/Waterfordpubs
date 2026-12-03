@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "events": [
 {
 "t": "Winterval 2026",
@@ -30,41 +30,6 @@
 "time": "From 1pm most days",
 "d": "Selected dates. Book ahead, walk-ins accepted.",
 "tix": 1
-},
-{
-"t": "No Roots",
-"v": "The Hub",
-"s": "2026-12-02",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/no-roots-13/",
-"time": "9pm"
-},
-{
-"t": "Students' Christmas Day",
-"v": "The Woodman",
-"s": "2026-12-02",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "11am",
-"d": "Live music from 11am, then on into the night."
-},
-{
-"t": "Sleeping Beauty, sensory-friendly panto performance",
-"v": "Theatre Royal",
-"s": "2026-12-02",
-"c": "Family",
-"src": "https://theatreroyal.ie/",
-"time": "7pm",
-"d": "Relaxed panto performance. Tickets €11 to €16.",
-"tix": 1
-},
-{
-"t": "Luke Donnelly",
-"v": "Tully's Bar",
-"s": "2026-12-02",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "9pm"
 },
 {
 "t": "Shane Barry & The Night Post",

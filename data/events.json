@@ -85,6 +85,14 @@
 "src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/"
 },
 {
+"t": "Roy Collins",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/roy-collins-10/",
+"time": "9:30pm"
+},
+{
 "t": "3 For The Road",
 "v": "Kazbar",
 "s": "2026-12-04",
@@ -150,6 +158,14 @@
 "time": "9pm"
 },
 {
+"t": "Tommy Comerford",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/tommy-comerford-82/",
+"time": "9pm"
+},
+{
 "t": "Madra Salach, Little Grandad, Rua Rí, The Wran and Tanzana",
 "v": "Bank Lane",
 "s": "2026-12-05",
@@ -166,6 +182,14 @@
 "src": "https://waterfordcouncil.ie/events-festivals/",
 "time": "3pm",
 "d": "Writers at Waterford Libraries series."
+},
+{
+"t": "Pat Comerford",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/pat-comerford-54/",
+"time": "9:30pm"
 },
 {
 "t": "Hayao Miyazaki's Dreams by Mystery Ensemble",
@@ -202,6 +226,14 @@
 "d": "Free Winterval afternoon music on the Apple Market stage."
 },
 {
+"t": "George Murphy Trio",
+"v": "The Seantí",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/george-murphy-trio-2/",
+"time": "8pm"
+},
+{
 "t": "Shoestompers",
 "v": "The Vale (M.A. Heffernan's)",
 "s": "2026-12-05",
@@ -223,6 +255,14 @@
 "s": "2026-12-05",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
+},
+{
+"t": "Moonlight Shadows",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/moonlight-shadows-3/",
 "time": "9pm"
 },
 {
@@ -334,6 +374,14 @@
 "tix": 1
 },
 {
+"t": "Liam Ó Maonlaí & Rónán Ó Snodaigh",
+"v": "The Seantí",
+"s": "2026-12-09",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/liam-o-maonlai-ronan-o-snodaigh/",
+"time": "8pm"
+},
+{
 "t": "Festive Calligraphy Workshop",
 "v": "Bishop's Palace",
 "s": "2026-12-10",
@@ -366,6 +414,14 @@
 "c": "Live music",
 "src": "https://allevents.in/waterford/live-music",
 "time": "8pm"
+},
+{
+"t": "The Large Bottle",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-11",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/the-large-bottle-28/",
+"time": "9:30pm"
 },
 {
 "t": "3 For The Road",
@@ -401,6 +457,14 @@
 "time": "9pm"
 },
 {
+"t": "Liam Ó Maonlaí & Rónán Ó Snodaigh",
+"v": "The Seantí",
+"s": "2026-12-11",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/liam-o-maonlai-ronan-o-snodaigh-2/",
+"time": "8pm"
+},
+{
 "t": "Dean Hayes, then DJ Mini",
 "v": "The Woodman",
 "s": "2026-12-11",
@@ -431,6 +495,14 @@
 "c": "Live music",
 "src": "https://www.winterval.ie/",
 "free": 1
+},
+{
+"t": "Paul Power",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-12",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/paul-power-33/",
+"time": "9:30pm"
 },
 {
 "t": "Sasparella",

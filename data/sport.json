@@ -1,30 +1,6 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "fixtures": [
-{
-"s": "2026-12-02",
-"time": "7:30pm",
-"t": "Liverpool v Sunderland",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-02",
-"time": "7:30pm",
-"t": "Manchester City v Leeds United",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-02",
-"time": "8:15pm",
-"t": "Brentford v Arsenal",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-02",
-"time": "8:15pm",
-"t": "Newcastle United v Manchester United",
-"comp": "Premier League"
-},
 {
 "s": "2026-12-03",
 "time": "8pm",
@@ -39,14 +15,8 @@
 },
 {
 "s": "2026-12-05",
-"time": "3pm",
+"time": "12:30pm",
 "t": "Chelsea v Liverpool",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-05",
-"time": "3pm",
-"t": "Tottenham Hotspur v Arsenal",
 "comp": "Premier League"
 },
 {
@@ -57,14 +27,32 @@
 },
 {
 "s": "2026-12-05",
-"time": "3pm",
+"time": "7:45pm",
+"t": "Zebre v Munster",
+"comp": "United Rugby Championship"
+},
+{
+"s": "2026-12-05",
+"time": "8pm",
 "t": "Brentford v Manchester City",
 "comp": "Premier League"
 },
 {
-"s": "2026-12-05",
-"time": "3pm",
+"s": "2026-12-06",
+"time": "1:30pm",
+"t": "Nemo Rangers v Rathgormack",
+"comp": "Munster Club Football Final"
+},
+{
+"s": "2026-12-06",
+"time": "2pm",
 "t": "Newcastle United v Sunderland",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-06",
+"time": "4:30pm",
+"t": "Tottenham Hotspur v Arsenal",
 "comp": "Premier League"
 },
 {
@@ -84,17 +72,29 @@
 "time": "8pm",
 "t": "Manchester United v RB Leipzig",
 "comp": "Champions League"
+},
+{
+"s": "2026-12-09",
+"time": "8pm",
+"t": "Arsenal v Real Madrid",
+"comp": "Champions League"
+},
+{
+"s": "2026-12-09",
+"time": "8pm",
+"t": "Liverpool v Porto",
+"comp": "Champions League"
 }
 ],
 "blues": {
-"note": "The 2026 League of Ireland season is over. 2027 league fixtures are expected before Christmas; first up is a Munster Senior Cup tie on 17 January.",
+"note": "The 2026 League of Ireland season is over. 2027 league fixtures are due out on 16 December; first up is a Munster Senior Cup tie on 17 January.",
 "fixtures": [
 {
 "s": "2027-01-17",
 "time": "2pm",
 "t": "Waterford FC v College Corinthians",
 "comp": "Munster Senior Cup",
-"venue": "TBC"
+"venue": "SETU Arena"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "events": [
 {
 "t": "Winterval 2026",
@@ -32,33 +32,6 @@
 "tix": 1
 },
 {
-"t": "Shane Barry & The Night Post",
-"v": "Henry Downes",
-"s": "2026-12-03",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/shane-barry-the-night-post/",
-"time": "8:30pm"
-},
-{
-"t": "3 On The Bund",
-"v": "The Seantí",
-"s": "2026-12-03",
-"c": "Trad",
-"src": "https://eventslist.co.uk/waterford/events/3-on-the-bund-2026-12-03",
-"time": "8pm",
-"d": "Five-piece trad band in Ferrybank.",
-"tix": 1
-},
-{
-"t": "SETU Xmas Day",
-"v": "The Woodman",
-"s": "2026-12-03",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/setu-xmas-day/",
-"time": "11am",
-"d": "All-day student party: bands and DJs across every room."
-},
-{
 "t": "Sleeping Beauty, the Waterford Panto",
 "v": "Theatre Royal",
 "s": "2026-12-03",
@@ -68,14 +41,6 @@
 "time": "2:30pm & 7:30pm",
 "d": "Waterford Panto Society. Tickets €20 to €24.50.",
 "tix": 1
-},
-{
-"t": "Darren & Shane",
-"v": "Tully's Bar",
-"s": "2026-12-03",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "9pm"
 },
 {
 "t": "Drag Queens Christmas Party",

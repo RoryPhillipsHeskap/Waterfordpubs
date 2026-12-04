@@ -246,7 +246,8 @@
 "s": "2026-12-05",
 "c": "Live music",
 "src": "https://www.winterval.ie/",
-"free": 1
+"free": 1,
+"time": "5pm"
 },
 {
 "t": "No Roots",
@@ -512,7 +513,8 @@
 "c": "Family",
 "src": "https://www.winterval.ie/",
 "d": "Winterval ticketed show.",
-"tix": 1
+"tix": 1,
+"e": "2026-12-30"
 },
 {
 "t": "K-POP: Superslayers Live!",
@@ -795,7 +797,8 @@
 "s": "2026-12-22",
 "c": "Family",
 "src": "https://www.winterval.ie/",
-"tix": 1
+"tix": 1,
+"e": "2027-01-03"
 },
 {
 "t": "Christmas from the Heart",

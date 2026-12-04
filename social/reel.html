@@ -21,6 +21,8 @@ body { font-family: "Archivo", system-ui, sans-serif; color: #fff; position: rel
 .when small { display: block; font-size: 26px; margin-top: 4px; }
 .what { min-width: 0; align-self: center; }
 .what b { display: block; font-size: 50px; font-weight: 800; line-height: 1.08; }
+.what b.m { font-size: 42px; }
+.what b.l { font-size: 36px; }
 .what i { display: block; font-style: normal; font-size: 36px; font-weight: 600; color: #b9d0f7; margin-top: 8px; }
 #more { font-weight: 800; font-size: 38px; margin-top: 8px; }
 #end { position: absolute; left: 0; right: 0; top: 560px; text-align: center; }
@@ -42,7 +44,7 @@ var $ = function (id) { return document.getElementById(id); };
 function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
 $("tag").textContent = D.tag; $("endp").textContent = D.endline || "Full list: link in bio";
 $("rows").innerHTML = D.rows.map(function (r) { var m = /^(\d{1,2}(?::\d{2})?)\s*(am|pm)$/i.exec(r.time || "");
-  return '<div class="row"><div class="when">' + (m ? esc(m[1]) + "<small>" + m[2].toUpperCase() + "</small>" : "<small>" + esc(r.time || "TONIGHT") + "</small>") + '</div><div class="what"><b>' + esc(r.title) + "</b><i>" + esc(r.venue) + "</i></div></div>"; }).join("") + (D.more ? '<div id="more">+ ' + D.more + " more on the site</div>" : "");
+  return '<div class="row"><div class="when">' + (m ? esc(m[1]) + "<small>" + m[2].toUpperCase() + "</small>" : "<small>" + esc(r.time || "TONIGHT") + "</small>") + '</div><div class="what"><b class="' + (r.title.length > 48 ? "l" : r.title.length > 32 ? "m" : "") + '">' + esc(r.title) + "</b><i>" + esc(r.venue) + "</i></div></div>"; }).join("") + (D.more ? '<div id="more">+ ' + D.more + " more on the site</div>" : "");
 var dots = ""; for (var i = 0; i < 46; i++) { var x = (i * 397) % 1080, y = (i * 733) % 1920; dots += '<i class="dot" data-x="' + x + '" data-y="' + y + '" data-s="' + (30 + (i * 17) % 50) + '"></i>'; } $("dots").innerHTML = dots;
 function clamp(v) { return Math.max(0, Math.min(1, v)); }
 function back(p) { var c = 1.9; p = clamp(p) - 1; return 1 + (c + 1) * p * p * p + c * p * p; }   /* overshoots a little, like a sticker landing */

@@ -15,6 +15,15 @@ from playwright.async_api import async_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FPS, MAX_ROWS = 30, 5
 
+def fit(text, limit):
+    """Shorten at a word break with an ellipsis, never mid-word."""
+    text = " ".join(text.split())
+    if len(text) <= limit:
+        return text
+    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(" ,:;-")
+    return cut + "\u2026"
+
+
 def minutes(t):
     m = re.match(r"^(\d{1,2})(?::(\d{2}))?\s*(am|pm)$", (t or "").strip(), re.I)
     if not m: return 24 * 60
@@ -28,7 +37,7 @@ def listings():
     # Evening things first (from 5pm), named one-off acts ahead of weekly nights, then by time.
     tonight.sort(key=lambda e: (minutes(e.get("time")) < 17 * 60, bool(e.get("weekly")), minutes(e.get("time"))))
     d = datetime.date.fromisoformat(day)
-    rows = [{"title": e["title"][:44], "venue": re.sub(r"\s*\(.*?\)$", "", e["venue"])[:40], "time": e.get("time") or ""} for e in tonight[:MAX_ROWS]]
+    rows = [{"title": fit(e["title"], 64), "venue": fit(re.sub(r"\s*\(.*?\)$", "", e["venue"]), 40), "time": e.get("time") or ""} for e in tonight[:MAX_ROWS]]
     return {"tag": d.strftime("%A ") + str(d.day) + d.strftime(" %b") + " · Waterford City", "count": len(tonight), "more": max(0, len(tonight) - len(rows)), "rows": rows}
 
 async def main():

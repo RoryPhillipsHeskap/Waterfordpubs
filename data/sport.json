@@ -1,12 +1,6 @@
 {
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "fixtures": [
-{
-"s": "2026-12-03",
-"time": "8pm",
-"t": "Tottenham Hotspur v Fulham",
-"comp": "Premier League"
-},
 {
 "s": "2026-12-04",
 "time": "7:45pm",
@@ -23,6 +17,12 @@
 "s": "2026-12-05",
 "time": "3pm",
 "t": "Manchester United v Coventry City",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-05",
+"time": "5:30pm",
+"t": "Nottingham Forest v Brighton & Hove Albion",
 "comp": "Premier League"
 },
 {

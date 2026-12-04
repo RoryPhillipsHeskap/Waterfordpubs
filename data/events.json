@@ -70,7 +70,8 @@
 "v": "Pier 37 at the Tower Hotel",
 "s": "2026-12-04",
 "c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/november-30th-december-6th-2026-4540849/"
+"src": "https://wlrfm.com/whats-on-in-waterford/november-30th-december-6th-2026-4540849/",
+"time": "9pm"
 },
 {
 "t": "Ruby's Rewind & Reload with DJ Derek",
@@ -131,6 +132,14 @@
 "time": "9pm"
 },
 {
+"t": "Lebowski",
+"v": "The Hub",
+"s": "2026-12-04",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
+},
+{
 "t": "Madra Salach, Little Grandad, Rua Rí, The Wran and Tanzana",
 "v": "Bank Lane",
 "s": "2026-12-05",
@@ -170,7 +179,8 @@
 "v": "Pier 37 at the Tower Hotel",
 "s": "2026-12-05",
 "c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/november-30th-december-6th-2026-4540849/"
+"src": "https://wlrfm.com/whats-on-in-waterford/november-30th-december-6th-2026-4540849/",
+"time": "9pm"
 },
 {
 "t": "Groove Republic",
@@ -237,6 +247,14 @@
 "c": "Live music",
 "src": "https://www.winterval.ie/",
 "free": 1
+},
+{
+"t": "No Roots",
+"v": "The Hub",
+"s": "2026-12-05",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"time": "9pm"
 },
 {
 "t": "Christmas in the City",

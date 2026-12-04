@@ -321,6 +321,16 @@
 "time": "9pm"
 },
 {
+"t": "Baz Luhrmann's Romeo + Juliet: film screening",
+"v": "Theatre Royal",
+"s": "2026-12-07",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/baz-luhrmann-romeo-juliet/",
+"time": "7:30pm",
+"d": "Presented by Shakespeare Squared. Tickets €10.",
+"tix": 1
+},
+{
 "t": "Festive Calligraphy Workshop",
 "v": "Bishop's Palace",
 "s": "2026-12-08",

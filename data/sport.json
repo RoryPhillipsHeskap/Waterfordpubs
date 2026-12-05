@@ -1,12 +1,6 @@
 {
-"updated": "2026-12-04",
+"updated": "2026-12-05",
 "fixtures": [
-{
-"s": "2026-12-04",
-"time": "7:45pm",
-"t": "Ospreys v Leinster",
-"comp": "United Rugby Championship"
-},
 {
 "s": "2026-12-05",
 "time": "12:30pm",
@@ -21,9 +15,9 @@
 },
 {
 "s": "2026-12-05",
-"time": "5:30pm",
-"t": "Nottingham Forest v Brighton & Hove Albion",
-"comp": "Premier League"
+"time": "5pm",
+"t": "Republic of Ireland v Poland",
+"comp": "Women's World Cup play-off final, 2nd leg"
 },
 {
 "s": "2026-12-05",
@@ -45,12 +39,6 @@
 },
 {
 "s": "2026-12-06",
-"time": "2pm",
-"t": "Newcastle United v Sunderland",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-06",
 "time": "4:30pm",
 "t": "Tottenham Hotspur v Arsenal",
 "comp": "Premier League"
@@ -59,12 +47,6 @@
 "s": "2026-12-08",
 "time": "8pm",
 "t": "Barcelona v Manchester City",
-"comp": "Champions League"
-},
-{
-"s": "2026-12-08",
-"time": "8pm",
-"t": "Aston Villa v Paris Saint-Germain",
 "comp": "Champions League"
 },
 {
@@ -84,10 +66,28 @@
 "time": "8pm",
 "t": "Liverpool v Porto",
 "comp": "Champions League"
+},
+{
+"s": "2026-12-12",
+"time": "5:30pm",
+"t": "Manchester City v Chelsea",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-12",
+"time": "5:30pm",
+"t": "Leinster v Sale Sharks",
+"comp": "Champions Cup"
+},
+{
+"s": "2026-12-12",
+"time": "8pm",
+"t": "Bristol Bears v Munster",
+"comp": "Champions Cup"
 }
 ],
 "blues": {
-"note": "The 2026 League of Ireland season is over. 2027 league fixtures are due out on 16 December; first up is a Munster Senior Cup tie on 17 January.",
+"note": "Waterford FC stay in the Premier Division for 2027. League fixtures are due out on 16 December and the season starts on 5 February; first up is a Munster Senior Cup tie on 17 January.",
 "fixtures": [
 {
 "s": "2027-01-17",

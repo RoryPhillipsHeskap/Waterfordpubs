@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-04",
+"updated": "2026-12-05",
 "events": [
 {
 "t": "Winterval 2026",
@@ -41,103 +41,6 @@
 "time": "2:30pm & 7:30pm",
 "d": "Waterford Panto Society. Tickets €20 to €24.50.",
 "tix": 1
-},
-{
-"t": "Drag Queens Christmas Party",
-"v": "Bank Lane",
-"s": "2026-12-04",
-"c": "Theatre",
-"src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/"
-},
-{
-"t": "Roy Collins",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/roy-collins-10/",
-"time": "9:30pm"
-},
-{
-"t": "3 For The Road",
-"v": "Kazbar",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/3-for-the-road-29/",
-"time": "6pm"
-},
-{
-"t": "Pat Comerford",
-"v": "Pier 37 at the Tower Hotel",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/november-30th-december-6th-2026-4540849/",
-"time": "9pm"
-},
-{
-"t": "Ruby's Rewind & Reload with DJ Derek",
-"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
-"s": "2026-12-04",
-"c": "DJ",
-"src": "https://livemusicwaterford.com/events/rubys-rewind-reload-with-dj-derek/",
-"time": "9pm"
-},
-{
-"t": "Live Music Fridays: acoustic set, then DJ Shay Searson",
-"v": "The Reg",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "8pm",
-"d": "Acoustic in the main bar, DJ till late."
-},
-{
-"t": "Scáthach",
-"v": "The Reg",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "9pm",
-"d": "In The Reg Venue."
-},
-{
-"t": "Mark Atkins",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/mark-atkins-16/",
-"time": "9:30pm"
-},
-{
-"t": "Anthony Pierce, then DJ Mini",
-"v": "The Woodman",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
-},
-{
-"t": "Cróga",
-"v": "Tully's Bar",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "9pm"
-},
-{
-"t": "Tommy Comerford",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/tommy-comerford-82/",
-"time": "9pm"
-},
-{
-"t": "Lebowski",
-"v": "The Hub",
-"s": "2026-12-04",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"time": "9pm"
 },
 {
 "t": "Madra Salach, Little Grandad, Rua Rí, The Wran and Tanzana",

@@ -571,9 +571,10 @@
 "v": "Christ Church Cathedral",
 "s": "2026-12-19",
 "c": "Live music",
-"src": "https://visitwaterford.com/event-category/music",
+"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026",
 "d": "String quartet by candlelight.",
-"tix": 1
+"tix": 1,
+"time": "4pm & 6pm"
 },
 {
 "t": "Candlelight: Tribute to Michael Jackson",
@@ -921,6 +922,16 @@
 "time": "7:30pm",
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/cronan/",
+"tix": 1
+},
+{
+"t": "Keep it Tight",
+"v": "Theatre Royal",
+"s": "2027-01-09",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/keep-it-tight/",
+"time": "8pm",
+"d": "Comedy night at the Theatre Royal.",
 "tix": 1
 },
 {

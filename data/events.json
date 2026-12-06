@@ -1375,6 +1375,46 @@
 "src": "https://visitwaterford.com/our-events/santas-grotto-city-square-waterford-2026",
 "tix": 1,
 "d": "Meet Santa, gift and family photo; online booking only."
+},
+{
+"t": "New Year's Eve Throwback Party",
+"v": "The Reg",
+"s": "2026-12-31",
+"c": "DJ",
+"time": "9pm",
+"free": 1,
+"d": "Throwback tunes and best-dressed spot prizes; free entry.",
+"src": "https://www.eventbrite.ie/e/new-years-eve-throwback-party-at-the-reg-tickets-2005903594649"
+},
+{
+"t": "Blackout Beats: Radiohead's Kid A",
+"v": "Medieval Museum",
+"s": "2027-01-30",
+"c": "Live music",
+"time": "12pm",
+"tix": 1,
+"d": "Vinyl listening session in total darkness, by Crossed Wires.",
+"src": "https://www.eventbrite.com/e/blackout-beats-radiohead-kid-a-tickets-2004548777354"
+},
+{
+"t": "Modular Synthesis: A Hands-On Introduction with Synthdad",
+"v": "Medieval Museum",
+"s": "2027-01-30",
+"c": "Workshops",
+"time": "2pm",
+"tix": 1,
+"d": "Over-16s build a synth patch, ending in a short performance.",
+"src": "https://www.eventbrite.com/e/modular-synthesis-a-hands-on-introduction-with-synthdad-tickets-2004548787384"
+},
+{
+"t": "Verboten Berlin x Yannek Maunz, Evan Miles & Governess",
+"v": "Bank Lane",
+"s": "2027-01-31",
+"c": "DJ",
+"time": "8:30pm",
+"tix": 1,
+"d": "Crossed Wires closing club night with a Berlin flavour.",
+"src": "https://www.eventbrite.com/e/verboten-berlin-x-yannek-maunz-evan-miles-governess-dj-tickets-2004548813462"
 }
 ],
 "weekly": [

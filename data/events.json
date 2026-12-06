@@ -956,6 +956,301 @@
 "time": "8pm",
 "d": "Tickets €43.",
 "tix": 1
+},
+{
+"t": "Smurph",
+"v": "Market Bar",
+"s": "2026-12-06",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Open music and trad session",
+"v": "Katty Barry's",
+"s": "2026-12-07",
+"c": "Trad",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Open music and trad session",
+"v": "Katty Barry's",
+"s": "2026-12-08",
+"c": "Trad",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Oisin",
+"v": "Market Bar",
+"s": "2026-12-09",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-10",
+"c": "Live music",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Act not named in the listing."
+},
+{
+"t": "Ruben Buggy",
+"v": "Market Bar",
+"s": "2026-12-10",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "3 on the Bund",
+"v": "The Seantí",
+"s": "2026-12-10",
+"c": "Trad",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events/3-on-the-bund-2/"
+},
+{
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-11",
+"c": "Live music",
+"time": "5:30pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Early evening slot, act not named."
+},
+{
+"t": "Lou&Smurph",
+"v": "Market Bar",
+"s": "2026-12-11",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-12",
+"c": "Live music",
+"time": "5:30pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Early evening slot, act not named."
+},
+{
+"t": "Lebowski",
+"v": "Market Bar",
+"s": "2026-12-12",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-13",
+"c": "Live music",
+"time": "6pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Act not named in the listing."
+},
+{
+"t": "Soulteachers Club",
+"v": "Market Bar",
+"s": "2026-12-13",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Anthony Pierce",
+"v": "Market Bar",
+"s": "2026-12-16",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Simon P",
+"v": "Market Bar",
+"s": "2026-12-17",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Jerry Fish",
+"v": "The Seantí",
+"s": "2026-12-18",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Tommy Comerford",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-18",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events/tommy-comerford-83/"
+},
+{
+"t": "Phelan-Lou",
+"v": "Market Bar",
+"s": "2026-12-18",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Roy Collins",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-19",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Thrillhouse",
+"v": "Market Bar",
+"s": "2026-12-19",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Fierce Mild",
+"v": "Market Bar",
+"s": "2026-12-20",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Soulteachers Club",
+"v": "Market Bar",
+"s": "2026-12-21",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Lou&Smurph",
+"v": "Market Bar",
+"s": "2026-12-22",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Monticelli",
+"v": "Market Bar",
+"s": "2026-12-23",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Monticelli",
+"v": "Market Bar",
+"s": "2026-12-26",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "St Stephen's night late band."
+},
+{
+"t": "Pennyroyal",
+"v": "Market Bar",
+"s": "2026-12-27",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Phelan-Lou",
+"v": "Market Bar",
+"s": "2026-12-28",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "The Kilkennys",
+"v": "The Seantí",
+"s": "2026-12-29",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Lebowski",
+"v": "Market Bar",
+"s": "2026-12-29",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Drop Of A Hat",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-30",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Lou&Smurph",
+"v": "Market Bar",
+"s": "2026-12-30",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "The Large Bottle",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-31",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "New Year's Eve in the hotel bar."
+},
+{
+"t": "Kings Of The Wild",
+"v": "Market Bar",
+"s": "2026-12-31",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "New Year's Eve late band."
+},
+{
+"t": "Padder",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2027-01-01",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Seán Keane",
+"v": "The Seantí",
+"s": "2027-01-08",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Seán Keane",
+"v": "The Seantí",
+"s": "2027-01-09",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
 }
 ],
 "weekly": [

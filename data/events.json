@@ -11,6 +11,26 @@
 "d": "Christmas markets, lights, family attractions and weekend live music."
 },
 {
+"t": "Victorian Christmas at the Bishop's Palace",
+"v": "Bishop's Palace",
+"s": "2026-11-13",
+"e": "2026-12-24",
+"c": "Family",
+"src": "https://visitwaterford.com/our-events/victorian-christmas-at-the-bishops-palace",
+"tix": 1,
+"d": "Festive costumed house tour led by the head housekeeper."
+},
+{
+"t": "Children's Christmas Trail at Waterford Treasures",
+"v": "Medieval Museum",
+"s": "2026-11-13",
+"e": "2026-12-24",
+"c": "Family",
+"src": "https://visitwaterford.com/our-events/childrens-christmas-trail-at-waterford-treasures",
+"tix": 1,
+"d": "Clue-solving festive trail through the museums."
+},
+{
 "t": "Christmas Craft Fair",
 "v": "Garter Lane Arts Centre",
 "s": "2026-11-20",
@@ -30,6 +50,16 @@
 "time": "From 1pm most days",
 "d": "Selected dates. Book ahead, walk-ins accepted.",
 "tix": 1
+},
+{
+"t": "Santa's Grotto at City Square",
+"v": "City Square Shopping Centre",
+"s": "2026-11-28",
+"e": "2026-12-24",
+"c": "Family",
+"src": "https://visitwaterford.com/our-events/santas-grotto-city-square-waterford-2026",
+"tix": 1,
+"d": "Meet Santa, gift and family photo; online booking only."
 },
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -98,6 +128,34 @@
 "d": "Trucks and tractors dressed in Christmas lights."
 },
 {
+"t": "Smurph",
+"v": "Market Bar",
+"s": "2026-12-06",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Movies @ The Reg: Elf",
+"v": "The Reg",
+"s": "2026-12-06",
+"c": "Family",
+"time": "1pm & 3pm",
+"src": "https://winterval.ie/event/movies-the-reg",
+"free": 1,
+"d": "Free Winterval film screenings, no booking needed."
+},
+{
+"t": "Winterval Santa and festival cruises on the Barrow Princess",
+"v": "Marina at Adelphi Quay",
+"s": "2026-12-06",
+"c": "Family",
+"time": "11am, 1pm & 3pm",
+"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
+"tix": 1,
+"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm."
+},
+{
 "t": "John Mullins",
 "v": "Uisce Beatha",
 "s": "2026-12-07",
@@ -114,6 +172,14 @@
 "time": "7:30pm",
 "d": "Presented by Shakespeare Squared. Tickets €10.",
 "tix": 1
+},
+{
+"t": "Open music and trad session",
+"v": "Katty Barry's",
+"s": "2026-12-07",
+"c": "Trad",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Festive Calligraphy Workshop",
@@ -153,12 +219,28 @@
 "tix": 1
 },
 {
+"t": "Open music and trad session",
+"v": "Katty Barry's",
+"s": "2026-12-08",
+"c": "Trad",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "Liam Ó Maonlaí & Rónán Ó Snodaigh",
 "v": "The Seantí",
 "s": "2026-12-09",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/liam-o-maonlai-ronan-o-snodaigh/",
 "time": "8pm"
+},
+{
+"t": "Oisin",
+"v": "Market Bar",
+"s": "2026-12-09",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Festive Calligraphy Workshop",
@@ -185,6 +267,42 @@
 "time": "8pm",
 "d": "In aid of The Helping Hand Waterford.",
 "tix": 1
+},
+{
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-10",
+"c": "Live music",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Act not named in the listing."
+},
+{
+"t": "Ruben Buggy",
+"v": "Market Bar",
+"s": "2026-12-10",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "3 on the Bund",
+"v": "The Seantí",
+"s": "2026-12-10",
+"c": "Trad",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events/3-on-the-bund-2/"
+},
+{
+"t": "Movies @ The Reg: Elf",
+"v": "The Reg",
+"s": "2026-12-10",
+"c": "Family",
+"time": "1pm & 3pm",
+"src": "https://winterval.ie/event/movies-the-reg",
+"free": 1,
+"d": "Free Winterval film screenings, no booking needed.",
+"e": "2026-12-13"
 },
 {
 "t": "The Frank and Walters: Grand Parade 30th anniversary",
@@ -251,6 +369,23 @@
 "c": "Live music",
 "src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "9pm"
+},
+{
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-11",
+"c": "Live music",
+"time": "5:30pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Early evening slot, act not named."
+},
+{
+"t": "Lou&Smurph",
+"v": "Market Bar",
+"s": "2026-12-11",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Huartan (Upstairs)",
@@ -347,6 +482,45 @@
 "time": "7pm"
 },
 {
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-12",
+"c": "Live music",
+"time": "5:30pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Early evening slot, act not named."
+},
+{
+"t": "Lebowski",
+"v": "Market Bar",
+"s": "2026-12-12",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Sounds of the Season",
+"v": "The Apple Market",
+"s": "2026-12-12",
+"time": "1pm",
+"c": "Live music",
+"src": "https://winterval.ie/event/winterval-main-stage",
+"free": 1,
+"d": "Free Winterval afternoon music on the Apple Market stage.",
+"e": "2026-12-13"
+},
+{
+"t": "Winterval Santa and festival cruises on the Barrow Princess",
+"v": "Marina at Adelphi Quay",
+"s": "2026-12-12",
+"c": "Family",
+"time": "11am, 1pm & 3pm",
+"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
+"tix": 1,
+"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
+"e": "2026-12-13"
+},
+{
 "t": "Tequila Sunrise",
 "v": "The Hub",
 "s": "2026-12-13",
@@ -362,6 +536,23 @@
 "src": "https://www.eventbrite.ie/d/ireland--waterford/music--events/",
 "time": "7pm",
 "tix": 1
+},
+{
+"t": "Live music",
+"v": "Katty Barry's",
+"s": "2026-12-13",
+"c": "Live music",
+"time": "6pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "Act not named in the listing."
+},
+{
+"t": "Soulteachers Club",
+"v": "Market Bar",
+"s": "2026-12-13",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Oh Night Divine with Glenn Murphy",
@@ -394,6 +585,14 @@
 "d": "Extra 6pm show on Tuesday 15th."
 },
 {
+"t": "Anthony Pierce",
+"v": "Market Bar",
+"s": "2026-12-16",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "The Christmas Family: An Evening With Julian Walton",
 "v": "Medieval Museum",
 "s": "2026-12-17",
@@ -409,6 +608,25 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/the-mighty-bear-8/",
 "time": "9pm"
+},
+{
+"t": "Simon P",
+"v": "Market Bar",
+"s": "2026-12-17",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Movies @ The Reg: Elf",
+"v": "The Reg",
+"s": "2026-12-17",
+"c": "Family",
+"time": "1pm & 3pm",
+"src": "https://winterval.ie/event/movies-the-reg",
+"free": 1,
+"d": "Free Winterval film screenings, no booking needed.",
+"e": "2026-12-23"
 },
 {
 "t": "3 For The Road",
@@ -451,6 +669,30 @@
 "c": "Live music",
 "src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "9pm"
+},
+{
+"t": "Jerry Fish",
+"v": "The Seantí",
+"s": "2026-12-18",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Tommy Comerford",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-18",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events/tommy-comerford-83/"
+},
+{
+"t": "Phelan-Lou",
+"v": "Market Bar",
+"s": "2026-12-18",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Candlelight: Christmas Classics",
@@ -525,6 +767,44 @@
 "d": "Bingo in The Yard, DJ in the lounge later."
 },
 {
+"t": "Roy Collins",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-19",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Thrillhouse",
+"v": "Market Bar",
+"s": "2026-12-19",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Sounds of the Season",
+"v": "The Apple Market",
+"s": "2026-12-19",
+"time": "1pm",
+"c": "Live music",
+"src": "https://winterval.ie/event/winterval-main-stage",
+"free": 1,
+"d": "Free Winterval afternoon music on the Apple Market stage.",
+"e": "2026-12-23"
+},
+{
+"t": "Winterval Santa and festival cruises on the Barrow Princess",
+"v": "Marina at Adelphi Quay",
+"s": "2026-12-19",
+"c": "Family",
+"time": "11am, 1pm & 3pm",
+"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
+"tix": 1,
+"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
+"e": "2026-12-20"
+},
+{
 "t": "Winter Songs, Winter Stories",
 "v": "GOMA Gallery of Modern Art",
 "s": "2026-12-20",
@@ -570,6 +850,14 @@
 "tix": 1
 },
 {
+"t": "Fierce Mild",
+"v": "Market Bar",
+"s": "2026-12-20",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "Baby Root",
 "v": "The Hub",
 "s": "2026-12-21",
@@ -592,6 +880,14 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/john-mullins-102/",
 "time": "9pm"
+},
+{
+"t": "Soulteachers Club",
+"v": "Market Bar",
+"s": "2026-12-21",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "The Winterval Circus",
@@ -630,6 +926,14 @@
 "time": "7pm"
 },
 {
+"t": "Lou&Smurph",
+"v": "Market Bar",
+"s": "2026-12-22",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "Christmas with Lumina",
 "v": "Franciscan Friary",
 "s": "2026-12-23",
@@ -661,6 +965,14 @@
 "c": "Quiz",
 "src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "7pm"
+},
+{
+"t": "Monticelli",
+"v": "Market Bar",
+"s": "2026-12-23",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Deedo: Christmas Eve",
@@ -695,6 +1007,15 @@
 "time": "7pm"
 },
 {
+"t": "Monticelli",
+"v": "Market Bar",
+"s": "2026-12-26",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "St Stephen's night late band."
+},
+{
 "t": "Republik Origins #2 with Mano Le Tough",
 "v": "10 John St",
 "s": "2026-12-27",
@@ -718,6 +1039,14 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/anthony-roche-61/",
 "time": "9pm"
+},
+{
+"t": "Pennyroyal",
+"v": "Market Bar",
+"s": "2026-12-27",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Kíla",
@@ -745,6 +1074,30 @@
 "time": "9pm"
 },
 {
+"t": "Phelan-Lou",
+"v": "Market Bar",
+"s": "2026-12-28",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "The Kilkennys",
+"v": "The Seantí",
+"s": "2026-12-29",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Lebowski",
+"v": "Market Bar",
+"s": "2026-12-29",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "Chasing Abbey",
 "v": "Bank Lane",
 "s": "2026-12-30",
@@ -762,6 +1115,22 @@
 "time": "9pm"
 },
 {
+"t": "Drop Of A Hat",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-30",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Lou&Smurph",
+"v": "Market Bar",
+"s": "2026-12-30",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "NYE Black & White Party",
 "v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
 "s": "2026-12-31",
@@ -776,6 +1145,42 @@
 "c": "Live music",
 "src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "9pm"
+},
+{
+"t": "The Large Bottle",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-31",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "New Year's Eve in the hotel bar."
+},
+{
+"t": "Kings Of The Wild",
+"v": "Market Bar",
+"s": "2026-12-31",
+"c": "Live music",
+"time": "11pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "New Year's Eve late band."
+},
+{
+"t": "New Year's Eve Throwback Party",
+"v": "The Reg",
+"s": "2026-12-31",
+"c": "DJ",
+"time": "9pm",
+"free": 1,
+"d": "Throwback tunes and best-dressed spot prizes; free entry.",
+"src": "https://www.eventbrite.ie/e/new-years-eve-throwback-party-at-the-reg-tickets-2005903594649"
+},
+{
+"t": "Padder",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2027-01-01",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Christy Moore",
@@ -815,6 +1220,14 @@
 "tix": 1
 },
 {
+"t": "Seán Keane",
+"v": "The Seantí",
+"s": "2027-01-08",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "Keep it Tight",
 "v": "Theatre Royal",
 "s": "2027-01-09",
@@ -823,6 +1236,14 @@
 "time": "8pm",
 "d": "Comedy night at the Theatre Royal.",
 "tix": 1
+},
+{
+"t": "Seán Keane",
+"v": "The Seantí",
+"s": "2027-01-09",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "John Mullins",
@@ -966,427 +1387,6 @@
 "tix": 1
 },
 {
-"t": "Smurph",
-"v": "Market Bar",
-"s": "2026-12-06",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Open music and trad session",
-"v": "Katty Barry's",
-"s": "2026-12-07",
-"c": "Trad",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Open music and trad session",
-"v": "Katty Barry's",
-"s": "2026-12-08",
-"c": "Trad",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Oisin",
-"v": "Market Bar",
-"s": "2026-12-09",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Live music",
-"v": "Katty Barry's",
-"s": "2026-12-10",
-"c": "Live music",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "Act not named in the listing."
-},
-{
-"t": "Ruben Buggy",
-"v": "Market Bar",
-"s": "2026-12-10",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "3 on the Bund",
-"v": "The Seantí",
-"s": "2026-12-10",
-"c": "Trad",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events/3-on-the-bund-2/"
-},
-{
-"t": "Live music",
-"v": "Katty Barry's",
-"s": "2026-12-11",
-"c": "Live music",
-"time": "5:30pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "Early evening slot, act not named."
-},
-{
-"t": "Lou&Smurph",
-"v": "Market Bar",
-"s": "2026-12-11",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Live music",
-"v": "Katty Barry's",
-"s": "2026-12-12",
-"c": "Live music",
-"time": "5:30pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "Early evening slot, act not named."
-},
-{
-"t": "Lebowski",
-"v": "Market Bar",
-"s": "2026-12-12",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Live music",
-"v": "Katty Barry's",
-"s": "2026-12-13",
-"c": "Live music",
-"time": "6pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "Act not named in the listing."
-},
-{
-"t": "Soulteachers Club",
-"v": "Market Bar",
-"s": "2026-12-13",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Anthony Pierce",
-"v": "Market Bar",
-"s": "2026-12-16",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Simon P",
-"v": "Market Bar",
-"s": "2026-12-17",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Jerry Fish",
-"v": "The Seantí",
-"s": "2026-12-18",
-"c": "Live music",
-"time": "8pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Tommy Comerford",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-18",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events/tommy-comerford-83/"
-},
-{
-"t": "Phelan-Lou",
-"v": "Market Bar",
-"s": "2026-12-18",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Roy Collins",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-19",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Thrillhouse",
-"v": "Market Bar",
-"s": "2026-12-19",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Fierce Mild",
-"v": "Market Bar",
-"s": "2026-12-20",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Soulteachers Club",
-"v": "Market Bar",
-"s": "2026-12-21",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Lou&Smurph",
-"v": "Market Bar",
-"s": "2026-12-22",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Monticelli",
-"v": "Market Bar",
-"s": "2026-12-23",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Monticelli",
-"v": "Market Bar",
-"s": "2026-12-26",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "St Stephen's night late band."
-},
-{
-"t": "Pennyroyal",
-"v": "Market Bar",
-"s": "2026-12-27",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Phelan-Lou",
-"v": "Market Bar",
-"s": "2026-12-28",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "The Kilkennys",
-"v": "The Seantí",
-"s": "2026-12-29",
-"c": "Live music",
-"time": "8pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Lebowski",
-"v": "Market Bar",
-"s": "2026-12-29",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Drop Of A Hat",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-30",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Lou&Smurph",
-"v": "Market Bar",
-"s": "2026-12-30",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "The Large Bottle",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-31",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "New Year's Eve in the hotel bar."
-},
-{
-"t": "Kings Of The Wild",
-"v": "Market Bar",
-"s": "2026-12-31",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "New Year's Eve late band."
-},
-{
-"t": "Padder",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2027-01-01",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Seán Keane",
-"v": "The Seantí",
-"s": "2027-01-08",
-"c": "Live music",
-"time": "8pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Seán Keane",
-"v": "The Seantí",
-"s": "2027-01-09",
-"c": "Live music",
-"time": "8pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Movies @ The Reg: Elf",
-"v": "The Reg",
-"s": "2026-12-06",
-"c": "Family",
-"time": "1pm & 3pm",
-"src": "https://winterval.ie/event/movies-the-reg",
-"free": 1,
-"d": "Free Winterval film screenings, no booking needed."
-},
-{
-"t": "Movies @ The Reg: Elf",
-"v": "The Reg",
-"s": "2026-12-10",
-"c": "Family",
-"time": "1pm & 3pm",
-"src": "https://winterval.ie/event/movies-the-reg",
-"free": 1,
-"d": "Free Winterval film screenings, no booking needed.",
-"e": "2026-12-13"
-},
-{
-"t": "Movies @ The Reg: Elf",
-"v": "The Reg",
-"s": "2026-12-17",
-"c": "Family",
-"time": "1pm & 3pm",
-"src": "https://winterval.ie/event/movies-the-reg",
-"free": 1,
-"d": "Free Winterval film screenings, no booking needed.",
-"e": "2026-12-23"
-},
-{
-"t": "Sounds of the Season",
-"v": "The Apple Market",
-"s": "2026-12-12",
-"time": "1pm",
-"c": "Live music",
-"src": "https://winterval.ie/event/winterval-main-stage",
-"free": 1,
-"d": "Free Winterval afternoon music on the Apple Market stage.",
-"e": "2026-12-13"
-},
-{
-"t": "Sounds of the Season",
-"v": "The Apple Market",
-"s": "2026-12-19",
-"time": "1pm",
-"c": "Live music",
-"src": "https://winterval.ie/event/winterval-main-stage",
-"free": 1,
-"d": "Free Winterval afternoon music on the Apple Market stage.",
-"e": "2026-12-23"
-},
-{
-"t": "Winterval Santa and festival cruises on the Barrow Princess",
-"v": "Marina at Adelphi Quay",
-"s": "2026-12-06",
-"c": "Family",
-"time": "11am, 1pm & 3pm",
-"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
-"tix": 1,
-"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm."
-},
-{
-"t": "Winterval Santa and festival cruises on the Barrow Princess",
-"v": "Marina at Adelphi Quay",
-"s": "2026-12-12",
-"c": "Family",
-"time": "11am, 1pm & 3pm",
-"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
-"tix": 1,
-"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
-"e": "2026-12-13"
-},
-{
-"t": "Winterval Santa and festival cruises on the Barrow Princess",
-"v": "Marina at Adelphi Quay",
-"s": "2026-12-19",
-"c": "Family",
-"time": "11am, 1pm & 3pm",
-"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
-"tix": 1,
-"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
-"e": "2026-12-20"
-},
-{
-"t": "Victorian Christmas at the Bishop's Palace",
-"v": "Bishop's Palace",
-"s": "2026-11-13",
-"e": "2026-12-24",
-"c": "Family",
-"src": "https://visitwaterford.com/our-events/victorian-christmas-at-the-bishops-palace",
-"tix": 1,
-"d": "Festive costumed house tour led by the head housekeeper."
-},
-{
-"t": "Children's Christmas Trail at Waterford Treasures",
-"v": "Medieval Museum",
-"s": "2026-11-13",
-"e": "2026-12-24",
-"c": "Family",
-"src": "https://visitwaterford.com/our-events/childrens-christmas-trail-at-waterford-treasures",
-"tix": 1,
-"d": "Clue-solving festive trail through the museums."
-},
-{
-"t": "Santa's Grotto at City Square",
-"v": "City Square Shopping Centre",
-"s": "2026-11-28",
-"e": "2026-12-24",
-"c": "Family",
-"src": "https://visitwaterford.com/our-events/santas-grotto-city-square-waterford-2026",
-"tix": 1,
-"d": "Meet Santa, gift and family photo; online booking only."
-},
-{
-"t": "New Year's Eve Throwback Party",
-"v": "The Reg",
-"s": "2026-12-31",
-"c": "DJ",
-"time": "9pm",
-"free": 1,
-"d": "Throwback tunes and best-dressed spot prizes; free entry.",
-"src": "https://www.eventbrite.ie/e/new-years-eve-throwback-party-at-the-reg-tickets-2005903594649"
-},
-{
 "t": "Blackout Beats: Radiohead's Kid A",
 "v": "Medieval Museum",
 "s": "2027-01-30",
@@ -1415,6 +1415,81 @@
 "tix": 1,
 "d": "Crossed Wires closing club night with a Berlin flavour.",
 "src": "https://www.eventbrite.com/e/verboten-berlin-x-yannek-maunz-evan-miles-governess-dj-tickets-2004548813462"
+},
+{
+"t": "Deirdre O'Kane: All The Rage",
+"v": "Theatre Royal",
+"s": "2027-02-19",
+"c": "Comedy",
+"src": "https://www.stereoboard.com/deirdre-okane-tickets/waterford",
+"tix": 1
+},
+{
+"t": "Deirdre O'Kane: All The Rage",
+"v": "Theatre Royal",
+"s": "2027-02-20",
+"c": "Comedy",
+"src": "https://www.stereoboard.com/deirdre-okane-tickets/waterford",
+"tix": 1
+},
+{
+"t": "Murder Trial Tonight V: Death In The Family",
+"v": "Theatre Royal",
+"s": "2027-03-09",
+"c": "Theatre",
+"src": "https://www.stereoboard.com/murder-trial-tonight-tickets/waterford",
+"tix": 1
+},
+{
+"t": "Emma Doran",
+"v": "Theatre Royal",
+"s": "2027-04-03",
+"c": "Comedy",
+"src": "https://www.stereoboard.com/emma-doran-tickets/waterford",
+"tix": 1
+},
+{
+"t": "Jarlath Regan: Craic Pot",
+"v": "Theatre Royal",
+"s": "2027-04-09",
+"c": "Comedy",
+"src": "https://www.stereoboard.com/jarlath-regan-tickets/waterford/2027-04-09",
+"tix": 1
+},
+{
+"t": "Gary Delaney",
+"v": "Theatre Royal",
+"s": "2027-05-07",
+"c": "Comedy",
+"src": "https://www.stereoboard.com/venues/waterford/theatre-royal",
+"tix": 1
+},
+{
+"t": "Ruby Wax",
+"v": "Theatre Royal",
+"s": "2027-05-28",
+"c": "Comedy",
+"src": "https://www.stereoboard.com/venues/waterford/theatre-royal",
+"tix": 1
+},
+{
+"t": "Steve Steinman: Bat Out of Hell 50th anniversary concert",
+"v": "Theatre Royal",
+"s": "2027-06-12",
+"e": "2027-06-13",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://www.ents24.com/waterford-events/theatre-royal-waterford/steve-steinmans-fuel-injected-magic-50th-anniversary-concert-celebrating-meat-loafs-iconic-album-of-bat-out-of-hell/7453836",
+"tix": 1
+},
+{
+"t": "A Vision of Elvis starring Rob Kingsley",
+"v": "Theatre Royal",
+"s": "2027-08-21",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://www.discoverireland.ie/waterford/a-vision-of-elvis-starring-rob-kingsley-waterford",
+"tix": 1
 }
 ],
 "weekly": [

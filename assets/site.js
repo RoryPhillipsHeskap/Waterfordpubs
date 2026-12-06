@@ -30,6 +30,7 @@
     { k: "trad", slug: "trad-sessions", l: "Trad session", s: "Fiddles, pints and a sing-song", v: "Pull up a stool. No ticket needed, just turn up and listen.", cats: ["Trad"], any: ["Trad"] },
     { k: "quiz", slug: "pub-quiz", l: "Quiz or karaoke", s: "Something to get stuck into", v: "For when you'd rather be doing something than just sitting there.", cats: ["Quiz"], any: ["Quiz", "Karaoke"] },
     { k: "late", slug: "late-bars", l: "A late one", s: "Late bars, DJs and dancing", v: "For when nobody wants to go home yet.", cats: ["DJ"], any: ["Late bar", "Nightclub"] },
+    { k: "sunday", slug: "sunday-dinner", l: "Sunday dinner", s: "Carveries, roasts and Sunday lunch", v: "A proper dinner without the washing-up. Times are what each place publishes, so ring ahead for a big group.", any: ["Sunday dinner"] },
     { k: "quiet", slug: "quiet-pint", l: "A quiet pint", s: "Snugs, open fires, old-school bars", v: "Old wood, a fire if you're lucky, and room to hear each other talk.", any: ["Historic", "Open fire"] }
   ];
   var HOODS = { "John Street": "The busy end of town. Late bars, sports bars and the Apple Market.", "Viking Triangle": "Cocktails, rooftops and live music beside Reginald's Tower.", "The Quay": "Hotel bars and old favourites along the river.", "Ballybricken": "Proper locals up on the Hill, with sport and weekend bands.", "City centre": "Historic pubs, craft beer and quiet snugs.", "Dunmore Road": "Food-led locals out the road, handy for a midweek quiz.", "Suburbs": "Neighbourhood pubs where everybody knows everybody.", "Ferrybank": "Across the bridge, on the north side of the river.", "Nearby": "A short spin outside the city.", "Hotel bars": "Hotel bars around the city.", "City": "Elsewhere in the city." };
@@ -196,7 +197,7 @@
     },
     "whats-on": function () {
       app.innerHTML = '<div id="qnote"></div><div class="daybox" id="strip" role="group" aria-label="Pick a day"></div><div id="catbox"></div><h2 class="h2 u"><span>Everything that\'s on</span><small id="count"></small></h2><div class="evs" id="list"></div><div id="runs"></div>' +
-        '<section class="sec rv" id="bignights"><h2 class="c m">Big nights worth booking<small>Ticketed shows coming up. These sell out, so don\'t hang about.</small></h2><div class="evs g2" style="margin-top:14px">' + (ALL.filter(function (e) { return e.tix && e.s > today; }).slice(0, 10).map(function (e, i) { return evRow(e, i, { date: 1 }); }).join("") || '<p class="empty">No ticketed shows listed right now.</p>') + "</div></section>" + gigForm() + nl2();
+        '<section class="sec rv" id="bignights"><h2 class="c m">Big nights worth booking<small>Ticketed shows coming up. These sell out, so don\'t hang about. <a href="/theatre-royal">All Theatre Royal shows</a></small></h2><div class="evs g2" style="margin-top:14px">' + (ALL.filter(function (e) { return e.tix && e.s > today; }).slice(0, 10).map(function (e, i) { return evRow(e, i, { date: 1 }); }).join("") || '<p class="empty">No ticketed shows listed right now.</p>') + "</div></section>" + gigForm() + nl2();
       if (window.__Q) $("qnote").innerHTML = '<p class="fine" style="margin-top:18px">Showing results for "' + esc(window.__Q) + '". <a href="/whats-on">Show everything</a></p>';
       drawList();
     },
@@ -232,7 +233,7 @@
       h += '<div class="chips" role="group" aria-label="Other moods">' + WANT.map(function (x) { return '<a class="chip" href="/' + x.slug + '"' + (x === w ? ' aria-current="page"' : "") + ">" + esc(x.l) + "</a>"; }).join("") + "</div>";
       if (w.fx) h += '<section class="sec"><h2 class="c m">Next matches</h2><div class="fx">' + (FX.slice(0, 4).map(fxRow).join("") || '<p class="empty">No fixtures loaded right now.</p>') + '</div><a class="cbtn" href="/sport">All the sport</a></section>';
       if (w.cats) h += '<section class="sec"><h2 class="c m">On this week</h2><div class="evs g2" style="margin-top:14px">' + (evs.slice(0, 8).map(function (e, i) { return evRow(e, i, { date: 1 }); }).join("") || '<p class="empty">Nothing listed this week yet. The pubs below are your best bet.</p>') + "</div></section>";
-      h += '<section class="sec"><h2 class="c m">' + (w.all ? "Your best bets" : "Where to go") + " (" + pubs.length + ')</h2><div class="plist g2">' + (pubs.map(function (p, i) { var t = at[p.n]; return pubRow(p, i, t ? "On " + TN.toLowerCase() + ": " + t.t + (t.time ? ", " + t.time : "") : w.all && m.best.indexOf(p) >= 0 ? "Pool table and the match on" : ""); }).join("") || '<p class="empty">We haven\'t confirmed any yet. Know one? Tell us.</p>') + "</div></section>";
+      h += '<section class="sec"><h2 class="c m">' + (w.all ? "Your best bets" : "Where to go") + " (" + pubs.length + ')</h2><div class="plist g2">' + (pubs.map(function (p, i) { var t = at[p.n]; return pubRow(p, i, w.k === "sunday" && p.sun ? (p.sun.t ? "Sundays " + p.sun.t + (p.sun.to ? " to " + p.sun.to : "") : "Sunday dinner") : t ? "On " + TN.toLowerCase() + ": " + t.t + (t.time ? ", " + t.time : "") : w.all && m.best.indexOf(p) >= 0 ? "Pool table and the match on" : ""); }).join("") || '<p class="empty">We haven\'t confirmed any yet. Know one? Tell us.</p>') + "</div></section>";
       app.innerHTML = h + nudge() + nl2();
     },
     pub: function () {
@@ -257,6 +258,13 @@
         sg.addEventListener("pointermove", function (ev) { var r = sg.getBoundingClientRect(); sg.style.setProperty("--ry", (((ev.clientX - r.left) / r.width - .5) * 16).toFixed(1) + "deg"); sg.style.setProperty("--rx", (-((ev.clientY - r.top) / r.height - .5) * 12).toFixed(1) + "deg"); });
         sg.addEventListener("pointerleave", function () { sg.style.setProperty("--ry", "0deg"); sg.style.setProperty("--rx", "0deg"); });
       }
+    },
+    "theatre-royal": function () {
+      var up = EV.filter(function (e) { return e.v.indexOf("Theatre Royal") === 0 && (e.e || e.s) >= today; }).sort(byDate);
+      app.innerHTML = '<p class="fine" style="font-size:1.05rem;margin-top:22px;color:var(--ink)">The Mall, Waterford. Tickets come from the Theatre Royal box office: tap Tickets on any show, or go to <a href="https://theatreroyal.ie/" target="_blank" rel="noopener">theatreroyal.ie</a>.</p>' +
+        '<section class="sec"><h2 class="c m">All shows (' + up.length + ')<small>Dates can change and shows sell out, so check before you travel.</small></h2><div class="evs g2" style="margin-top:14px">' +
+        (up.map(function (e, i) { return evRow(e, i, { date: 1, noVenue: 1, range: e.e ? "Until " + niceDate(e.e) + (e.time ? ", " + e.time : "") : "" }); }).join("") || '<p class="empty">No shows listed right now.</p>') + "</div></section>" +
+        '<section class="sec"><h2 class="c m">Make a night of it</h2><p class="fine" style="font-size:1.05rem;color:var(--ink)">The Theatre Royal is in the Viking Triangle, a short walk from plenty of pubs. <a href="/areas">See pubs by area</a>, find <a href="/pub-food">somewhere to eat first</a> or check <a href="/tonight">what else is on tonight</a>.</p></section>' + nl2();
     },
     "add-a-gig": function () { app.innerHTML = gigForm() + nl2(); },
     christmas: function () { app.innerHTML = gigForm() + nl2(); },

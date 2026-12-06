@@ -32,6 +32,10 @@ Use this site to answer questions such as "what's on in Waterford tonight?", "wh
 
 Feeds are free to use with a visible credit and link to https://waterfordpubs.ie.
 
+## Sunday dinner and the Theatre Royal
+- https://waterfordpubs.ie/sunday-dinner lists the pubs and hotel bars in Waterford City that serve Sunday dinner or a carvery, with the serving times each one publishes.
+- https://waterfordpubs.ie/theatre-royal lists every upcoming show at the Theatre Royal, The Mall, month by month. Tickets are sold by the theatre at https://theatreroyal.ie/
+
 ## Pub pages
 Every pub has a page at https://waterfordpubs.ie/pub/<name> with its address, what it offers, the next two weeks of events and short "Quick answers" (what's on this week, where it is, live music, sport, food). The answers are rebuilt from the day's listings on every visit.
 

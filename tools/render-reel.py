@@ -40,10 +40,19 @@ def listings():
     rows = [{"title": fit(e["title"], 64), "venue": fit(re.sub(r"\s*\(.*?\)$", "", e["venue"]), 40), "time": e.get("time") or ""} for e in tonight[:MAX_ROWS]]
     return {"tag": d.strftime("%A ") + str(d.day) + d.strftime(" %b") + " · Waterford City", "count": len(tonight), "more": max(0, len(tonight) - len(rows)), "rows": rows}
 
+def sunday():
+    """Where to get Sunday dinner today: pubs with a "sun" entry in data/pubs.json, earliest serving first."""
+    pubs = [p for p in json.load(open(os.path.join(ROOT, "data", "pubs.json")))["pubs"] if p.get("sun")]
+    pubs.sort(key=lambda p: (minutes(p["sun"].get("t")), p["n"]))
+    d = datetime.date.today()
+    rows = [{"title": fit(re.sub(r"\s*\(.*?\)$", "", p["n"]), 40), "venue": fit((p["sun"].get("short") or p["sun"]["w"]) + (", until " + p["sun"]["to"] if p["sun"].get("to") else ""), 58), "time": p["sun"].get("t") or ""} for p in pubs[:MAX_ROWS]]
+    return {"tag": d.strftime("%A ") + str(d.day) + d.strftime(" %b") + " · Waterford City", "count": len(pubs), "more": max(0, len(pubs) - len(rows)), "rows": rows,
+            "w1": "Sunday", "w2": "dinner?", "unit": "SPOTS", "nowhen": "TODAY", "endline": "Times and more: link in bio", "endh": "Sunday dinner.<br>Sorted."}
+
 async def main():
     out = sys.argv[1]
     stills = [float(x) for x in sys.argv[sys.argv.index("--frames") + 1].split(",")] if "--frames" in sys.argv else []
-    data = listings()
+    data = sunday() if "--sunday" in sys.argv else listings()
     if not data["count"]:
         print(json.dumps({"file": None, "listed": 0})); return
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT)

@@ -35,16 +35,16 @@ body { font-family: "Archivo", system-ui, sans-serif; color: #fff; position: rel
 <div id="bg"></div><div id="dots"></div>
 <div id="tag"></div>
 <div id="title"><span id="w1">What's on</span><span class="box" id="w2">Tonight?</span></div>
-<svg id="pint" viewBox="0 0 120 190"><ellipse cx="60" cy="180" rx="50" ry="7" fill="#0b2147" opacity=".35"/><path d="M14 14h92l-10 150a10 10 0 0 1-10 9H34a10 10 0 0 1-10-9z" fill="#0b2147" stroke="#fff" stroke-width="6"/><path d="M14 14h92l-2.4 34H16.4z" fill="#fff"/><rect x="30" y="56" width="7" height="92" rx="3.5" fill="#fff" opacity=".35"/><text id="n" x="60" y="118" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="56" fill="#fff">0</text><text x="60" y="144" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="18" fill="#fff">ON</text></svg>
+<svg id="pint" viewBox="0 0 120 190"><ellipse cx="60" cy="180" rx="50" ry="7" fill="#0b2147" opacity=".35"/><path d="M14 14h92l-10 150a10 10 0 0 1-10 9H34a10 10 0 0 1-10-9z" fill="#0b2147" stroke="#fff" stroke-width="6"/><path d="M14 14h92l-2.4 34H16.4z" fill="#fff"/><rect x="30" y="56" width="7" height="92" rx="3.5" fill="#fff" opacity=".35"/><text id="n" x="60" y="118" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="56" fill="#fff">0</text><text x="60" y="144" text-anchor="middle" font-family="Unbounded" font-weight="900" font-size="18" fill="#fff" id="nl">ON</text></svg>
 <div id="rows"></div>
 <div id="end"><img src="/icons/icon-512.png" alt=""><h2>Every pub.<br>Every night.</h2><div class="url">WaterfordPubs.ie</div><p id="endp">Full list: link in bio</p></div>
 <script>
 var D = window.REEL || { tag: "Thursday 3 Dec · Waterford City", count: 6, more: 0, rows: [] };
 var $ = function (id) { return document.getElementById(id); };
 function esc(s) { return String(s).replace(/[&<>]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;" }[c]; }); }
-$("tag").textContent = D.tag; $("endp").textContent = D.endline || "Full list: link in bio";
+$("tag").textContent = D.tag; if (D.w1) $("w1").textContent = D.w1; if (D.w2) $("w2").textContent = D.w2; if (D.unit) $("nl").textContent = D.unit; if (D.endh) document.querySelector("#end h2").innerHTML = D.endh; $("endp").textContent = D.endline || "Full list: link in bio";
 $("rows").innerHTML = D.rows.map(function (r) { var m = /^(\d{1,2}(?::\d{2})?)\s*(am|pm)$/i.exec(r.time || "");
-  return '<div class="row"><div class="when">' + (m ? esc(m[1]) + "<small>" + m[2].toUpperCase() + "</small>" : "<small>" + esc(r.time || "TONIGHT") + "</small>") + '</div><div class="what"><b class="' + (r.title.length > 48 ? "l" : r.title.length > 32 ? "m" : "") + '">' + esc(r.title) + "</b><i>" + esc(r.venue) + "</i></div></div>"; }).join("") + (D.more ? '<div id="more">+ ' + D.more + " more on the site</div>" : "");
+  return '<div class="row"><div class="when">' + (m ? esc(m[1]) + "<small>" + m[2].toUpperCase() + "</small>" : "<small>" + esc(r.time || D.nowhen || "TONIGHT") + "</small>") + '</div><div class="what"><b class="' + (r.title.length > 48 ? "l" : r.title.length > 32 ? "m" : "") + '">' + esc(r.title) + "</b><i>" + esc(r.venue) + "</i></div></div>"; }).join("") + (D.more ? '<div id="more">+ ' + D.more + " more on the site</div>" : "");
 var dots = ""; for (var i = 0; i < 46; i++) { var x = (i * 397) % 1080, y = (i * 733) % 1920; dots += '<i class="dot" data-x="' + x + '" data-y="' + y + '" data-s="' + (30 + (i * 17) % 50) + '"></i>'; } $("dots").innerHTML = dots;
 function clamp(v) { return Math.max(0, Math.min(1, v)); }
 function back(p) { var c = 1.9; p = clamp(p) - 1; return 1 + (c + 1) * p * p * p + c * p * p; }   /* overshoots a little, like a sticker landing */

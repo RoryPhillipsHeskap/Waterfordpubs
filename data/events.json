@@ -317,7 +317,8 @@
 "s": "2026-12-12",
 "c": "Family",
 "src": "https://winterval.ie/event/k-pop-superslayers-live",
-"tix": 1
+"tix": 1,
+"time": "2pm"
 },
 {
 "t": "The Big Beat Christmas Party",
@@ -325,7 +326,8 @@
 "s": "2026-12-12",
 "c": "Live music",
 "src": "https://winterval.ie/event/the-big-beat-christmas-party",
-"tix": 1
+"tix": 1,
+"time": "7:30pm"
 },
 {
 "t": "Harvest",
@@ -430,7 +432,8 @@
 "c": "Live music",
 "src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
 "d": "Winterval headline show.",
-"tix": 1
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Knockadollys",
@@ -491,7 +494,8 @@
 "c": "Live music",
 "src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
 "d": "Winterval headline show.",
-"tix": 1
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Stevie & Fergal",
@@ -544,7 +548,8 @@
 "c": "Live music",
 "src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
 "d": "Winterval headline show.",
-"tix": 1
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Deedo",
@@ -594,7 +599,8 @@
 "c": "Family",
 "src": "https://www.winterval.ie/",
 "tix": 1,
-"e": "2027-01-03"
+"e": "2027-01-03",
+"time": "3pm"
 },
 {
 "t": "Christmas from the Heart",
@@ -1251,6 +1257,60 @@
 "c": "Live music",
 "time": "8pm",
 "src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Movies @ The Reg: Elf",
+"v": "The Reg",
+"s": "2026-12-06",
+"c": "Family",
+"time": "1pm & 3pm",
+"src": "https://winterval.ie/event/movies-the-reg",
+"free": 1,
+"d": "Free Winterval film screenings, no booking needed."
+},
+{
+"t": "Movies @ The Reg: Elf",
+"v": "The Reg",
+"s": "2026-12-10",
+"c": "Family",
+"time": "1pm & 3pm",
+"src": "https://winterval.ie/event/movies-the-reg",
+"free": 1,
+"d": "Free Winterval film screenings, no booking needed.",
+"e": "2026-12-13"
+},
+{
+"t": "Movies @ The Reg: Elf",
+"v": "The Reg",
+"s": "2026-12-17",
+"c": "Family",
+"time": "1pm & 3pm",
+"src": "https://winterval.ie/event/movies-the-reg",
+"free": 1,
+"d": "Free Winterval film screenings, no booking needed.",
+"e": "2026-12-23"
+},
+{
+"t": "Sounds of the Season",
+"v": "The Apple Market",
+"s": "2026-12-12",
+"time": "1pm",
+"c": "Live music",
+"src": "https://winterval.ie/event/winterval-main-stage",
+"free": 1,
+"d": "Free Winterval afternoon music on the Apple Market stage.",
+"e": "2026-12-13"
+},
+{
+"t": "Sounds of the Season",
+"v": "The Apple Market",
+"s": "2026-12-19",
+"time": "1pm",
+"c": "Live music",
+"src": "https://winterval.ie/event/winterval-main-stage",
+"free": 1,
+"d": "Free Winterval afternoon music on the Apple Market stage.",
+"e": "2026-12-23"
 }
 ],
 "weekly": [

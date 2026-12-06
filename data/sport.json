@@ -1,41 +1,17 @@
 {
-"updated": "2026-12-05",
+"updated": "2026-12-06",
 "fixtures": [
-{
-"s": "2026-12-05",
-"time": "12:30pm",
-"t": "Chelsea v Liverpool",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-05",
-"time": "3pm",
-"t": "Manchester United v Coventry City",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-05",
-"time": "5pm",
-"t": "Republic of Ireland v Poland",
-"comp": "Women's World Cup play-off final, 2nd leg"
-},
-{
-"s": "2026-12-05",
-"time": "7:45pm",
-"t": "Zebre v Munster",
-"comp": "United Rugby Championship"
-},
-{
-"s": "2026-12-05",
-"time": "8pm",
-"t": "Brentford v Manchester City",
-"comp": "Premier League"
-},
 {
 "s": "2026-12-06",
 "time": "1:30pm",
 "t": "Nemo Rangers v Rathgormack",
 "comp": "Munster Club Football Final"
+},
+{
+"s": "2026-12-06",
+"time": "2pm",
+"t": "Newcastle United v Sunderland",
+"comp": "Premier League"
 },
 {
 "s": "2026-12-06",
@@ -56,6 +32,12 @@
 "comp": "Champions League"
 },
 {
+"s": "2026-12-08",
+"time": "8pm",
+"t": "Aston Villa v Paris Saint-Germain",
+"comp": "Champions League"
+},
+{
 "s": "2026-12-09",
 "time": "8pm",
 "t": "Arsenal v Real Madrid",
@@ -66,6 +48,18 @@
 "time": "8pm",
 "t": "Liverpool v Porto",
 "comp": "Champions League"
+},
+{
+"s": "2026-12-12",
+"time": "1pm",
+"t": "Ulster v Bayonne",
+"comp": "Challenge Cup"
+},
+{
+"s": "2026-12-12",
+"time": "3pm",
+"t": "Liverpool v Leeds United",
+"comp": "Premier League"
 },
 {
 "s": "2026-12-12",
@@ -87,7 +81,7 @@
 }
 ],
 "blues": {
-"note": "Waterford FC stay in the Premier Division for 2027. League fixtures are due out on 16 December and the season starts on 5 February; first up is a Munster Senior Cup tie on 17 January.",
+"note": "Waterford FC stay in the Premier Division for 2027, and a group led by William Fitzgerald took over the club on 3 December. League fixtures are due out on 16 December and the season starts on 5 February; first up is a Munster Senior Cup tie on 17 January.",
 "fixtures": [
 {
 "s": "2027-01-17",

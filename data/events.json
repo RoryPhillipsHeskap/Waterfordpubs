@@ -266,7 +266,8 @@
 "v": "Bank Lane",
 "s": "2026-12-12",
 "c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/"
+"src": "https://wlrfm.com/whats-on-in-waterford/november-23rd-29th-2026-4537485/",
+"time": "7pm"
 },
 {
 "t": "Christmas Carol Concert",
@@ -724,7 +725,8 @@
 "s": "2026-12-28",
 "c": "Live music",
 "src": "https://songkick.com/metro-areas/35762-ireland-waterford",
-"tix": 1
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Lebowski Duo, then a live DJ",
@@ -1311,6 +1313,68 @@
 "free": 1,
 "d": "Free Winterval afternoon music on the Apple Market stage.",
 "e": "2026-12-23"
+},
+{
+"t": "Winterval Santa and festival cruises on the Barrow Princess",
+"v": "Marina at Adelphi Quay",
+"s": "2026-12-06",
+"c": "Family",
+"time": "11am, 1pm & 3pm",
+"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
+"tix": 1,
+"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm."
+},
+{
+"t": "Winterval Santa and festival cruises on the Barrow Princess",
+"v": "Marina at Adelphi Quay",
+"s": "2026-12-12",
+"c": "Family",
+"time": "11am, 1pm & 3pm",
+"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
+"tix": 1,
+"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
+"e": "2026-12-13"
+},
+{
+"t": "Winterval Santa and festival cruises on the Barrow Princess",
+"v": "Marina at Adelphi Quay",
+"s": "2026-12-19",
+"c": "Family",
+"time": "11am, 1pm & 3pm",
+"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
+"tix": 1,
+"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
+"e": "2026-12-20"
+},
+{
+"t": "Victorian Christmas at the Bishop's Palace",
+"v": "Bishop's Palace",
+"s": "2026-11-13",
+"e": "2026-12-24",
+"c": "Family",
+"src": "https://visitwaterford.com/our-events/victorian-christmas-at-the-bishops-palace",
+"tix": 1,
+"d": "Festive costumed house tour led by the head housekeeper."
+},
+{
+"t": "Children's Christmas Trail at Waterford Treasures",
+"v": "Medieval Museum",
+"s": "2026-11-13",
+"e": "2026-12-24",
+"c": "Family",
+"src": "https://visitwaterford.com/our-events/childrens-christmas-trail-at-waterford-treasures",
+"tix": 1,
+"d": "Clue-solving festive trail through the museums."
+},
+{
+"t": "Santa's Grotto at City Square",
+"v": "City Square Shopping Centre",
+"s": "2026-11-28",
+"e": "2026-12-24",
+"c": "Family",
+"src": "https://visitwaterford.com/our-events/santas-grotto-city-square-waterford-2026",
+"tix": 1,
+"d": "Meet Santa, gift and family photo; online booking only."
 }
 ],
 "weekly": [

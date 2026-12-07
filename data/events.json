@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "events": [
 {
 "t": "Winterval 2026",
@@ -71,89 +71,6 @@
 "time": "2:30pm & 7:30pm",
 "d": "Waterford Panto Society. Tickets €20 to €24.50.",
 "tix": 1
-},
-{
-"t": "Christmas in the City",
-"v": "Garter Lane Arts Centre",
-"s": "2026-12-06",
-"c": "Family",
-"src": "https://garterlane.ie/events/christmas-in-the-city/",
-"time": "1pm & 4pm",
-"d": "City of Music Studios festive showcase. Tickets €13.50.",
-"tix": 1
-},
-{
-"t": "Notable Works: Bach's Christmas Oratorio",
-"v": "St. John's Church",
-"s": "2026-12-06",
-"c": "Live music",
-"src": "https://theatreroyal.ie/event/christmas-oratorio-js-bach/",
-"time": "7:30pm",
-"d": "Theatre Royal external event. Tickets €25.",
-"tix": 1
-},
-{
-"t": "Sounds of the Season",
-"v": "The Apple Market",
-"s": "2026-12-06",
-"time": "1pm",
-"c": "Live music",
-"src": "https://waterfordinyourpocket.com/event/sounds-of-the-season-winterval-2026/",
-"free": 1,
-"d": "Free Winterval afternoon music on the Apple Market stage."
-},
-{
-"t": "Anthony Roche",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-06",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/anthony-roche-65/",
-"time": "4pm"
-},
-{
-"t": "No Hot Ashes Duo",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-06",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/no-hot-ashes-duo-11/",
-"time": "7pm"
-},
-{
-"t": "Winterval Truck & Tractor Parade",
-"v": "Through the city centre",
-"s": "2026-12-06",
-"c": "Family",
-"src": "https://www.theirishroadtrip.com/winterval-waterford/",
-"time": "6pm",
-"d": "Trucks and tractors dressed in Christmas lights."
-},
-{
-"t": "Smurph",
-"v": "Market Bar",
-"s": "2026-12-06",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Movies @ The Reg: Elf",
-"v": "The Reg",
-"s": "2026-12-06",
-"c": "Family",
-"time": "1pm & 3pm",
-"src": "https://winterval.ie/event/movies-the-reg",
-"free": 1,
-"d": "Free Winterval film screenings, no booking needed."
-},
-{
-"t": "Winterval Santa and festival cruises on the Barrow Princess",
-"v": "Marina at Adelphi Quay",
-"s": "2026-12-06",
-"c": "Family",
-"time": "11am, 1pm & 3pm",
-"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
-"tix": 1,
-"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm."
 },
 {
 "t": "John Mullins",

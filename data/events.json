@@ -1340,65 +1340,73 @@
 "v": "Theatre Royal",
 "s": "2027-02-19",
 "c": "Comedy",
-"src": "https://www.stereoboard.com/deirdre-okane-tickets/waterford",
-"tix": 1
+"src": "https://theatreroyal.ie/event/deirdre-okane-all-the-rage/",
+"tix": 1,
+"time": "7:30pm"
 },
 {
 "t": "Deirdre O'Kane: All The Rage",
 "v": "Theatre Royal",
 "s": "2027-02-20",
 "c": "Comedy",
-"src": "https://www.stereoboard.com/deirdre-okane-tickets/waterford",
-"tix": 1
+"src": "https://theatreroyal.ie/event/deirdre-okane-all-the-rage/",
+"tix": 1,
+"time": "7:30pm"
 },
 {
 "t": "Murder Trial Tonight V: Death In The Family",
 "v": "Theatre Royal",
 "s": "2027-03-09",
 "c": "Theatre",
-"src": "https://www.stereoboard.com/murder-trial-tonight-tickets/waterford",
-"tix": 1
+"src": "https://theatreroyal.ie/event/murder-trial-tonight-v/",
+"tix": 1,
+"time": "7:30pm"
 },
 {
 "t": "Emma Doran",
 "v": "Theatre Royal",
 "s": "2027-04-03",
 "c": "Comedy",
-"src": "https://www.stereoboard.com/emma-doran-tickets/waterford",
-"tix": 1
+"src": "https://theatreroyal.ie/event/emma-doran-2027/",
+"tix": 1,
+"time": "7:30pm"
 },
 {
 "t": "Jarlath Regan: Craic Pot",
 "v": "Theatre Royal",
-"s": "2027-04-09",
+"s": "2027-04-08",
 "c": "Comedy",
-"src": "https://www.stereoboard.com/jarlath-regan-tickets/waterford/2027-04-09",
-"tix": 1
+"src": "https://theatreroyal.ie/event/jarlath-regan-craicpot/",
+"tix": 1,
+"e": "2027-04-09",
+"time": "8pm"
 },
 {
 "t": "Gary Delaney",
 "v": "Theatre Royal",
 "s": "2027-05-07",
 "c": "Comedy",
-"src": "https://www.stereoboard.com/venues/waterford/theatre-royal",
-"tix": 1
+"src": "https://theatreroyal.ie/event/gary-delaney/",
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Ruby Wax",
 "v": "Theatre Royal",
 "s": "2027-05-28",
 "c": "Comedy",
-"src": "https://www.stereoboard.com/venues/waterford/theatre-royal",
-"tix": 1
+"src": "https://theatreroyal.ie/event/ruby-wax/",
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Steve Steinman: Bat Out of Hell 50th anniversary concert",
 "v": "Theatre Royal",
 "s": "2027-06-12",
 "e": "2027-06-13",
-"time": "7:30pm",
+"time": "8pm",
 "c": "Live music",
-"src": "https://www.ents24.com/waterford-events/theatre-royal-waterford/steve-steinmans-fuel-injected-magic-50th-anniversary-concert-celebrating-meat-loafs-iconic-album-of-bat-out-of-hell/7453836",
+"src": "https://theatreroyal.ie/event/bat-50th-anniversary/",
 "tix": 1
 },
 {
@@ -1428,6 +1436,466 @@
 "c": "Family",
 "src": "https://thereg.ie/venue/the-reg-waterford/page/2/",
 "d": "Christmas film screenings."
+},
+{
+"t": "Legends of the 60's Show",
+"v": "Theatre Royal",
+"s": "2027-02-05",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/legends-of-the-60s-show/",
+"tix": 1
+},
+{
+"t": "Enya Martin: Acting The Divil",
+"v": "Theatre Royal",
+"s": "2027-02-06",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/enya-martin/",
+"tix": 1
+},
+{
+"t": "Cormac Begley",
+"v": "Theatre Royal",
+"s": "2027-02-11",
+"time": "8pm",
+"c": "Trad",
+"src": "https://theatreroyal.ie/event/cormac-begley/",
+"tix": 1
+},
+{
+"t": "Gearóid Farrelly: No Pressure",
+"v": "Theatre Royal",
+"s": "2027-02-12",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/gearoid-farrelly-no-pressure/",
+"tix": 1
+},
+{
+"t": "Tommy Fleming: The Encore Tour",
+"v": "Theatre Royal",
+"s": "2027-02-13",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/tommy-fleming/",
+"tix": 1
+},
+{
+"t": "Eddi Reader",
+"v": "Theatre Royal",
+"s": "2027-02-14",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/eddi-reader/",
+"tix": 1
+},
+{
+"t": "Onóir Live in Concert",
+"v": "Theatre Royal",
+"s": "2027-02-18",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/onoir-live-in-concert/",
+"tix": 1
+},
+{
+"t": "Imelda May: Raised on Songs & Stories, The Lock In",
+"v": "Theatre Royal",
+"s": "2027-02-24",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/imelda-may/",
+"tix": 1
+},
+{
+"t": "A Head Full of Dreams",
+"v": "Theatre Royal",
+"s": "2027-02-25",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/a-head-full-of-dreams/",
+"tix": 1
+},
+{
+"t": "Reeling In The Showband Years",
+"v": "Theatre Royal",
+"s": "2027-02-26",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/reeling-in-the-showband-years/",
+"tix": 1
+},
+{
+"t": "Andrew Lloyd Webber & Beyond",
+"v": "Theatre Royal",
+"s": "2027-02-27",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/andrew-lloyd-webber-beyond/",
+"tix": 1
+},
+{
+"t": "Fionn Regan: Berlin, Berlin",
+"v": "Theatre Royal",
+"s": "2027-03-02",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/fionn-regan-berlin-berlin/",
+"tix": 1
+},
+{
+"t": "Neil Delamere: Neil's On Wheels",
+"v": "Theatre Royal",
+"s": "2027-03-05",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/neil-delamere/",
+"tix": 1
+},
+{
+"t": "Dubliner: The Luke Kelly Story",
+"v": "Theatre Royal",
+"s": "2027-03-06",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/luke-kelly/",
+"tix": 1
+},
+{
+"t": "Forgotten by Pat Kinevane",
+"v": "Theatre Royal",
+"s": "2027-03-11",
+"time": "8pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/forgotten-by-pat-kinevane/",
+"tix": 1
+},
+{
+"t": "Scullion",
+"v": "Theatre Royal",
+"s": "2027-03-12",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/scullion/",
+"tix": 1
+},
+{
+"t": "The Sleeping Beauty",
+"v": "Theatre Royal",
+"s": "2027-03-13",
+"time": "3pm & 8pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/the-sleeping-beauty/",
+"tix": 1
+},
+{
+"t": "The Mersey Beatles",
+"v": "Theatre Royal",
+"s": "2027-03-14",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/the-mersey-beatles-sgt-pepper/",
+"tix": 1
+},
+{
+"t": "An Evening with Liverpool Legend Robbie Fowler",
+"v": "Theatre Royal",
+"s": "2027-03-19",
+"time": "7:30pm",
+"c": "Talks",
+"src": "https://theatreroyal.ie/event/liverpool-legend-robbie-fowler/",
+"tix": 1
+},
+{
+"t": "Rory's Stories: The Good Ol' Days",
+"v": "Theatre Royal",
+"s": "2027-03-20",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/rorys-stories/",
+"tix": 1
+},
+{
+"t": "The Vintage Explosion",
+"v": "Theatre Royal",
+"s": "2027-03-21",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/the-vintage-explosion/",
+"tix": 1
+},
+{
+"t": "Bed Among The Lentils by Alan Bennett",
+"v": "Theatre Royal",
+"s": "2027-03-24",
+"time": "8pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/bed-among-the-lentils/",
+"tix": 1
+},
+{
+"t": "Frankie Gavin & De Dannan 50th Anniversary",
+"v": "Theatre Royal",
+"s": "2027-03-27",
+"time": "8pm",
+"c": "Trad",
+"src": "https://theatreroyal.ie/event/frankie-gavin-de-dannan/",
+"tix": 1
+},
+{
+"t": "Remembering Joe: 20th Anniversary Tour",
+"v": "Theatre Royal",
+"s": "2027-04-02",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/remembering-joe/",
+"tix": 1
+},
+{
+"t": "Nashville Live",
+"v": "Theatre Royal",
+"s": "2027-04-04",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/nashville-live/",
+"tix": 1
+},
+{
+"t": "The Piano Man: Elton John & Billy Joel, A Live Celebration",
+"v": "Theatre Royal",
+"s": "2027-04-10",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/the-piano-man/",
+"tix": 1
+},
+{
+"t": "The Misadventures of the 3 Little Pigs",
+"v": "Theatre Royal",
+"s": "2027-04-11",
+"time": "2:30pm",
+"c": "Family",
+"src": "https://theatreroyal.ie/event/the-3-little-pigs/",
+"tix": 1
+},
+{
+"t": "The Maestro and the Mosquita",
+"v": "Theatre Royal",
+"s": "2027-04-14",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/the-maestro-and-the-mosquita/",
+"tix": 1
+},
+{
+"t": "The Whistlin' Donkeys",
+"v": "Theatre Royal",
+"s": "2027-04-16",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/the-whistlin-donkeys/",
+"tix": 1
+},
+{
+"t": "Hit The Road Jack Lukeman",
+"v": "Theatre Royal",
+"s": "2027-04-17",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/jack-lukeman/",
+"tix": 1
+},
+{
+"t": "Omega Three Orchestra",
+"v": "Theatre Royal",
+"s": "2027-04-22",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/omega-three-orchestra/",
+"tix": 1
+},
+{
+"t": "Sharon Shannon",
+"v": "Theatre Royal",
+"s": "2027-04-23",
+"time": "8pm",
+"c": "Trad",
+"src": "https://theatreroyal.ie/event/sharon-shannon/",
+"tix": 1
+},
+{
+"t": "Jekyll & Hyde",
+"v": "Theatre Royal",
+"s": "2027-04-27",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/wms-jekyll-hyde/",
+"tix": 1,
+"e": "2027-05-01"
+},
+{
+"t": "Harvest: A Tribute To Neil Young",
+"v": "Theatre Royal",
+"s": "2027-05-08",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/harvest-neil-young/",
+"tix": 1
+},
+{
+"t": "HERstory: The Katie Taylor Story",
+"v": "Theatre Royal",
+"s": "2027-05-11",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/herstory-katie-taylor/",
+"tix": 1
+},
+{
+"t": "The White Horse Guitar Club",
+"v": "Theatre Royal",
+"s": "2027-05-14",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/the-white-horse-guitar-club/",
+"tix": 1
+},
+{
+"t": "The Love Hungry Farmer by John B Keane",
+"v": "Theatre Royal",
+"s": "2027-05-15",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/the-love-hungry-farmer/",
+"tix": 1
+},
+{
+"t": "Tango Passion with Anton Jablokov & Friends",
+"v": "Theatre Royal",
+"s": "2027-05-27",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/tango-passion/",
+"tix": 1
+},
+{
+"t": "Pam Ayres: Doggedly Onward, A Life in Poems",
+"v": "Theatre Royal",
+"s": "2027-05-30",
+"time": "3pm",
+"c": "Talks",
+"src": "https://theatreroyal.ie/event/pam-ayres/",
+"tix": 1
+},
+{
+"t": "Dr Richard Shepherd: Unnatural Causes",
+"v": "Theatre Royal",
+"s": "2027-06-03",
+"time": "7:30pm",
+"c": "Talks",
+"src": "https://theatreroyal.ie/event/dr-richard-shepherd/",
+"tix": 1
+},
+{
+"t": "Anne Gildea: You're Welcome",
+"v": "Theatre Royal",
+"s": "2027-06-04",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/anne-gildea/",
+"tix": 1
+},
+{
+"t": "Chris Kent: That's All I Need Now!",
+"v": "Theatre Royal",
+"s": "2027-06-05",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/chris-kent-2027/",
+"tix": 1
+},
+{
+"t": "Icons of the 70's Show",
+"v": "Theatre Royal",
+"s": "2027-06-06",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/icons-of-the-70s-show/",
+"tix": 1
+},
+{
+"t": "Risteárd Cooper: Out of His Head",
+"v": "Theatre Royal",
+"s": "2027-06-11",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/risteard-cooper/",
+"tix": 1
+},
+{
+"t": "Vladimir Jablokov: One Night in Vienna",
+"v": "Theatre Royal",
+"s": "2027-06-25",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/vladimir-one-night-in-vienna/",
+"tix": 1
+},
+{
+"t": "Declan O'Rourke: Oceanic",
+"v": "Theatre Royal",
+"s": "2027-09-30",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/declan-orourke/",
+"tix": 1
+},
+{
+"t": "Showdown: The E.L.O. Experience 2027",
+"v": "Theatre Royal",
+"s": "2027-10-02",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/the-elo-experience-2027/",
+"tix": 1
+},
+{
+"t": "An Evening With Dana: The Original Derry Girl",
+"v": "Theatre Royal",
+"s": "2027-10-07",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/an-evening-with-dana/",
+"tix": 1
+},
+{
+"t": "David McSavage: Says I To You",
+"v": "Theatre Royal",
+"s": "2027-10-22",
+"time": "8pm",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/david-mcsavage/",
+"tix": 1
+},
+{
+"t": "Jurassic Wild: The Musical Adventure",
+"v": "Theatre Royal",
+"s": "2027-10-31",
+"time": "12pm & 4pm",
+"c": "Family",
+"src": "https://theatreroyal.ie/event/jurassic-wild-musical-adventure/",
+"tix": 1
+},
+{
+"t": "Hothouse Flowers",
+"v": "Theatre Royal",
+"s": "2027-11-26",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
+"tix": 1
 }
 ],
 "weekly": [

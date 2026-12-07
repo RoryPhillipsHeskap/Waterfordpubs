@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-06",
+"updated": "2026-12-07",
 "fixtures": [
-{
-"s": "2026-12-06",
-"time": "1:30pm",
-"t": "Nemo Rangers v Rathgormack",
-"comp": "Munster Club Football Final"
-},
-{
-"s": "2026-12-06",
-"time": "2pm",
-"t": "Newcastle United v Sunderland",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-06",
-"time": "4:30pm",
-"t": "Tottenham Hotspur v Arsenal",
-"comp": "Premier League"
-},
 {
 "s": "2026-12-08",
 "time": "8pm",
@@ -77,6 +59,12 @@
 "s": "2026-12-12",
 "time": "8pm",
 "t": "Bristol Bears v Munster",
+"comp": "Champions Cup"
+},
+{
+"s": "2026-12-13",
+"time": "1pm",
+"t": "Exeter Chiefs v Connacht",
 "comp": "Champions Cup"
 }
 ],

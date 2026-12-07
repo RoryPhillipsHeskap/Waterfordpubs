@@ -1896,6 +1896,24 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
 "tix": 1
+},
+{
+"t": "Studio 54 Christmas Disco Brunch",
+"v": "The Granville Hotel (Trinity Suite)",
+"s": "2026-12-19",
+"time": "1pm",
+"c": "DJ",
+"src": "https://allevents.in/waterford/all",
+"d": "Disco-themed festive brunch party."
+},
+{
+"t": "Civic Carol Service",
+"v": "Cathedral Square",
+"s": "2026-12-20",
+"time": "4pm",
+"c": "Live music",
+"src": "https://allevents.in/waterford/all",
+"d": "Cathedral Choir, Waterford City Brass and readings."
 }
 ],
 "weekly": [

@@ -149,7 +149,8 @@
 "s": "2026-12-09",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/liam-o-maonlai-ronan-o-snodaigh/",
-"time": "8pm"
+"time": "8pm",
+"d": "Sold out."
 },
 {
 "t": "Oisin",
@@ -277,7 +278,8 @@
 "s": "2026-12-11",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/liam-o-maonlai-ronan-o-snodaigh-2/",
-"time": "8pm"
+"time": "8pm",
+"d": "Sold out."
 },
 {
 "t": "Dean Hayes, then DJ Mini",
@@ -1407,6 +1409,25 @@
 "c": "Live music",
 "src": "https://www.discoverireland.ie/waterford/a-vision-of-elvis-starring-rob-kingsley-waterford",
 "tix": 1
+},
+{
+"t": "Movies @ The Reg: Home Alone",
+"v": "The Reg",
+"s": "2026-12-12",
+"e": "2026-12-13",
+"time": "1pm & 3pm",
+"c": "Family",
+"src": "https://thereg.ie/venue/the-reg-waterford/",
+"d": "Christmas film screenings; extra 5pm showing on Sunday."
+},
+{
+"t": "Movies @ The Reg: Home Alone",
+"v": "The Reg",
+"s": "2026-12-20",
+"time": "1pm, 3pm & 5pm",
+"c": "Family",
+"src": "https://thereg.ie/venue/the-reg-waterford/page/2/",
+"d": "Christmas film screenings."
 }
 ],
 "weekly": [

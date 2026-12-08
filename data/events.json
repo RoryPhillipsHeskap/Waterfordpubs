@@ -69,7 +69,7 @@
 "src": "https://theatreroyal.ticketsolve.com/ticketbooth/shows/873666941/events/128662185",
 "e": "2026-12-30",
 "time": "2:30pm & 7:30pm",
-"d": "Waterford Panto Society. Tickets €20 to €24.50.",
+"d": "Waterford Panto Society. Tickets €20 to €24.50. Selling fast.",
 "tix": 1
 },
 {
@@ -1261,6 +1261,17 @@
 "src": "https://waterfordfc.ie/",
 "time": "2pm",
 "d": "Munster Senior Cup tie."
+},
+{
+"t": "The Shakespeare Review 2027: Othello (schools performances)",
+"v": "Theatre Royal",
+"s": "2027-01-19",
+"e": "2027-01-22",
+"c": "Theatre",
+"time": "10am & 12:30pm",
+"d": "Daytime performances for schools.",
+"tix": 1,
+"src": "https://theatreroyal.ie/"
 },
 {
 "t": "Othello by Night",

@@ -118,6 +118,14 @@
 "src": "https://livemusicwaterford.com/events-page/"
 },
 {
+"t": "Open Mic",
+"v": "Tully's Bar",
+"s": "2026-12-08",
+"c": "Live music",
+"time": "7:30pm",
+"src": "https://livemusicwaterford.com/events/open-mic-8/"
+},
+{
 "t": "Liam Ó Maonlaí & Rónán Ó Snodaigh",
 "v": "The Seantí",
 "s": "2026-12-09",
@@ -281,6 +289,15 @@
 "src": "https://livemusicwaterford.com/events-page/"
 },
 {
+"t": "Slainnte",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-11",
+"c": "Live music",
+"time": "8:30pm",
+"d": "Part of the Winterval weekend music.",
+"src": "https://livemusicwaterford.com/events/slainnte-30/"
+},
+{
 "t": "Huartan (Upstairs)",
 "v": "Bank Lane",
 "s": "2026-12-12",
@@ -414,6 +431,25 @@
 "e": "2026-12-13"
 },
 {
+"t": "Movies @ The Reg: Home Alone",
+"v": "The Reg",
+"s": "2026-12-12",
+"e": "2026-12-13",
+"time": "1pm & 3pm",
+"c": "Family",
+"src": "https://thereg.ie/venue/the-reg-waterford/",
+"d": "Christmas film screenings; extra 5pm showing on Sunday."
+},
+{
+"t": "Highland Paddies",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-12",
+"c": "Live music",
+"time": "8:30pm",
+"d": "Part of the Winterval weekend music.",
+"src": "https://livemusicwaterford.com/events/highland-paddies-7/"
+},
+{
 "t": "Tequila Sunrise",
 "v": "The Hub",
 "s": "2026-12-13",
@@ -446,6 +482,15 @@
 "c": "Live music",
 "time": "11pm",
 "src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Anthony Roche",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-13",
+"c": "Live music",
+"time": "5pm",
+"d": "Part of the Winterval weekend music.",
+"src": "https://livemusicwaterford.com/events/anthony-roche-68/"
 },
 {
 "t": "Oh Night Divine with Glenn Murphy",
@@ -698,6 +743,15 @@
 "e": "2026-12-20"
 },
 {
+"t": "Studio 54 Christmas Disco Brunch",
+"v": "The Granville Hotel (Trinity Suite)",
+"s": "2026-12-19",
+"time": "1pm",
+"c": "DJ",
+"src": "https://allevents.in/waterford/all",
+"d": "Disco-themed festive brunch party."
+},
+{
 "t": "Winter Songs, Winter Stories",
 "v": "GOMA Gallery of Modern Art",
 "s": "2026-12-20",
@@ -749,6 +803,24 @@
 "c": "Live music",
 "time": "11pm",
 "src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Movies @ The Reg: Home Alone",
+"v": "The Reg",
+"s": "2026-12-20",
+"time": "1pm, 3pm & 5pm",
+"c": "Family",
+"src": "https://thereg.ie/venue/the-reg-waterford/page/2/",
+"d": "Christmas film screenings."
+},
+{
+"t": "Civic Carol Service",
+"v": "Cathedral Square",
+"s": "2026-12-20",
+"time": "4pm",
+"c": "Live music",
+"src": "https://allevents.in/waterford/all",
+"d": "Cathedral Choir, Waterford City Brass and readings."
 },
 {
 "t": "Baby Root",
@@ -1118,7 +1190,8 @@
 "s": "2027-01-08",
 "c": "Live music",
 "time": "8pm",
-"src": "https://livemusicwaterford.com/events-page/"
+"src": "https://livemusicwaterford.com/events/sean-keane-2/",
+"d": "Sold out."
 },
 {
 "t": "Keep it Tight",
@@ -1310,108 +1383,6 @@
 "src": "https://www.eventbrite.com/e/verboten-berlin-x-yannek-maunz-evan-miles-governess-dj-tickets-2004548813462"
 },
 {
-"t": "Deirdre O'Kane: All The Rage",
-"v": "Theatre Royal",
-"s": "2027-02-19",
-"c": "Comedy",
-"src": "https://theatreroyal.ie/event/deirdre-okane-all-the-rage/",
-"tix": 1,
-"time": "7:30pm"
-},
-{
-"t": "Deirdre O'Kane: All The Rage",
-"v": "Theatre Royal",
-"s": "2027-02-20",
-"c": "Comedy",
-"src": "https://theatreroyal.ie/event/deirdre-okane-all-the-rage/",
-"tix": 1,
-"time": "7:30pm"
-},
-{
-"t": "Murder Trial Tonight V: Death In The Family",
-"v": "Theatre Royal",
-"s": "2027-03-09",
-"c": "Theatre",
-"src": "https://theatreroyal.ie/event/murder-trial-tonight-v/",
-"tix": 1,
-"time": "7:30pm"
-},
-{
-"t": "Emma Doran",
-"v": "Theatre Royal",
-"s": "2027-04-03",
-"c": "Comedy",
-"src": "https://theatreroyal.ie/event/emma-doran-2027/",
-"tix": 1,
-"time": "7:30pm"
-},
-{
-"t": "Jarlath Regan: Craic Pot",
-"v": "Theatre Royal",
-"s": "2027-04-08",
-"c": "Comedy",
-"src": "https://theatreroyal.ie/event/jarlath-regan-craicpot/",
-"tix": 1,
-"e": "2027-04-09",
-"time": "8pm"
-},
-{
-"t": "Gary Delaney",
-"v": "Theatre Royal",
-"s": "2027-05-07",
-"c": "Comedy",
-"src": "https://theatreroyal.ie/event/gary-delaney/",
-"tix": 1,
-"time": "8pm"
-},
-{
-"t": "Ruby Wax",
-"v": "Theatre Royal",
-"s": "2027-05-28",
-"c": "Comedy",
-"src": "https://theatreroyal.ie/event/ruby-wax/",
-"tix": 1,
-"time": "8pm"
-},
-{
-"t": "Steve Steinman: Bat Out of Hell 50th anniversary concert",
-"v": "Theatre Royal",
-"s": "2027-06-12",
-"e": "2027-06-13",
-"time": "8pm",
-"c": "Live music",
-"src": "https://theatreroyal.ie/event/bat-50th-anniversary/",
-"tix": 1
-},
-{
-"t": "A Vision of Elvis starring Rob Kingsley",
-"v": "Theatre Royal",
-"s": "2027-08-21",
-"time": "7:30pm",
-"c": "Live music",
-"src": "https://www.discoverireland.ie/waterford/a-vision-of-elvis-starring-rob-kingsley-waterford",
-"tix": 1
-},
-{
-"t": "Movies @ The Reg: Home Alone",
-"v": "The Reg",
-"s": "2026-12-12",
-"e": "2026-12-13",
-"time": "1pm & 3pm",
-"c": "Family",
-"src": "https://thereg.ie/venue/the-reg-waterford/",
-"d": "Christmas film screenings; extra 5pm showing on Sunday."
-},
-{
-"t": "Movies @ The Reg: Home Alone",
-"v": "The Reg",
-"s": "2026-12-20",
-"time": "1pm, 3pm & 5pm",
-"c": "Family",
-"src": "https://thereg.ie/venue/the-reg-waterford/page/2/",
-"d": "Christmas film screenings."
-},
-{
 "t": "Legends of the 60's Show",
 "v": "Theatre Royal",
 "s": "2027-02-05",
@@ -1428,6 +1399,16 @@
 "c": "Comedy",
 "src": "https://theatreroyal.ie/event/enya-martin/",
 "tix": 1
+},
+{
+"t": "Brian Kennedy",
+"v": "The Seantí",
+"s": "2027-02-06",
+"c": "Live music",
+"time": "8pm",
+"d": "Tickets €30.",
+"tix": 1,
+"src": "https://livemusicwaterford.com/events/brian-kennedy-3/"
 },
 {
 "t": "Cormac Begley",
@@ -1473,6 +1454,24 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/onoir-live-in-concert/",
 "tix": 1
+},
+{
+"t": "Deirdre O'Kane: All The Rage",
+"v": "Theatre Royal",
+"s": "2027-02-19",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/deirdre-okane-all-the-rage/",
+"tix": 1,
+"time": "7:30pm"
+},
+{
+"t": "Deirdre O'Kane: All The Rage",
+"v": "Theatre Royal",
+"s": "2027-02-20",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/deirdre-okane-all-the-rage/",
+"tix": 1,
+"time": "7:30pm"
 },
 {
 "t": "Imelda May: Raised on Songs & Stories, The Lock In",
@@ -1536,6 +1535,15 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/luke-kelly/",
 "tix": 1
+},
+{
+"t": "Murder Trial Tonight V: Death In The Family",
+"v": "Theatre Royal",
+"s": "2027-03-09",
+"c": "Theatre",
+"src": "https://theatreroyal.ie/event/murder-trial-tonight-v/",
+"tix": 1,
+"time": "7:30pm"
 },
 {
 "t": "Forgotten by Pat Kinevane",
@@ -1628,6 +1636,15 @@
 "tix": 1
 },
 {
+"t": "Emma Doran",
+"v": "Theatre Royal",
+"s": "2027-04-03",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/emma-doran-2027/",
+"tix": 1,
+"time": "7:30pm"
+},
+{
 "t": "Nashville Live",
 "v": "Theatre Royal",
 "s": "2027-04-04",
@@ -1635,6 +1652,16 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/nashville-live/",
 "tix": 1
+},
+{
+"t": "Jarlath Regan: Craic Pot",
+"v": "Theatre Royal",
+"s": "2027-04-08",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/jarlath-regan-craicpot/",
+"tix": 1,
+"e": "2027-04-09",
+"time": "8pm"
 },
 {
 "t": "The Piano Man: Elton John & Billy Joel, A Live Celebration",
@@ -1710,6 +1737,15 @@
 "e": "2027-05-01"
 },
 {
+"t": "Gary Delaney",
+"v": "Theatre Royal",
+"s": "2027-05-07",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/gary-delaney/",
+"tix": 1,
+"time": "8pm"
+},
+{
 "t": "Harvest: A Tribute To Neil Young",
 "v": "Theatre Royal",
 "s": "2027-05-08",
@@ -1753,6 +1789,15 @@
 "c": "Theatre",
 "src": "https://theatreroyal.ie/event/tango-passion/",
 "tix": 1
+},
+{
+"t": "Ruby Wax",
+"v": "Theatre Royal",
+"s": "2027-05-28",
+"c": "Comedy",
+"src": "https://theatreroyal.ie/event/ruby-wax/",
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Pam Ayres: Doggedly Onward, A Life in Poems",
@@ -1809,12 +1854,31 @@
 "tix": 1
 },
 {
+"t": "Steve Steinman: Bat Out of Hell 50th anniversary concert",
+"v": "Theatre Royal",
+"s": "2027-06-12",
+"e": "2027-06-13",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/bat-50th-anniversary/",
+"tix": 1
+},
+{
 "t": "Vladimir Jablokov: One Night in Vienna",
 "v": "Theatre Royal",
 "s": "2027-06-25",
 "time": "7:30pm",
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/vladimir-one-night-in-vienna/",
+"tix": 1
+},
+{
+"t": "A Vision of Elvis starring Rob Kingsley",
+"v": "Theatre Royal",
+"s": "2027-08-21",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://www.discoverireland.ie/waterford/a-vision-of-elvis-starring-rob-kingsley-waterford",
 "tix": 1
 },
 {
@@ -1870,24 +1934,6 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
 "tix": 1
-},
-{
-"t": "Studio 54 Christmas Disco Brunch",
-"v": "The Granville Hotel (Trinity Suite)",
-"s": "2026-12-19",
-"time": "1pm",
-"c": "DJ",
-"src": "https://allevents.in/waterford/all",
-"d": "Disco-themed festive brunch party."
-},
-{
-"t": "Civic Carol Service",
-"v": "Cathedral Square",
-"s": "2026-12-20",
-"time": "4pm",
-"c": "Live music",
-"src": "https://allevents.in/waterford/all",
-"d": "Cathedral Choir, Waterford City Brass and readings."
 }
 ],
 "weekly": [

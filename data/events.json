@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-07",
+"updated": "2026-12-08",
 "events": [
 {
 "t": "Winterval 2026",
@@ -71,32 +71,6 @@
 "time": "2:30pm & 7:30pm",
 "d": "Waterford Panto Society. Tickets €20 to €24.50.",
 "tix": 1
-},
-{
-"t": "John Mullins",
-"v": "Uisce Beatha",
-"s": "2026-12-07",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/john-mullins-100/",
-"time": "9pm"
-},
-{
-"t": "Baz Luhrmann's Romeo + Juliet: film screening",
-"v": "Theatre Royal",
-"s": "2026-12-07",
-"c": "Theatre",
-"src": "https://theatreroyal.ie/event/baz-luhrmann-romeo-juliet/",
-"time": "7:30pm",
-"d": "Presented by Shakespeare Squared. Tickets €10.",
-"tix": 1
-},
-{
-"t": "Open music and trad session",
-"v": "Katty Barry's",
-"s": "2026-12-07",
-"c": "Trad",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events-page/"
 },
 {
 "t": "Festive Calligraphy Workshop",

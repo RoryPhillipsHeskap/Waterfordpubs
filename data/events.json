@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-08",
+"updated": "2026-12-09",
 "events": [
 {
 "t": "Winterval 2026",
@@ -73,24 +73,6 @@
 "tix": 1
 },
 {
-"t": "Festive Calligraphy Workshop",
-"v": "Bishop's Palace",
-"s": "2026-12-08",
-"c": "Workshops",
-"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026",
-"time": "11am"
-},
-{
-"t": "A Little Room Presents: Class Fool",
-"v": "Garter Lane Arts Centre",
-"s": "2026-12-08",
-"c": "Theatre",
-"src": "https://garterlane.ie/events/a-little-room-presents-class-fool/",
-"time": "6pm",
-"d": "Theatrical experience in A Little Room studio.",
-"free": 1
-},
-{
 "t": "Lindsay LeBlanc glass workshops and open studio",
 "v": "Garter Lane Arts Centre",
 "s": "2026-12-08",
@@ -98,32 +80,6 @@
 "c": "Workshops",
 "src": "https://garterlane.ie/",
 "d": "One-to-one glass workshops €30; open studio free."
-},
-{
-"t": "Phil Coulter: Gold & Silver Days",
-"v": "Theatre Royal",
-"s": "2026-12-08",
-"c": "Live music",
-"src": "https://theatreroyal.ie/",
-"time": "7:30pm",
-"d": "Tickets €42.50.",
-"tix": 1
-},
-{
-"t": "Open music and trad session",
-"v": "Katty Barry's",
-"s": "2026-12-08",
-"c": "Trad",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Open Mic",
-"v": "Tully's Bar",
-"s": "2026-12-08",
-"c": "Live music",
-"time": "7:30pm",
-"src": "https://livemusicwaterford.com/events/open-mic-8/"
 },
 {
 "t": "Liam Ó Maonlaí & Rónán Ó Snodaigh",

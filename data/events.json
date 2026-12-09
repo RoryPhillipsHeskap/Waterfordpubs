@@ -73,6 +73,15 @@
 "tix": 1
 },
 {
+"t": "Pick Your Christmas: festive film screenings",
+"v": "Garter Lane Arts Centre",
+"s": "2026-12-05",
+"e": "2026-12-19",
+"c": "Family",
+"src": "https://www.garterlane.ie/events",
+"tix": 1
+},
+{
 "t": "Lindsay LeBlanc glass workshops and open studio",
 "v": "Garter Lane Arts Centre",
 "s": "2026-12-08",
@@ -337,6 +346,15 @@
 "tix": 1
 },
 {
+"t": "Disney's A Christmas Carol (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2026-12-12",
+"c": "Family",
+"time": "2pm",
+"src": "https://www.garterlane.ie/events",
+"tix": 1
+},
+{
 "t": "Live music",
 "v": "Katty Barry's",
 "s": "2026-12-12",
@@ -511,7 +529,7 @@
 "s": "2026-12-14",
 "e": "2026-12-15",
 "c": "Live music",
-"src": "https://theatreroyal.ie/",
+"src": "https://theatreroyal.ie/event/glenn-murphy/",
 "time": "8pm",
 "d": "Tickets €25.",
 "tix": 1
@@ -679,6 +697,15 @@
 "c": "DJ",
 "src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
 "time": "10pm",
+"tix": 1
+},
+{
+"t": "Ebenezer (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2026-12-19",
+"c": "Theatre",
+"time": "7:30pm",
+"src": "https://www.garterlane.ie/events",
 "tix": 1
 },
 {
@@ -1260,6 +1287,15 @@
 "d": "Munster Senior Cup tie."
 },
 {
+"t": "The Shining (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-01-19",
+"c": "Theatre",
+"time": "7:30pm",
+"src": "https://www.garterlane.ie/events",
+"tix": 1
+},
+{
 "t": "The Shakespeare Review 2027: Othello (schools performances)",
 "v": "Theatre Royal",
 "s": "2027-01-19",
@@ -1268,7 +1304,7 @@
 "time": "10am & 12:30pm",
 "d": "Daytime performances for schools.",
 "tix": 1,
-"src": "https://theatreroyal.ie/"
+"src": "https://theatreroyal.ie/shows/"
 },
 {
 "t": "Othello by Night",
@@ -1413,6 +1449,15 @@
 "time": "8pm",
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/legends-of-the-60s-show/",
+"tix": 1
+},
+{
+"t": "OFFSPRING (A Modern Frankenstein)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-06",
+"c": "Theatre",
+"time": "8pm",
+"src": "https://www.garterlane.ie/events",
 "tix": 1
 },
 {

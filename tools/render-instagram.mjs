@@ -47,5 +47,10 @@ await new Promise((resolve, reject) => execFile("google-chrome", ["--headless=ne
   "--virtual-time-budget=8000", "--window-size=1080,1350", "--screenshot=" + png, url], { timeout: 90000 }, (err) => (fs.existsSync(png) ? resolve() : reject(err || new Error("no screenshot")))));
 server.close();
 execFileSync("python3", ["-c", "import sys;from PIL import Image;Image.open(sys.argv[1]).convert('RGB').save(sys.argv[2],quality=88,optimize=True)", png, out]);
+// Instagram stories are 9:16 and crop a 4:5 picture at both sides, so also save a story copy:
+// the whole picture centred on a 1080x1920 background of its own edge colour (<name>-story.jpg).
+const story = out.replace(/\.jpe?g$/i, "") + "-story.jpg";
+execFileSync("python3", ["-c", "import sys;from PIL import Image;im=Image.open(sys.argv[1]).convert('RGB');w,h=im.size;bg=Image.new('RGB',(1080,1920),im.getpixel((2,h-3)));bg.paste(im,(0,(1920-h)//2));bg.save(sys.argv[2],quality=88,optimize=True)", png, story]);
+console.log("Saved " + story);
 fs.unlinkSync(png);
 console.log("Saved " + out);

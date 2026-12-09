@@ -90,8 +90,11 @@ Schedule both posts for 17:00 Irish time (post straight away if 17:00 has passed
 
 ## E. Instagram Story (every day something was posted)
 
-After the feed post is scheduled, also schedule the first image as an Instagram **story**
-(`mediaType` "story") for the same time, with no caption. If this fails, do not retry and do not treat the
+After the feed post is scheduled, also schedule the first image's **story copy** as an Instagram **story**
+(`mediaType` "story") for the same time, with no caption. The renderer saves it beside each image as
+`<name>-story.jpg` (for example `instagram-today-story.jpg`, `weekend-1-story.jpg`): the whole picture on a
+tall 9:16 background, so Instagram does not cut off the sides. Never use the 4:5 feed image itself as a story,
+and commit the story copy with the other images. Read it before posting: nothing cut off at either side. If this fails, do not retry and do not treat the
 day as failed; mention it in the report.
 
 ## F. Report

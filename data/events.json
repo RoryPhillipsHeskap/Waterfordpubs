@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09",
+"updated": "2026-12-10",
 "events": [
 {
 "t": "Winterval 2026",
@@ -89,31 +89,6 @@
 "c": "Workshops",
 "src": "https://garterlane.ie/",
 "d": "One-to-one glass workshops €30; open studio free."
-},
-{
-"t": "Oisin",
-"v": "Market Bar",
-"s": "2026-12-09",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Liam Ó Maonlaí & Rónán Ó Snodaigh",
-"v": "The Seantí",
-"s": "2026-12-09",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/liam-o-maonlai-ronan-o-snodaigh/",
-"time": "8pm",
-"d": "Sold out."
-},
-{
-"t": "Tully's Trad Session",
-"v": "Tully's Bar",
-"s": "2026-12-09",
-"c": "Trad",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events/tullys-trad-session-26/"
 },
 {
 "t": "Festive Calligraphy Workshop",

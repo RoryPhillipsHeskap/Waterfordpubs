@@ -270,6 +270,33 @@
 "src": "https://livemusicwaterford.com/events/oisin-oconnor-26/"
 },
 {
+"t": "Tommy Comerford",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-11",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"d": "Friday night live music in the hotel's 1843 Bar."
+},
+{
+"t": "Chris Sheehan",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-11",
+"time": "9:30pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"d": "Friday night live music."
+},
+{
+"t": "Acoustic Session & DJ Shay Searson",
+"v": "The Reg",
+"s": "2026-12-11",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/acoustic-session-dj-shay-searson-2/",
+"d": "Acoustic set, then DJ Shay Searson until late."
+},
+{
 "t": "Huartan (Upstairs)",
 "v": "Bank Lane",
 "s": "2026-12-12",
@@ -447,6 +474,24 @@
 "src": "https://livemusicwaterford.com/events/john-keane-vinyls/"
 },
 {
+"t": "Dylan Bible",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-12",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"d": "Saturday night live music in the hotel's 1843 Bar."
+},
+{
+"t": "Xmas Party with DJ BK",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-12",
+"time": "9pm",
+"c": "DJ",
+"src": "https://livemusicwaterford.com/events/",
+"d": "Christmas party night with DJ BK."
+},
+{
 "t": "Anthony Roche",
 "v": "BroadStreet Bar & Grill",
 "s": "2026-12-13",
@@ -497,6 +542,15 @@
 "src": "https://www.eventbrite.ie/d/ireland--waterford/music--events/",
 "time": "7pm",
 "tix": 1
+},
+{
+"t": "The Mardy Bums",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-13",
+"time": "7pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/",
+"d": "Sunday evening live band."
 },
 {
 "t": "Oh Night Divine with Glenn Murphy",
@@ -1906,6 +1960,16 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/bat-50th-anniversary/",
 "tix": 1
+},
+{
+"t": "The REAL Estate Agency Summit 2027",
+"v": "Theatre Royal",
+"s": "2027-06-24",
+"time": "8:30am",
+"c": "Talks",
+"src": "https://theatreroyal.ie/event/real-estate-summit/",
+"tix": 1,
+"d": "Day conference for estate agents."
 },
 {
 "t": "Vladimir Jablokov: One Night in Vienna",

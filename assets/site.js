@@ -110,12 +110,12 @@
   }
   function pintArt(n) {
     var b = "", glass = "M22 22Q70 36 118 22L108 170Q70 184 32 170Z"; for (var i = 0; i < 7; i++) b += '<circle class="bub" style="--i:' + i + '" cx="' + (40 + i * 10) + '" cy="' + (166 - (i % 3) * 8) + '" r="2" fill="#fff"/>';
-    return '<svg class="pint" viewBox="0 0 140 196" role="img" aria-label="' + n + ' on"><defs><clipPath id="gl"><path d="' + glass + '"/></clipPath>' +
+    return '<svg class="pint" viewBox="0 0 140 196" role="img" aria-label="' + n + (n == 1 ? ' event' : ' events') + ' on"><defs><clipPath id="gl"><path d="' + glass + '"/></clipPath>' +
       '<linearGradient id="gs" x1="0" x2="1"><stop offset="0" stop-color="#050e22"/><stop offset=".3" stop-color="#14356f"/><stop offset=".55" stop-color="#0b2147"/><stop offset="1" stop-color="#030916"/></linearGradient>' +
       '<linearGradient id="gh" x1="0" x2="1"><stop offset="0" stop-color="#cfdcf5"/><stop offset=".35" stop-color="#ffffff"/><stop offset="1" stop-color="#bfd0ee"/></linearGradient></defs>' +
       '<ellipse cx="70" cy="186" rx="44" ry="6" fill="#0b2147" opacity=".35"/><g clip-path="url(#gl)"><rect width="140" height="196" fill="#fff" opacity=".12"/><rect class="stout" x="0" y="52" width="140" height="140" fill="url(#gs)"/><rect class="head" x="0" y="14" width="140" height="42" fill="url(#gh)"/>' + b + "</g>" +
       '<ellipse class="head" cx="70" cy="24" rx="46" ry="8" fill="#fff"/><path d="' + glass + '" fill="none" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><ellipse cx="70" cy="23" rx="48" ry="9" fill="none" stroke="#fff" stroke-width="4"/>' +
-      '<path d="M36 46L42 158" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".3"/><text id="pintn" x="72" y="126" text-anchor="middle" font-size="52">' + n + '</text><text x="72" y="148" text-anchor="middle" font-size="13" letter-spacing="1">ON</text></svg>';
+      '<path d="M36 46L42 158" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".3"/><text id="pintn" x="72" y="108" text-anchor="middle" font-size="50">' + n + '</text><text id="pintw" x="71" y="128" text-anchor="middle" font-size="11.5">' + (n == 1 ? 'EVENT' : 'EVENTS') + '</text><text x="71" y="143" text-anchor="middle" font-size="11.5">ON</text></svg>';
   }
 
   /* ---------- rows ---------- */
@@ -176,7 +176,7 @@
     var w = $("word"); w.textContent = word + "?"; w.classList.toggle("long", word.length > 7);
     $("date").textContent = longDate(sel) + " · Waterford City";
     var lv = $("live"); lv.hidden = !live; lv.innerHTML = "<i></i>" + live + " on right now";
-    if ($("pintn")) $("pintn").textContent = evs.length; else $("pint").innerHTML = pintArt(evs.length);
+    if ($("pintn")) { $("pintn").textContent = evs.length; if ($("pintw")) $("pintw").textContent = evs.length == 1 ? "EVENT" : "EVENTS"; } else $("pint").innerHTML = pintArt(evs.length);
     var gg = evs.slice(0, 2).map(function (e) { return e.t + " at " + e.v + (e.time ? " (" + e.time + ")" : ""); });
     $("hsum").textContent = evs.length ? word + " in Waterford City (" + DL[sd.getDay()] + " " + sd.getDate() + " " + MO[sd.getMonth()] + ") there " + (evs.length === 1 ? "is 1 event" : "are " + evs.length + " events") + " on, including " + (gg.length > 1 ? gg.slice(0, -1).join(", ") + (evs.length > gg.length ? ", " + gg[gg.length - 1] + " and " + (evs.length - gg.length) + " more" : " and " + gg[gg.length - 1]) : gg[0]) + "." : "";
   }

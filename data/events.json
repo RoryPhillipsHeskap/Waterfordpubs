@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10",
+"updated": "2026-12-11",
 "events": [
 {
 "t": "Winterval 2026",
@@ -91,49 +91,6 @@
 "d": "One-to-one glass workshops €30; open studio free."
 },
 {
-"t": "Festive Calligraphy Workshop",
-"v": "Bishop's Palace",
-"s": "2026-12-10",
-"c": "Workshops",
-"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026",
-"time": "11am"
-},
-{
-"t": "Live music",
-"v": "Katty Barry's",
-"s": "2026-12-10",
-"c": "Live music",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "Act not named in the listing."
-},
-{
-"t": "Ruben Buggy",
-"v": "Market Bar",
-"s": "2026-12-10",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Winterval Jingle Bells Cycle",
-"v": "Starts on Hanover Street",
-"s": "2026-12-10",
-"c": "Family",
-"src": "https://waterfordcouncil.ie/events-festivals/",
-"time": "7pm"
-},
-{
-"t": "A Very Harmanious Christmas",
-"v": "The Edmund Rice Chapel",
-"s": "2026-12-10",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
-"time": "8pm",
-"d": "In aid of The Helping Hand Waterford.",
-"tix": 1
-},
-{
 "t": "Movies @ The Reg: Elf",
 "v": "The Reg",
 "s": "2026-12-10",
@@ -143,22 +100,6 @@
 "free": 1,
 "d": "Free Winterval film screenings, no booking needed.",
 "e": "2026-12-13"
-},
-{
-"t": "3 on the Bund",
-"v": "The Seantí",
-"s": "2026-12-10",
-"c": "Trad",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events/3-on-the-bund-2/"
-},
-{
-"t": "Dean Hayes",
-"v": "Tully's Bar",
-"s": "2026-12-10",
-"c": "Live music",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events/dean-hayes-78/"
 },
 {
 "t": "The Frank and Walters: Grand Parade 30th anniversary",

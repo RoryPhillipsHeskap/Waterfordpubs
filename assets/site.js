@@ -423,7 +423,7 @@
   /* ---------- start ---------- */
   (function () {
     var path = location.pathname.replace(/\/$/, "") || "/";
-    all(".top a, .tabs a").forEach(function (a) { if (a.getAttribute("href") === path || (path === "/" && a.getAttribute("href") === "/tonight")) a.setAttribute("aria-current", "page"); });
+    all(".top a, .tabs a").forEach(function (a) { if (a.getAttribute("href") === path || (path === "/" && a.getAttribute("href") === "/tonight" && a.closest(".top"))) a.setAttribute("aria-current", "page"); });
     var m = /[?&]q=([^&]*)/.exec(location.search); if (m) { try { window.__Q = decodeURIComponent(m[1].replace(/\+/g, " ")).slice(0, 60); } catch (e) { } }
     var d = new Date(), mo = d.getMonth(), n = d.getDate(), x = $("xmas"); if (x && ((mo === 10 && n >= 15) || mo === 11 || (mo === 0 && n <= 1))) x.hidden = false;
     savedCount();

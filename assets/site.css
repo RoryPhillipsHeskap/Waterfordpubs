@@ -399,3 +399,5 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
 .earlier { margin-top: 14px; }
 .earlier summary { cursor: pointer; font-weight: 800; text-transform: uppercase; letter-spacing: .5px; color: var(--mute); padding: 12px 0; }
 .earlier[open] summary { margin-bottom: 6px; }
+
+.tabs a.home { display: flex; align-items: center; justify-content: center; gap: 5px; }

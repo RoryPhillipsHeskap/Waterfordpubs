@@ -13,10 +13,10 @@
 <link rel="preload" href="/assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/data/events.json" as="fetch" crossorigin><link rel="preload" href="/data/pubs.json" as="fetch" crossorigin><link rel="preload" href="/data/sport.json" as="fetch" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=11">
+<link rel="stylesheet" href="/assets/site.css?v=12">
 <script>try{var t=localStorage.getItem("wp_theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <script>addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__A2HS=e});</script>
-<script src="/assets/site.js?v=15" defer></script>
+<script src="/assets/site.js?v=16" defer></script>
 </head>
 <body>
 <a class="skip" href="#top">Skip to the listings</a>
@@ -36,6 +36,7 @@
   <div id="pint"></div>
   <div class="row2"><span class="stick"><i></i><span id="fresh">Updated every day</span></span><span class="stick b" id="live" hidden></span></div>
   <p class="hsum" id="hsum"><!--HSUM--></p>
+  <button class="btn shr" id="shtn" type="button" hidden data-st="" data-sp="/tonight?utm_source=share"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="shtl">Share tonight's list</span></button>
   <a class="xmas" id="xmas" href="/christmas" hidden>Christmas and New Year's Eve guide &rarr;</a><script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===10&&n>=15)||m===11||(m===0&&n<=1))document.getElementById("xmas").hidden=false;if(m===11||(m===0&&n<=6))document.querySelector(".hero").classList.add("snow")})()</script>
   <!-- Countdown. To change what it counts down to, edit the list below: ["Name", "date and time in UTC", "greeting shown on the day"].
        It uses the first one that hasn't passed, shows the greeting for that day, then moves to the next. Irish winter time is UTC (ends in Z); in summer use +01:00 instead of Z. -->

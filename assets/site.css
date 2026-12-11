@@ -401,3 +401,6 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
 .earlier[open] summary { margin-bottom: 6px; }
 
 .tabs a.home { display: flex; align-items: center; justify-content: center; gap: 5px; }
+
+.hero .shr { margin-top: 16px; gap: 9px; background: #fff; color: var(--navy); box-shadow: 4px 4px 0 var(--navy); }
+.hero .shr:hover { box-shadow: 6px 6px 0 var(--navy); }

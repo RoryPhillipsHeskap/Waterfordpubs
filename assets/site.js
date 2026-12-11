@@ -183,6 +183,7 @@
     if (PAGE !== "home") return;
     var w = $("word"); w.textContent = word + "?"; w.classList.toggle("long", word.length > 7);
     $("date").textContent = longDate(sel) + " · Waterford City";
+    var sb = $("shtn"); if (sb) { sb.hidden = !evs.length; $("shtl").textContent = sel === today ? "Share tonight's list" : "Share " + word + "'s list"; sb.dataset.st = evs.length + (evs.length === 1 ? " thing" : " things") + " on in Waterford " + (sel === today ? "tonight" : (sel === tomorrow ? "tomorrow" : "on " + word)) + " 🍻 Pick your spot:"; sb.dataset.sp = (sel === today ? "/tonight" : sel === tomorrow ? "/tomorrow" : "/") + "?utm_source=share"; }
     var lv = $("live"); lv.hidden = !live; lv.innerHTML = "<i></i>" + live + " on right now";
     if ($("pintn")) { $("pintn").textContent = evs.length; if ($("pintw")) $("pintw").textContent = evs.length == 1 ? "EVENT" : "EVENTS"; } else $("pint").innerHTML = pintArt(evs.length);
     var gg = evs.slice(0, 2).map(function (e) { return e.t + " at " + e.v + (e.time ? " (" + e.time + ")" : ""); });
@@ -427,6 +428,8 @@
     var m = /[?&]q=([^&]*)/.exec(location.search); if (m) { try { window.__Q = decodeURIComponent(m[1].replace(/\+/g, " ")).slice(0, 60); } catch (e) { } }
     var d = new Date(), mo = d.getMonth(), n = d.getDate(), x = $("xmas"); if (x && ((mo === 10 && n >= 15) || mo === 11 || (mo === 0 && n <= 1))) x.hidden = false;
     savedCount();
+    /* Our own visit count (see functions/api/hit.js): totals only, no cookies, nothing personal. */
+    try { if (/^(www\.)?waterfordpubs\.ie$/.test(location.hostname) && navigator.sendBeacon) { var nv = !sessionStorage.getItem("wp_s"); sessionStorage.setItem("wp_s", "1"); var um = /[?&]utm_source=([^&]*)/.exec(location.search); navigator.sendBeacon("/api/hit", JSON.stringify({ p: location.pathname, r: nv ? document.referrer : "", n: nv ? 1 : 0, u: um ? um[1] : "" })); } } catch (e) { }
   })();
   function byDate(a, b) { return a.s < b.s ? -1 : a.s > b.s ? 1 : (startMin(a.time) == null ? 9999 : startMin(a.time)) - (startMin(b.time) == null ? 9999 : startMin(b.time)); }
   function get(f) { return fetch(f).then(function (r) { if (!r.ok) throw 0; return r.json(); }); }

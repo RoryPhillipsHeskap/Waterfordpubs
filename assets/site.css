@@ -395,3 +395,7 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
 .qa h3 { font: 800 1.08rem var(--body); margin: 20px 0 0; color: var(--ink); } .qa p { margin: 6px 0 0; color: var(--mute); max-width: 68ch; }
 .follow p { margin: 14px 0 0; color: var(--mute); max-width: 68ch; } .follow .social a { padding: 0 16px; }
 .ssrb h3 { font: 800 1.05rem var(--body); margin: 18px 0 0; }
+
+.earlier { margin-top: 14px; }
+.earlier summary { cursor: pointer; font-weight: 800; text-transform: uppercase; letter-spacing: .5px; color: var(--mute); padding: 12px 0; }
+.earlier[open] summary { margin-bottom: 6px; }

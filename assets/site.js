@@ -69,6 +69,13 @@
     var d = st - cur; return d <= 0 && d > -150 ? { now: 1, t: "On now" } : d > 0 && d <= 90 ? { t: "Starts in " + d + " min" } : null;
   }
 
+  /* Over for today: started before the current hour and not still on (Rory, 11 Dec 2026). Untimed and multi-day events always stay. */
+  function gone(e) {
+    if (e.s !== today || e.e) return false; var st = startMin(e.time); if (st == null) return false;
+    var n = new Date(), h = n.getHours(); if (h < 5) h += 24; if (st < 300) st += 1440;
+    if (Math.floor(st / 60) >= h) return false; var s = status(e); return !(s && s.now);
+  }
+
   /* ---------- saved (same storage key as always: wp_saved) ---------- */
   function isSaved(id) { return SAVED.indexOf(id) >= 0; }
   function toggle(id) { var i = SAVED.indexOf(id); if (i >= 0) SAVED.splice(i, 1); else SAVED.push(id); try { localStorage.setItem("wp_saved", JSON.stringify(SAVED)); } catch (e) { } savedCount(); if (id.indexOf("p|") === 0) alertSyncSoon(); }
@@ -168,9 +175,10 @@
   /* ---------- pages ---------- */
   var app = $("app");
   function drawDay(lean) {
-    var evs = ALL.filter(function (e) { return e.s === sel; }), word = dayWord(sel), live = evs.filter(function (e) { var s = status(e); return s && s.now; }).length, sd = dt(sel);
+    var dayAll = ALL.filter(function (e) { return e.s === sel; }), done = sel === today ? dayAll.filter(gone) : [], evs = dayAll.filter(function (e) { return done.indexOf(e) < 0; }), word = dayWord(sel), live = evs.filter(function (e) { var s = status(e); return s && s.now; }).length, sd = dt(sel);
     $("lh").textContent = sel === today ? TN : word; $("lc").textContent = evs.length + " on";
-    $("evs").innerHTML = evs.map(function (e, i) { return evRow(e, i, { lean: lean }); }).join("") || '<p class="empty">Nothing listed for ' + esc(word.toLowerCase()) + " yet. Pubs often announce late, so try another day or check back this evening.</p>";
+    $("evs").innerHTML = (evs.map(function (e, i) { return evRow(e, i, { lean: lean }); }).join("") || (done.length ? '<p class="empty">That\'s everything listed for ' + esc(word.toLowerCase()) + '. Have a look at tomorrow.</p>' : '<p class="empty">Nothing listed for ' + esc(word.toLowerCase()) + " yet. Pubs often announce late, so try another day or check back this evening.</p>")) +
+      (done.length ? '<details class="earlier"><summary>Earlier ' + esc(word.toLowerCase()) + " (" + done.length + ")</summary>" + done.map(function (e, i) { return evRow(e, i, { lean: lean }); }).join("") + "</details>" : "");
     all("#days button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.d === sel); });
     if (PAGE !== "home") return;
     var w = $("word"); w.textContent = word + "?"; w.classList.toggle("long", word.length > 7);
@@ -186,6 +194,7 @@
         newsletter("nl", "The Thursday round-up", "Every Thursday: who's playing, what's on and where the match is. Free, and short.") + ownerTwo() + a2hs();
       var big = ALL.filter(function (e) { return e.tix && e.s > today; }).slice(0, 8).map(function (e) { return "<span>" + esc(e.t) + " &middot; <b>" + esc(e.v) + "</b> &middot; " + esc(dayLabel(e.s)) + "</span>"; }).join("");
       $("tick").innerHTML = big + big; drawDay(true);
+      setInterval(function () { if (sel === today && $("evs")) drawDay(true); }, 300000);
     },
     night: function () {
       if (R.slug === "this-weekend") {

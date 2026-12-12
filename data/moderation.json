@@ -3,7 +3,9 @@
  "remove": [
   "gf23658138e"
  ],
- "handled": [],
+ "handled": [
+  "r31398128"
+ ],
  "trusted": [],
  "blocked": []
 }

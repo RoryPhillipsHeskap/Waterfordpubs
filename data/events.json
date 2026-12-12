@@ -1856,6 +1856,25 @@
 "src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/Songs-For-Whoever/43231178/",
 "time": "8pm",
 "tix": 1
+},
+{
+"t": "The Polish Christmas Village",
+"v": "Arundel Square",
+"s": "2026-11-13",
+"e": "2026-12-23",
+"c": "Family",
+"src": "https://waterfordinyourpocket.com/all-events/",
+"free": 1,
+"d": "Winterval Polish market stalls; gingerbread workshops cost extra."
+},
+{
+"t": "Winterval Fairground",
+"v": "John Roberts Square",
+"s": "2026-11-13",
+"e": "2026-12-23",
+"c": "Family",
+"src": "https://winterval.ie/events/ticketed",
+"d": "Festive fairground rides, paid per ride."
 }
 ],
 "weekly": [

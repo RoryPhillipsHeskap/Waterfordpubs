@@ -1,12 +1,6 @@
 {
-"updated": "2026-12-11",
+"updated": "2026-12-12",
 "fixtures": [
-{
-"s": "2026-12-12",
-"time": "1pm",
-"t": "Ulster v Bayonne",
-"comp": "Challenge Cup"
-},
 {
 "s": "2026-12-12",
 "time": "3pm",
@@ -54,6 +48,42 @@
 "time": "8pm",
 "t": "Hull City v Tottenham Hotspur",
 "comp": "Premier League"
+},
+{
+"s": "2026-12-18",
+"time": "7:45pm",
+"t": "Munster v Scarlets",
+"comp": "URC"
+},
+{
+"s": "2026-12-18",
+"time": "7:45pm",
+"t": "Ulster v Ospreys",
+"comp": "URC"
+},
+{
+"s": "2026-12-19",
+"time": "3pm",
+"t": "Manchester City v Hull City",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-19",
+"time": "5:30pm",
+"t": "Liverpool v Tottenham Hotspur",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-19",
+"time": "5:30pm",
+"t": "Leinster v Glasgow Warriors",
+"comp": "URC"
+},
+{
+"s": "2026-12-19",
+"time": "7:45pm",
+"t": "Connacht v Edinburgh",
+"comp": "URC"
 }
 ],
 "blues": {

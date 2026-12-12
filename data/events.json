@@ -1175,8 +1175,9 @@
 "v": "Theatre Royal",
 "s": "2027-01-23",
 "c": "Live music",
-"src": "https://livemusicwaterford.com/events/foster-allen-golden-greats-tour/",
-"time": "7:30pm"
+"src": "https://theatreroyal.ie/event/foster-allen-golden-greats/",
+"time": "7:30pm",
+"tix": 1
 },
 {
 "t": "Waterford Whiskey Festival 2027",
@@ -1875,6 +1876,16 @@
 "c": "Family",
 "src": "https://winterval.ie/events/ticketed",
 "d": "Festive fairground rides, paid per ride."
+},
+{
+"t": "Gavin James",
+"v": "Theatre Royal",
+"s": "2027-09-25",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/gavin-james/",
+"tix": 1,
+"d": "Tickets go on sale Monday."
 }
 ],
 "weekly": [

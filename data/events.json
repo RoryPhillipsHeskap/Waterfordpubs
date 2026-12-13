@@ -1894,6 +1894,25 @@
 "c": "Live music",
 "src": "https://www.facebook.com/GranvilleHotelWaterford/",
 "d": "Festive big band concert in the Trinity Suite, tickets from reception."
+},
+{
+"t": "Phelan-Lou",
+"v": "The Tap Room",
+"s": "2026-12-13",
+"time": "6:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/61595180662142/",
+"d": "Sunday evening live music, 6.30-8.30pm."
+},
+{
+"t": "The Big Fat Quiz of the Year",
+"v": "Jarrz",
+"s": "2026-12-20",
+"time": "7pm",
+"c": "Quiz",
+"free": 1,
+"src": "https://www.instagram.com/jarrzbars/",
+"d": "Christmas quiz, teams of up to six; no bookings, arrive early."
 }
 ],
 "weekly": [
@@ -2077,6 +2096,40 @@
 "time": "8pm",
 "c": "DJ",
 "src": "https://www.facebook.com/MordantsBar/"
+},
+{
+"wd": 4,
+"t": "Weekly quiz",
+"v": "Jarrz",
+"time": "9pm",
+"c": "Quiz",
+"d": "Free to play; break until the 20 Dec Christmas quiz.",
+"src": "https://www.instagram.com/jarrzbars/"
+},
+{
+"wd": 4,
+"t": "Trad session",
+"v": "Nickys",
+"c": "Trad",
+"d": "Open trad session every Thursday night.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
+"wd": 0,
+"t": "Sunday live music",
+"v": "Nickys",
+"c": "Live music",
+"d": "Live music every Sunday evening.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
+"wd": 4,
+"t": "Vinyl Night DJ set",
+"v": "Shush",
+"time": "9pm",
+"c": "DJ",
+"d": "Vinyl DJ set, 9pm till late.",
+"src": "https://www.facebook.com/shushwaterford/"
 }
 ]
 }

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-12",
+"updated": "2026-12-13",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1885,6 +1885,15 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/gavin-james/",
 "tix": 1
+},
+{
+"t": "Christmas Concert with Barrack Street Concert Band",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2026-12-15",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/",
+"d": "Festive big band concert in the Trinity Suite, tickets from reception."
 }
 ],
 "weekly": [
@@ -2039,6 +2048,35 @@
 "time": "11pm",
 "c": "Live music",
 "src": "https://www.facebook.com/p/The-Market-Bar-100063358645851/"
+},
+{
+"wd": 1,
+"t": "Monday live music",
+"v": "The Craftsman",
+"c": "Live music",
+"src": "https://www.facebook.com/TheCraftsmanWaterford/"
+},
+{
+"wd": 3,
+"t": "Wednesday live music",
+"v": "The Craftsman",
+"c": "Live music",
+"src": "https://www.facebook.com/TheCraftsmanWaterford/"
+},
+{
+"wd": 6,
+"t": "Saturday live music",
+"v": "The Craftsman",
+"c": "Live music",
+"src": "https://www.facebook.com/TheCraftsmanWaterford/"
+},
+{
+"wd": 6,
+"t": "Karaoke Saturdays",
+"v": "Mordant's",
+"time": "8pm",
+"c": "DJ",
+"src": "https://www.facebook.com/MordantsBar/"
 }
 ]
 }

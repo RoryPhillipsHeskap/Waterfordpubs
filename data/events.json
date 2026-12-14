@@ -50,6 +50,16 @@
 "d": "Festive fairground rides, paid per ride."
 },
 {
+"t": "Viking Elf Trail",
+"v": "City Square Shopping Centre",
+"s": "2026-11-13",
+"e": "2026-12-23",
+"c": "Family",
+"free": 1,
+"d": "Free Winterval elf trail for kids.",
+"src": "https://waterfordinyourpocket.com/event/viking-elf-trail-winterval-2026/"
+},
+{
 "t": "Christmas Craft Fair",
 "v": "Garter Lane Arts Centre",
 "s": "2026-11-20",

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1759,6 +1759,22 @@
 "c": "Live music",
 "src": "https://songkick.com/concerts/43438421-dug-at-bank-lane",
 "tix": 1
+},
+{
+"t": "Annual Karaoke Christmas",
+"v": "Alfie's on the Hill",
+"s": "2026-12-14",
+"c": "Live music",
+"src": "https://www.facebook.com/p/Alfies-On-The-Hill-100063498945912/",
+"d": "Christmas karaoke in aid of the Lions Club."
+},
+{
+"t": "Chris & Billy, then a live DJ",
+"v": "The Woodman",
+"s": "2026-12-20",
+"c": "Live music",
+"src": "https://www.facebook.com/thewoodman.waterford/",
+"time": "9pm"
 }
 ],
 "weekly": [

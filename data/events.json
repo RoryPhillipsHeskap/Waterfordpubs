@@ -82,28 +82,6 @@
 "tix": 1
 },
 {
-"t": "Movies @ The Reg: Elf",
-"v": "The Reg",
-"s": "2026-12-10",
-"c": "Family",
-"time": "1pm & 3pm",
-"src": "https://winterval.ie/event/movies-the-reg",
-"free": 1,
-"d": "Free Winterval film screenings, no booking needed.",
-"e": "2026-12-13"
-},
-{
-"t": "Winterval Santa and festival cruises on the Barrow Princess",
-"v": "Marina at Adelphi Quay",
-"s": "2026-12-12",
-"c": "Family",
-"time": "11am, 1pm & 3pm",
-"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
-"tix": 1,
-"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
-"e": "2026-12-13"
-},
-{
 "t": "Snow White",
 "v": "SETU Arena",
 "s": "2026-12-12",
@@ -112,88 +90,6 @@
 "d": "Winterval ticketed show.",
 "tix": 1,
 "e": "2026-12-30"
-},
-{
-"t": "Sounds of the Season",
-"v": "The Apple Market",
-"s": "2026-12-12",
-"time": "1pm",
-"c": "Live music",
-"src": "https://winterval.ie/event/winterval-main-stage",
-"free": 1,
-"d": "Free Winterval afternoon music on the Apple Market stage.",
-"e": "2026-12-13"
-},
-{
-"t": "Movies @ The Reg: Home Alone",
-"v": "The Reg",
-"s": "2026-12-12",
-"e": "2026-12-13",
-"time": "1pm & 3pm",
-"c": "Family",
-"src": "https://thereg.ie/venue/the-reg-waterford/",
-"d": "Christmas film screenings; extra 5pm showing on Sunday."
-},
-{
-"t": "Anthony Roche",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-13",
-"c": "Live music",
-"time": "5pm",
-"d": "Part of the Winterval weekend music.",
-"src": "https://livemusicwaterford.com/events/anthony-roche-68/"
-},
-{
-"t": "Live music",
-"v": "Katty Barry's",
-"s": "2026-12-13",
-"c": "Live music",
-"time": "6pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "Act not named in the listing."
-},
-{
-"t": "Soulteachers Club",
-"v": "Market Bar",
-"s": "2026-12-13",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Tequila Sunrise",
-"v": "The Hub",
-"s": "2026-12-13",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/tequila-sunrise-2/",
-"time": "7pm"
-},
-{
-"t": "Movies @ The Reg: Home Alone",
-"v": "The Reg",
-"s": "2026-12-13",
-"c": "Family",
-"time": "1pm, 3pm & 5pm",
-"d": "Winterval film screenings.",
-"src": "https://thereg.ie/venue/the-reg-waterford/"
-},
-{
-"t": "Tommy Sands: Every County on the Island Tour",
-"v": "The Seantí",
-"s": "2026-12-13",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/music--events/",
-"time": "7pm",
-"tix": 1
-},
-{
-"t": "The Mardy Bums",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-13",
-"time": "7pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/",
-"d": "Sunday evening live band."
 },
 {
 "t": "Oh Night Divine with Glenn Murphy",
@@ -1732,15 +1628,6 @@
 "c": "Live music",
 "src": "https://www.facebook.com/GranvilleHotelWaterford/",
 "d": "Festive big band concert in the Trinity Suite, tickets from reception."
-},
-{
-"t": "Phelan-Lou",
-"v": "The Tap Room",
-"s": "2026-12-13",
-"time": "6:30pm",
-"c": "Live music",
-"src": "https://www.facebook.com/61595180662142/",
-"d": "Sunday evening live music, 6.30-8.30pm."
 },
 {
 "t": "The Big Fat Quiz of the Year",

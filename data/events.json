@@ -31,6 +31,25 @@
 "d": "Clue-solving festive trail through the museums."
 },
 {
+"t": "The Polish Christmas Village",
+"v": "Arundel Square",
+"s": "2026-11-13",
+"e": "2026-12-23",
+"c": "Family",
+"src": "https://waterfordinyourpocket.com/all-events/",
+"free": 1,
+"d": "Winterval Polish market stalls; gingerbread workshops cost extra."
+},
+{
+"t": "Winterval Fairground",
+"v": "John Roberts Square",
+"s": "2026-11-13",
+"e": "2026-12-23",
+"c": "Family",
+"src": "https://winterval.ie/events/ticketed",
+"d": "Festive fairground rides, paid per ride."
+},
+{
 "t": "Christmas Craft Fair",
 "v": "Garter Lane Arts Centre",
 "s": "2026-11-20",
@@ -111,6 +130,14 @@
 "time": "9pm"
 },
 {
+"t": "Annual Karaoke Christmas",
+"v": "Alfie's on the Hill",
+"s": "2026-12-14",
+"c": "Live music",
+"src": "https://www.facebook.com/p/Alfies-On-The-Hill-100063498945912/",
+"d": "Christmas karaoke in aid of the Lions Club."
+},
+{
 "t": "Newtown Junior School Play",
 "v": "Garter Lane Arts Centre",
 "s": "2026-12-15",
@@ -120,6 +147,15 @@
 "src": "https://garterlane.ie/events/newtown-junior-school-play/",
 "tix": 1,
 "d": "Extra 6pm show on Tuesday 15th."
+},
+{
+"t": "Christmas Concert with Barrack Street Concert Band",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2026-12-15",
+"time": "7:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/",
+"d": "Festive big band concert in the Trinity Suite, tickets from reception."
 },
 {
 "t": "Anthony Pierce",
@@ -230,6 +266,15 @@
 "c": "Live music",
 "src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "9pm"
+},
+{
+"t": "Anthony Roche",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-18",
+"time": "8:30pm",
+"c": "Live music",
+"d": "Winterval weekend music.",
+"src": "https://livemusicwaterford.com/events/anthony-roche-70/"
 },
 {
 "t": "Candlelight: Christmas Classics",
@@ -360,6 +405,15 @@
 "d": "Bingo in The Yard, DJ in the lounge later."
 },
 {
+"t": "Rising Tide",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-19",
+"time": "8:30pm",
+"c": "Live music",
+"d": "Winterval weekend music.",
+"src": "https://livemusicwaterford.com/events/rising-tide-23/"
+},
+{
 "t": "Civic Carol Service",
 "v": "Cathedral Square",
 "s": "2026-12-20",
@@ -431,6 +485,41 @@
 "tix": 1
 },
 {
+"t": "The Big Fat Quiz of the Year",
+"v": "Jarrz",
+"s": "2026-12-20",
+"time": "7pm",
+"c": "Quiz",
+"free": 1,
+"src": "https://www.instagram.com/jarrzbars/",
+"d": "Christmas quiz, teams of up to six; no bookings, arrive early."
+},
+{
+"t": "Chris & Billy, then a live DJ",
+"v": "The Woodman",
+"s": "2026-12-20",
+"c": "Live music",
+"src": "https://www.facebook.com/thewoodman.waterford/",
+"time": "9pm"
+},
+{
+"t": "Anthony Roche",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-20",
+"time": "5pm",
+"c": "Live music",
+"d": "Winterval Sunday afternoon music.",
+"src": "https://livemusicwaterford.com/events/anthony-roche-71/"
+},
+{
+"t": "Lebowski Duo",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-20",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/lebowski-duo-22/"
+},
+{
 "t": "Soulteachers Club",
 "v": "Market Bar",
 "s": "2026-12-21",
@@ -461,6 +550,14 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/john-mullins-102/",
 "time": "9pm"
+},
+{
+"t": "Slainnte",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-21",
+"time": "8:30pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/slainnte-31/"
 },
 {
 "t": "Lou&Smurph",
@@ -507,6 +604,14 @@
 "time": "7pm"
 },
 {
+"t": "Celtic Brew",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-22",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/celtic-brew-15/"
+},
+{
 "t": "Christmas with Lumina",
 "v": "Franciscan Friary",
 "s": "2026-12-23",
@@ -548,12 +653,36 @@
 "time": "7pm"
 },
 {
+"t": "Lebowski Duo",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-23",
+"time": "7pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/lebowski-duo-23/"
+},
+{
+"t": "Taylor & Pablo",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-23",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/taylor-pablo-51/"
+},
+{
 "t": "Deedo: Christmas Eve",
 "v": "The Hub",
 "s": "2026-12-24",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/deedo-59/",
 "time": "2pm"
+},
+{
+"t": "Jedi: Christmas Eve",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-24",
+"time": "3pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/jedi-21/"
 },
 {
 "t": "Monticelli",
@@ -589,6 +718,15 @@
 "time": "7pm"
 },
 {
+"t": "Chris & Billy and Lebowski",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-26",
+"time": "9pm",
+"c": "Live music",
+"d": "St Stephen's night music.",
+"src": "https://livemusicwaterford.com/events/chris-billy-lebowski/"
+},
+{
 "t": "Republik Origins #2 with Mano Le Tough",
 "v": "10 John St",
 "s": "2026-12-27",
@@ -620,6 +758,14 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/anthony-roche-61/",
 "time": "9pm"
+},
+{
+"t": "Taylor & Pablo",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-27",
+"time": "8:30pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/taylor-pablo-52/"
 },
 {
 "t": "Kíla",
@@ -746,6 +892,15 @@
 "c": "Live music",
 "src": "https://www.facebook.com/thewoodman.waterford/",
 "time": "9pm"
+},
+{
+"t": "The Big Countdown: live DJ",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-31",
+"time": "9pm",
+"c": "DJ",
+"d": "New Year's Eve DJ night.",
+"src": "https://livemusicwaterford.com/events/the-big-countdown-live-dj/"
 },
 {
 "t": "Padder",
@@ -1049,12 +1204,29 @@
 "tix": 1
 },
 {
+"t": "Songs For Whoever",
+"v": "Bank Lane",
+"s": "2027-02-06",
+"c": "Live music",
+"src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/Songs-For-Whoever/43231178/",
+"time": "8pm",
+"tix": 1
+},
+{
 "t": "Cormac Begley",
 "v": "Theatre Royal",
 "s": "2027-02-11",
 "time": "8pm",
 "c": "Trad",
 "src": "https://theatreroyal.ie/event/cormac-begley/",
+"tix": 1
+},
+{
+"t": "Dug",
+"v": "Bank Lane",
+"s": "2027-02-11",
+"c": "Live music",
+"src": "https://songkick.com/concerts/43438421-dug-at-bank-lane",
 "tix": 1
 },
 {
@@ -1065,6 +1237,15 @@
 "c": "Comedy",
 "src": "https://theatreroyal.ie/event/gearoid-farrelly-no-pressure/",
 "tix": 1
+},
+{
+"t": "Déise Folk Festival: The Butterfly Band",
+"v": "Bank Lane",
+"s": "2027-02-12",
+"time": "8pm",
+"c": "Live music",
+"tix": 1,
+"src": "https://livemusicwaterford.com/events/deise-folk-festival-the-butterfly-band/"
 },
 {
 "t": "Tommy Fleming: The Encore Tour",
@@ -1530,6 +1711,15 @@
 "tix": 1
 },
 {
+"t": "Gavin James",
+"v": "Theatre Royal",
+"s": "2027-09-25",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/gavin-james/",
+"tix": 1
+},
+{
 "t": "Declan O'Rourke: Oceanic",
 "v": "Theatre Royal",
 "s": "2027-09-30",
@@ -1582,86 +1772,6 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
 "tix": 1
-},
-{
-"t": "Songs For Whoever",
-"v": "Bank Lane",
-"s": "2027-02-06",
-"c": "Live music",
-"src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/Songs-For-Whoever/43231178/",
-"time": "8pm",
-"tix": 1
-},
-{
-"t": "The Polish Christmas Village",
-"v": "Arundel Square",
-"s": "2026-11-13",
-"e": "2026-12-23",
-"c": "Family",
-"src": "https://waterfordinyourpocket.com/all-events/",
-"free": 1,
-"d": "Winterval Polish market stalls; gingerbread workshops cost extra."
-},
-{
-"t": "Winterval Fairground",
-"v": "John Roberts Square",
-"s": "2026-11-13",
-"e": "2026-12-23",
-"c": "Family",
-"src": "https://winterval.ie/events/ticketed",
-"d": "Festive fairground rides, paid per ride."
-},
-{
-"t": "Gavin James",
-"v": "Theatre Royal",
-"s": "2027-09-25",
-"time": "8pm",
-"c": "Live music",
-"src": "https://theatreroyal.ie/event/gavin-james/",
-"tix": 1
-},
-{
-"t": "Christmas Concert with Barrack Street Concert Band",
-"v": "The Granville Hotel (Meagher Bar)",
-"s": "2026-12-15",
-"time": "7:30pm",
-"c": "Live music",
-"src": "https://www.facebook.com/GranvilleHotelWaterford/",
-"d": "Festive big band concert in the Trinity Suite, tickets from reception."
-},
-{
-"t": "The Big Fat Quiz of the Year",
-"v": "Jarrz",
-"s": "2026-12-20",
-"time": "7pm",
-"c": "Quiz",
-"free": 1,
-"src": "https://www.instagram.com/jarrzbars/",
-"d": "Christmas quiz, teams of up to six; no bookings, arrive early."
-},
-{
-"t": "Dug",
-"v": "Bank Lane",
-"s": "2027-02-11",
-"c": "Live music",
-"src": "https://songkick.com/concerts/43438421-dug-at-bank-lane",
-"tix": 1
-},
-{
-"t": "Annual Karaoke Christmas",
-"v": "Alfie's on the Hill",
-"s": "2026-12-14",
-"c": "Live music",
-"src": "https://www.facebook.com/p/Alfies-On-The-Hill-100063498945912/",
-"d": "Christmas karaoke in aid of the Lions Club."
-},
-{
-"t": "Chris & Billy, then a live DJ",
-"v": "The Woodman",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
 }
 ],
 "weekly": [

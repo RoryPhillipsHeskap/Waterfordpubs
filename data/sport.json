@@ -1,12 +1,6 @@
 {
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "fixtures": [
-{
-"s": "2026-12-14",
-"time": "8pm",
-"t": "Hull City v Tottenham Hotspur",
-"comp": "Premier League"
-},
 {
 "s": "2026-12-18",
 "time": "7:45pm",
@@ -21,8 +15,26 @@
 },
 {
 "s": "2026-12-19",
+"time": "12:30pm",
+"t": "Brentford v Newcastle United",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-19",
 "time": "3pm",
 "t": "Manchester City v Hull City",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-19",
+"time": "3pm",
+"t": "AFC Bournemouth v Coventry City",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-19",
+"time": "3pm",
+"t": "Leeds United v Fulham",
 "comp": "Premier League"
 },
 {

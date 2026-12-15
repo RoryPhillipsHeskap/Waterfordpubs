@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-14",
+"updated": "2026-12-15",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1782,6 +1782,17 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
 "tix": 1
+},
+{
+"t": "Breakfast with Santa",
+"v": "BroadStreet Bar & Grill",
+"s": "2026-12-22",
+"e": "2026-12-23",
+"time": "9am",
+"c": "Family",
+"tix": 1,
+"d": "Two sittings each morning; booking needed.",
+"src": "https://www.facebook.com/BroadStreetBarWaterford/"
 }
 ],
 "weekly": [

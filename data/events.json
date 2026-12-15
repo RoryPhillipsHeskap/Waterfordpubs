@@ -1787,6 +1787,35 @@
 "time": "3pm",
 "free": 1,
 "d": "Free afternoon set for the Déise Folk Festival."
+},
+{
+"t": "Candlelight: Vivaldi's Four Seasons",
+"v": "Christ Church Cathedral",
+"s": "2027-01-16",
+"c": "Live music",
+"src": "https://allevents.in/waterford/candlelight-vivaldis-four-seasons/2700025891268750",
+"time": "6pm",
+"tix": 1,
+"d": "Candlelit string performance of Vivaldi classics."
+},
+{
+"t": "Candlelight: Queen vs. ABBA",
+"v": "Christ Church Cathedral",
+"s": "2027-01-16",
+"c": "Live music",
+"src": "https://allevents.in/waterford/candlelight-queen-vs-abba/2700030035708846",
+"time": "8pm",
+"tix": 1,
+"d": "Queen and ABBA hits by candlelight."
+},
+{
+"t": "Remembering the Coningbeg & Formby",
+"v": "The Quay",
+"s": "2026-12-20",
+"c": "Talks",
+"src": "https://allevents.in/waterford/remembering-the-coningbeg-and-formby/200031165638059",
+"time": "11am",
+"d": "History talk remembering the Coningbeg and Formby."
 }
 ],
 "weekly": [

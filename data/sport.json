@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "fixtures": [
 {
 "s": "2026-12-18",
@@ -54,10 +54,40 @@
 "time": "7:45pm",
 "t": "Connacht v Edinburgh",
 "comp": "URC"
+},
+{
+"s": "2026-12-20",
+"time": "2pm",
+"t": "Brighton & Hove Albion v Ipswich Town",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-20",
+"time": "2pm",
+"t": "Nottingham Forest v Everton",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-20",
+"time": "2pm",
+"t": "Sunderland v Crystal Palace",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-20",
+"time": "4:30pm",
+"t": "Arsenal v Manchester United",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-21",
+"time": "8pm",
+"t": "Chelsea v Aston Villa",
+"comp": "Premier League"
 }
 ],
 "blues": {
-"note": "Waterford FC stay in the Premier Division for 2027, and a group led by William Fitzgerald took over the club on 3 December. League fixtures are due out on 16 December and the season starts on 5 February; first up is a Munster Senior Cup tie on 17 January.",
+"note": "Waterford FC are in the Premier Division for 2027 and the league fixtures came out today. The season opens at home to Derry City on Friday 5 February; first up is a Munster Senior Cup tie on 17 January.",
 "fixtures": [
 {
 "s": "2027-01-17",
@@ -65,6 +95,31 @@
 "t": "Waterford FC v College Corinthians",
 "comp": "Munster Senior Cup",
 "venue": "SETU Arena"
+},
+{
+"s": "2027-02-05",
+"time": "7:45pm",
+"t": "Waterford FC v Derry City",
+"comp": "Premier Division",
+"venue": "RSC"
+},
+{
+"s": "2027-02-12",
+"t": "UCD v Waterford FC",
+"comp": "Premier Division",
+"venue": "UCD Bowl"
+},
+{
+"s": "2027-03-12",
+"t": "Cork City v Waterford FC",
+"comp": "Premier Division",
+"venue": "Turners Cross"
+},
+{
+"s": "2027-03-15",
+"t": "Waterford FC v Bohemians",
+"comp": "Premier Division",
+"venue": "RSC"
 }
 ]
 }

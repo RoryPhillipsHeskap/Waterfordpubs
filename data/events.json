@@ -1201,7 +1201,8 @@
 "s": "2027-02-11",
 "c": "Live music",
 "src": "https://songkick.com/concerts/43438421-dug-at-bank-lane",
-"tix": 1
+"tix": 1,
+"time": "8pm"
 },
 {
 "t": "Gearóid Farrelly: No Pressure",
@@ -1964,6 +1965,15 @@
 "src": "https://garterlane.ie/events/national-theatre-live-les-liaisons-dangereuses/",
 "tix": 1,
 "d": "National Theatre Live screening."
+},
+{
+"t": "Déise Folk Festival: Heron Red",
+"v": "Bank Lane",
+"s": "2027-02-14",
+"time": "3pm",
+"c": "Live music",
+"src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/Heron-Red/43231446/",
+"tix": 1
 }
 ],
 "weekly": [

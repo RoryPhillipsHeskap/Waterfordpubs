@@ -1935,6 +1935,26 @@
 "time": "10pm",
 "free": 1,
 "d": "Indie and alternative anthems and dance classics."
+},
+{
+"t": "Winterval Olde Worlde Choir",
+"v": "Winterval Trail",
+"s": "2026-12-05",
+"e": "2026-12-20",
+"c": "Live music",
+"src": "https://winterval.ie/event/winterval-olde-worlde-choir",
+"free": 1,
+"d": "Carol singers in costume around the festival trail."
+},
+{
+"t": "Festive Lego Workshop",
+"v": "Waterford Cultural Quarter",
+"s": "2026-11-14",
+"e": "2026-12-22",
+"c": "Workshops",
+"src": "https://winterval.ie/event/festive-lego-workshop",
+"tix": 1,
+"d": "Christmas Lego building sessions for kids."
 }
 ],
 "weekly": [

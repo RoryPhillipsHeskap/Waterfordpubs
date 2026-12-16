@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-15",
+"updated": "2026-12-16",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1816,6 +1816,145 @@
 "src": "https://allevents.in/waterford/remembering-the-coningbeg-and-formby/200031165638059",
 "time": "11am",
 "d": "History talk remembering the Coningbeg and Formby."
+},
+{
+"t": "Jason Renegades",
+"v": "Tully's Bar",
+"s": "2026-12-16",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Darren & Shane",
+"v": "Tully's Bar",
+"s": "2026-12-17",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Soul Teachers Club",
+"v": "Tully's Bar",
+"s": "2026-12-18",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "DJ Wookie",
+"v": "Tully's Bar",
+"s": "2026-12-19",
+"c": "DJ",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Taylor & Pablo",
+"v": "Tully's Bar",
+"s": "2026-12-20",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Cinnte",
+"v": "Tully's Bar",
+"s": "2026-12-21",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Kalimbas Christmas Session",
+"v": "Tully's Bar",
+"s": "2026-12-22",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Chartini",
+"v": "Tully's Bar",
+"s": "2026-12-23",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "O'Neills Trad Session",
+"v": "Tully's Bar",
+"s": "2026-12-24",
+"c": "Trad",
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"d": "Christmas Eve trad session."
+},
+{
+"t": "Woody",
+"v": "Tully's Bar",
+"s": "2026-12-26",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Oisín O'Connor",
+"v": "Tully's Bar",
+"s": "2026-12-27",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Ailíse",
+"v": "Tully's Bar",
+"s": "2026-12-30",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"t": "Cinnte",
+"v": "Tully's Bar",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"d": "New Year's Eve."
+},
+{
+"t": "Maurice Crotty",
+"v": "Viking Hotel bar",
+"s": "2026-12-18",
+"c": "Live music",
+"src": "https://www.facebook.com/vikinghotelwaterford/"
+},
+{
+"t": "Large Bottle (Paul Curran)",
+"v": "Viking Hotel bar",
+"s": "2026-12-19",
+"c": "Live music",
+"src": "https://www.facebook.com/vikinghotelwaterford/"
+},
+{
+"t": "Seamus Dunne",
+"v": "Viking Hotel bar",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://www.facebook.com/vikinghotelwaterford/",
+"d": "New Year's Eve."
+},
+{
+"t": "Mick Comerford",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-18",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "David Flynn",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-19",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "Indie Disco with DJ Zoe",
+"v": "Bank Lane",
+"s": "2026-12-19",
+"c": "DJ",
+"src": "https://www.facebook.com/banklanewaterford/",
+"time": "10pm",
+"free": 1,
+"d": "Indie and alternative anthems and dance classics."
 }
 ],
 "weekly": [

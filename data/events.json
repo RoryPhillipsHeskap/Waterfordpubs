@@ -1944,7 +1944,7 @@
 "c": "Live music",
 "src": "https://winterval.ie/event/winterval-olde-worlde-choir",
 "free": 1,
-"d": "Carol singers in costume around the festival trail."
+"d": "Free festive choir on the Winterval trail."
 },
 {
 "t": "Festive Lego Workshop",
@@ -1955,6 +1955,15 @@
 "src": "https://winterval.ie/event/festive-lego-workshop",
 "tix": 1,
 "d": "Christmas Lego building sessions for kids."
+},
+{
+"t": "NT Live: Les Liaisons Dangereuses (screening)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-13",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/national-theatre-live-les-liaisons-dangereuses/",
+"tix": 1,
+"d": "National Theatre Live screening."
 }
 ],
 "weekly": [

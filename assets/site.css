@@ -413,3 +413,6 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
 @media (min-width: 900px) { .gal { grid-template-columns: repeat(3, 1fr); } }
 
 .shots { margin-top: 30px; } .shots h2 { font-size: 1.7rem; margin: 0 0 8px; } .shots p { max-width: 62ch; } .shotrow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 8px; max-width: 640px; } .shotrow img { width: 100%; height: auto; display: block; border: 3px solid var(--edge); }
+
+.demo { background: #ffd23f; color: #0b2147; padding: 14px 16px; margin: 18px 0 0; font-weight: 600; } .demo a { color: #0b2147; font-weight: 800; } .isdemo .claim { display: none; }
+.shots .where { width: 100%; max-width: 420px; height: auto; display: block; border: 3px solid var(--edge); margin-top: 12px; }

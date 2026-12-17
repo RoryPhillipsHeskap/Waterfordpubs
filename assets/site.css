@@ -407,3 +407,9 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
 
 .offer { background: var(--blue); color: #fff; padding: 22px 18px; margin: 22px -16px 0; } .offer h2 { font-size: 1.7rem; margin: 0 0 8px; color: #fff; } .offer p { margin: 0 0 14px; max-width: 62ch; } .offer .btn { background: #fff; color: #0d47a8; }
 @media (min-width: 900px) { .offer { margin: 26px 0 0; padding: 28px; } }
+
+.vfy.ftd { background: #ffd23f; color: #0b2147; }
+.gal { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; } .gal img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
+@media (min-width: 900px) { .gal { grid-template-columns: repeat(3, 1fr); } }
+
+.shots { margin-top: 30px; } .shots h2 { font-size: 1.7rem; margin: 0 0 8px; } .shots p { max-width: 62ch; } .shotrow { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 14px 0 8px; max-width: 640px; } .shotrow img { width: 100%; height: auto; display: block; border: 3px solid var(--edge); }

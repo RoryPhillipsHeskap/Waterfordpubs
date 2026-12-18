@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1967,6 +1967,47 @@
 "src": "https://www.facebook.com/FactoryWaterford/",
 "tix": 1,
 "d": "Free before 11:30pm; tickets on the app."
+},
+{
+"t": "Christmas DJ set with DJ Peter",
+"v": "Norris's Bar",
+"s": "2026-12-18",
+"time": "8:30pm",
+"c": "DJ",
+"d": "In the lounge.",
+"src": "https://www.facebook.com/norrissbar"
+},
+{
+"t": "Conor O'Neill",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-18",
+"time": "9:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/MAHeffernans/"
+},
+{
+"t": "Seattle",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-19",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/MAHeffernans/"
+},
+{
+"t": "Chris Sheehan",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-20",
+"time": "7pm",
+"c": "Live music",
+"src": "https://www.facebook.com/MAHeffernans/"
+},
+{
+"t": "Christmas Party with No Hot Ashes",
+"v": "Bank Lane",
+"s": "2026-12-22",
+"c": "Live music",
+"free": 1,
+"src": "https://www.facebook.com/banklanewaterford/"
 }
 ],
 "weekly": [
@@ -2180,9 +2221,9 @@
 "wd": 4,
 "t": "Vinyl Night DJ set",
 "v": "Shush",
-"time": "9pm",
+"time": "8pm",
 "c": "DJ",
-"d": "Vinyl DJ set, 9pm till late.",
+"d": "Vinyl DJ set with Daria, 8pm till late.",
 "src": "https://www.facebook.com/shushwaterford/"
 }
 ]

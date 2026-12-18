@@ -121,31 +121,6 @@
 "e": "2026-12-30"
 },
 {
-"t": "Simon P",
-"v": "Market Bar",
-"s": "2026-12-17",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "The Christmas Family: An Evening With Julian Walton",
-"v": "Medieval Museum",
-"s": "2026-12-17",
-"c": "Talks",
-"src": "https://winterval.ie/event/the-christmas-family-an-evening-with-julian-walton",
-"tix": 1,
-"time": "7pm"
-},
-{
-"t": "The Mighty Bear",
-"v": "The Hub",
-"s": "2026-12-17",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/the-mighty-bear-8/",
-"time": "9pm"
-},
-{
 "t": "Movies @ The Reg: Elf",
 "v": "The Reg",
 "s": "2026-12-17",
@@ -1778,13 +1753,6 @@
 "src": "https://allevents.in/waterford/remembering-the-coningbeg-and-formby/200031165638059",
 "time": "11am",
 "d": "History talk remembering the Coningbeg and Formby."
-},
-{
-"t": "Darren & Shane",
-"v": "Tully's Bar",
-"s": "2026-12-17",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
 },
 {
 "t": "Soul Teachers Club",

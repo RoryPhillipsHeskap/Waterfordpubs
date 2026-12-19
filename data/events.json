@@ -132,81 +132,6 @@
 "e": "2026-12-23"
 },
 {
-"t": "Tommy Comerford",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-18",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events/tommy-comerford-83/"
-},
-{
-"t": "3 For The Road",
-"v": "Kazbar",
-"s": "2026-12-18",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/3-for-the-road-31/",
-"time": "6pm"
-},
-{
-"t": "Phelan-Lou",
-"v": "Market Bar",
-"s": "2026-12-18",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Ruby's Rewind & Reload with DJ Derek",
-"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
-"s": "2026-12-18",
-"c": "DJ",
-"src": "https://livemusicwaterford.com/events/rubys-rewind-reload-with-dj-derek-3/",
-"time": "9pm"
-},
-{
-"t": "The High Kings",
-"v": "The Hive, Park Road",
-"s": "2026-12-18",
-"c": "Live music",
-"src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
-"d": "Winterval headline show.",
-"tix": 1,
-"time": "8pm"
-},
-{
-"t": "Knockadollys",
-"v": "The Hub",
-"s": "2026-12-18",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/knockadollys-8/",
-"time": "9pm"
-},
-{
-"t": "Jerry Fish",
-"v": "The Seantí",
-"s": "2026-12-18",
-"c": "Live music",
-"time": "8pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Bad Shirts Duo, then DJ Nicky",
-"v": "The Woodman",
-"s": "2026-12-18",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
-},
-{
-"t": "Anthony Roche",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-18",
-"time": "8:30pm",
-"c": "Live music",
-"d": "Winterval weekend music.",
-"src": "https://livemusicwaterford.com/events/anthony-roche-70/"
-},
-{
 "t": "Candlelight: Christmas Classics",
 "v": "Christ Church Cathedral",
 "s": "2026-12-19",
@@ -1755,13 +1680,6 @@
 "d": "History talk remembering the Coningbeg and Formby."
 },
 {
-"t": "Soul Teachers Club",
-"v": "Tully's Bar",
-"s": "2026-12-18",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
-},
-{
 "t": "DJ Wookie",
 "v": "Tully's Bar",
 "s": "2026-12-19",
@@ -1834,13 +1752,6 @@
 "d": "New Year's Eve."
 },
 {
-"t": "Maurice Crotty",
-"v": "Viking Hotel bar",
-"s": "2026-12-18",
-"c": "Live music",
-"src": "https://www.facebook.com/vikinghotelwaterford/"
-},
-{
 "t": "Large Bottle (Paul Curran)",
 "v": "Viking Hotel bar",
 "s": "2026-12-19",
@@ -1854,13 +1765,6 @@
 "c": "Live music",
 "src": "https://www.facebook.com/vikinghotelwaterford/",
 "d": "New Year's Eve."
-},
-{
-"t": "Mick Comerford",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2026-12-18",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
 },
 {
 "t": "David Flynn",
@@ -1935,23 +1839,6 @@
 "src": "https://www.facebook.com/FactoryWaterford/",
 "tix": 1,
 "d": "Free before 11:30pm; tickets on the app."
-},
-{
-"t": "Christmas DJ set with DJ Peter",
-"v": "Norris's Bar",
-"s": "2026-12-18",
-"time": "8:30pm",
-"c": "DJ",
-"d": "In the lounge.",
-"src": "https://www.facebook.com/norrissbar"
-},
-{
-"t": "Conor O'Neill",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-18",
-"time": "9:30pm",
-"c": "Live music",
-"src": "https://www.facebook.com/MAHeffernans/"
 },
 {
 "t": "Seattle",

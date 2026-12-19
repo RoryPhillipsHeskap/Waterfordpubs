@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1976,6 +1976,16 @@
 "c": "Live music",
 "free": 1,
 "src": "https://www.facebook.com/banklanewaterford/"
+},
+{
+"t": "Final Stop Xmas Jumper Night",
+"v": "Factory",
+"s": "2026-12-23",
+"time": "10pm",
+"c": "DJ",
+"tix": 1,
+"d": "Last stop of a 12 Pubs of Christmas night.",
+"src": "https://www.facebook.com/FactoryWaterford/"
 }
 ],
 "weekly": [

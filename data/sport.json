@@ -1,18 +1,6 @@
 {
-"updated": "2026-12-18",
+"updated": "2026-12-19",
 "fixtures": [
-{
-"s": "2026-12-18",
-"time": "7:45pm",
-"t": "Munster v Scarlets",
-"comp": "URC"
-},
-{
-"s": "2026-12-18",
-"time": "7:45pm",
-"t": "Ulster v Ospreys",
-"comp": "URC"
-},
 {
 "s": "2026-12-19",
 "time": "12:30pm",
@@ -84,10 +72,22 @@
 "time": "8pm",
 "t": "Chelsea v Aston Villa",
 "comp": "Premier League"
+},
+{
+"s": "2026-12-26",
+"time": "5:30pm",
+"t": "Hull City v Liverpool",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-26",
+"time": "8pm",
+"t": "Newcastle United v Manchester City",
+"comp": "Premier League"
 }
 ],
 "blues": {
-"note": "Waterford FC are in the Premier Division for 2027 and the league fixtures came out today. The season opens at home to Derry City on Friday 5 February; first up is a Munster Senior Cup tie on 17 January.",
+"note": "Waterford FC are in the Premier Division for 2027. The season opens at home to Derry City on Friday 5 February; first up is a Munster Senior Cup tie on 17 January.",
 "fixtures": [
 {
 "s": "2027-01-17",

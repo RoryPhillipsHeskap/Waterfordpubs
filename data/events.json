@@ -1892,6 +1892,64 @@
 "src": "https://waterfordinyourpocket.com/event/conscious-crafting-for-all-the-family-winterval-2026/",
 "d": "Winterval family crafting, €15, booking essential.",
 "tix": 1
+},
+{
+"t": "Kila",
+"v": "Bank Lane",
+"s": "2026-12-28",
+"c": "Live music",
+"src": "https://songkick.com/concerts/43490540-kila-at-bank-lane",
+"tix": 1
+},
+{
+"t": "Primavera (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-01-12",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-primavera/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
+"t": "Naza (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-02",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-naza/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
+"t": "Late Fame (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-09",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-late-fame/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
+"t": "Minotaur (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-16",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-minotaur/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
+"t": "Imelda May: Raised on Songs & Stories, The Lock In",
+"v": "Theatre Royal",
+"s": "2027-03-03",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/shows/",
+"d": "Extra date added. Tickets €47.50.",
+"tix": 1
 }
 ],
 "weekly": [

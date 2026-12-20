@@ -102,15 +102,6 @@
 "tix": 1
 },
 {
-"t": "Pick Your Christmas: festive film screenings",
-"v": "Garter Lane Arts Centre",
-"s": "2026-12-05",
-"e": "2026-12-19",
-"c": "Family",
-"src": "https://www.garterlane.ie/events",
-"tix": 1
-},
-{
 "t": "Snow White",
 "v": "SETU Arena",
 "s": "2026-12-12",
@@ -132,51 +123,6 @@
 "e": "2026-12-23"
 },
 {
-"t": "Candlelight: Christmas Classics",
-"v": "Christ Church Cathedral",
-"s": "2026-12-19",
-"c": "Live music",
-"src": "https://visitwaterford.com/our-events/christmas-in-waterford-2026",
-"d": "String quartet by candlelight.",
-"tix": 1,
-"time": "4pm & 6pm"
-},
-{
-"t": "Candlelight: Tribute to Michael Jackson",
-"v": "Christ Church Cathedral",
-"s": "2026-12-19",
-"c": "Live music",
-"src": "https://visitwaterford.com/event-category/music",
-"d": "String quartet by candlelight.",
-"tix": 1
-},
-{
-"t": "Roy Collins",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-19",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Marc Gonen vs SX2",
-"v": "Electric Avenue",
-"s": "2026-12-19",
-"c": "DJ",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
-"time": "10pm",
-"tix": 1
-},
-{
-"t": "Ebenezer (film)",
-"v": "Garter Lane Arts Centre",
-"s": "2026-12-19",
-"c": "Theatre",
-"time": "7:30pm",
-"src": "https://www.garterlane.ie/events",
-"tix": 1
-},
-{
 "t": "Winterval Santa and festival cruises on the Barrow Princess",
 "v": "Marina at Adelphi Quay",
 "s": "2026-12-19",
@@ -188,22 +134,6 @@
 "e": "2026-12-20"
 },
 {
-"t": "Thrillhouse",
-"v": "Market Bar",
-"s": "2026-12-19",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Delorean",
-"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
-"s": "2026-12-19",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/delorean-17/",
-"time": "9:30pm"
-},
-{
 "t": "Sounds of the Season",
 "v": "The Apple Market",
 "s": "2026-12-19",
@@ -213,60 +143,6 @@
 "free": 1,
 "d": "Free Winterval afternoon music on the Apple Market stage.",
 "e": "2026-12-23"
-},
-{
-"t": "Studio 54 Christmas Disco Brunch",
-"v": "The Granville Hotel (Trinity Suite)",
-"s": "2026-12-19",
-"time": "1pm",
-"c": "DJ",
-"src": "https://allevents.in/waterford/all",
-"d": "Disco-themed festive brunch party."
-},
-{
-"t": "Bob Geldof and The Boomtown Rats",
-"v": "The Hive, Park Road",
-"s": "2026-12-19",
-"c": "Live music",
-"src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
-"d": "Winterval headline show.",
-"tix": 1,
-"time": "8pm"
-},
-{
-"t": "Stevie & Fergal",
-"v": "The Hub",
-"s": "2026-12-19",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/stevie-fergal-8/",
-"time": "9pm"
-},
-{
-"t": "Jingle Bell Rock Christmas Party (Part 2!)",
-"v": "The Reg",
-"s": "2026-12-19",
-"time": "5pm",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/e/jingle-bell-rock-christmas-party-part-2-tickets-2004473651651",
-"tix": 1
-},
-{
-"t": "Christmas Music Bingo, then Anthony Roche and DJ Nicky",
-"v": "The Woodman",
-"s": "2026-12-19",
-"c": "Quiz",
-"src": "https://livemusicwaterford.com/events/christmas-music-bingo-2/",
-"time": "7pm",
-"d": "Bingo in The Yard, DJ in the lounge later."
-},
-{
-"t": "Rising Tide",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-19",
-"time": "8:30pm",
-"c": "Live music",
-"d": "Winterval weekend music.",
-"src": "https://livemusicwaterford.com/events/rising-tide-23/"
 },
 {
 "t": "Civic Carol Service",
@@ -1680,13 +1556,6 @@
 "d": "History talk remembering the Coningbeg and Formby."
 },
 {
-"t": "DJ Wookie",
-"v": "Tully's Bar",
-"s": "2026-12-19",
-"c": "DJ",
-"src": "https://www.facebook.com/tullysbarwaterford/"
-},
-{
 "t": "Taylor & Pablo",
 "v": "Tully's Bar",
 "s": "2026-12-20",
@@ -1752,36 +1621,12 @@
 "d": "New Year's Eve."
 },
 {
-"t": "Large Bottle (Paul Curran)",
-"v": "Viking Hotel bar",
-"s": "2026-12-19",
-"c": "Live music",
-"src": "https://www.facebook.com/vikinghotelwaterford/"
-},
-{
 "t": "Seamus Dunne",
 "v": "Viking Hotel bar",
 "s": "2026-12-31",
 "c": "Live music",
 "src": "https://www.facebook.com/vikinghotelwaterford/",
 "d": "New Year's Eve."
-},
-{
-"t": "David Flynn",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2026-12-19",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
-},
-{
-"t": "Indie Disco with DJ Zoe",
-"v": "Bank Lane",
-"s": "2026-12-19",
-"c": "DJ",
-"src": "https://www.facebook.com/banklanewaterford/",
-"time": "10pm",
-"free": 1,
-"d": "Indie and alternative anthems and dance classics."
 },
 {
 "t": "Winterval Olde Worlde Choir",
@@ -1830,23 +1675,6 @@
 "src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
 "tix": 1,
 "d": "Premier Division season opener."
-},
-{
-"t": "Xmas 90s Rave with DJ Mini",
-"v": "Factory",
-"s": "2026-12-19",
-"c": "DJ",
-"src": "https://www.facebook.com/FactoryWaterford/",
-"tix": 1,
-"d": "Free before 11:30pm; tickets on the app."
-},
-{
-"t": "Seattle",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-19",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/MAHeffernans/"
 },
 {
 "t": "Chris Sheehan",

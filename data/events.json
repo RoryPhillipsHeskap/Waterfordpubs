@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1950,6 +1950,31 @@
 "src": "https://theatreroyal.ie/shows/",
 "d": "Extra date added. Tickets €47.50.",
 "tix": 1
+},
+{
+"t": "Lebowski Live in The Yard, then DJ Mini",
+"v": "The Woodman",
+"s": "2026-12-20",
+"c": "Live music",
+"src": "https://www.facebook.com/thewoodman.waterford/",
+"time": "9pm",
+"d": "DJ Mini in the Woodman Lounge from 10pm till late."
+},
+{
+"t": "Delta Dogs",
+"v": "The Cove Bar",
+"s": "2026-12-29",
+"c": "Live music",
+"src": "https://www.facebook.com/thecovebarwaterford/",
+"d": "Blues night."
+},
+{
+"t": "New Year's Eve with Sleeze n Cheeze",
+"v": "The Cove Bar",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://www.facebook.com/thecovebarwaterford/",
+"d": "Glam rock to see in 2027."
 }
 ],
 "weekly": [

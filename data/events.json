@@ -1655,7 +1655,8 @@
 "c": "Theatre",
 "src": "https://garterlane.ie/events/national-theatre-live-les-liaisons-dangereuses/",
 "tix": 1,
-"d": "National Theatre Live screening."
+"d": "National Theatre Live screening.",
+"time": "7:30pm"
 },
 {
 "t": "Déise Folk Festival: Heron Red",
@@ -1719,14 +1720,6 @@
 "c": "Workshops",
 "src": "https://waterfordinyourpocket.com/event/conscious-crafting-for-all-the-family-winterval-2026/",
 "d": "Winterval family crafting, €15, booking essential.",
-"tix": 1
-},
-{
-"t": "Kila",
-"v": "Bank Lane",
-"s": "2026-12-28",
-"c": "Live music",
-"src": "https://songkick.com/concerts/43490540-kila-at-bank-lane",
 "tix": 1
 },
 {
@@ -1803,6 +1796,14 @@
 "c": "Live music",
 "src": "https://www.facebook.com/thecovebarwaterford/",
 "d": "Glam rock to see in 2027."
+},
+{
+"t": "Brendan McCarty",
+"v": "Pier 37 at the Tower Hotel",
+"s": "2026-12-20",
+"c": "Live music",
+"src": "https://wlrfm.com/whats-on-in-waterford/december-14th-20th-2026-4546998/",
+"d": "Sunday live music in Pier 37 Bar and Grill."
 }
 ],
 "weekly": [

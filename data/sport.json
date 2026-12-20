@@ -1,48 +1,6 @@
 {
-"updated": "2026-12-19",
+"updated": "2026-12-20",
 "fixtures": [
-{
-"s": "2026-12-19",
-"time": "12:30pm",
-"t": "Brentford v Newcastle United",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-19",
-"time": "3pm",
-"t": "Manchester City v Hull City",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-19",
-"time": "3pm",
-"t": "AFC Bournemouth v Coventry City",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-19",
-"time": "3pm",
-"t": "Leeds United v Fulham",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-19",
-"time": "5:30pm",
-"t": "Liverpool v Tottenham Hotspur",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-19",
-"time": "5:30pm",
-"t": "Leinster v Glasgow Warriors",
-"comp": "URC"
-},
-{
-"s": "2026-12-19",
-"time": "7:45pm",
-"t": "Connacht v Edinburgh",
-"comp": "URC"
-},
 {
 "s": "2026-12-20",
 "time": "2pm",
@@ -71,6 +29,36 @@
 "s": "2026-12-21",
 "time": "8pm",
 "t": "Chelsea v Aston Villa",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-26",
+"time": "12:30pm",
+"t": "Aston Villa v Leeds United",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-26",
+"time": "3pm",
+"t": "Everton v Sunderland",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-26",
+"time": "3pm",
+"t": "Fulham v Brighton & Hove Albion",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-26",
+"time": "3pm",
+"t": "Ipswich Town v Brentford",
+"comp": "Premier League"
+},
+{
+"s": "2026-12-26",
+"time": "3pm",
+"t": "Tottenham Hotspur v AFC Bournemouth",
 "comp": "Premier League"
 },
 {

@@ -386,9 +386,10 @@
 "v": "Bank Lane",
 "s": "2026-12-28",
 "c": "Live music",
-"src": "https://songkick.com/metro-areas/35762-ireland-waterford",
+"src": "https://livemusicwaterford.com/events-page/",
 "tix": 1,
-"time": "8pm"
+"time": "9pm",
+"d": "Tickets €25 plus booking fee."
 },
 {
 "t": "Phelan-Lou",
@@ -1434,21 +1435,24 @@
 "v": "Tully's Bar",
 "s": "2026-12-21",
 "c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"time": "9pm"
 },
 {
 "t": "Kalimbas Christmas Session",
 "v": "Tully's Bar",
 "s": "2026-12-22",
 "c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"time": "9pm"
 },
 {
 "t": "Chartini",
 "v": "Tully's Bar",
 "s": "2026-12-23",
 "c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"time": "9pm"
 },
 {
 "t": "O'Neills Trad Session",
@@ -1456,28 +1460,32 @@
 "s": "2026-12-24",
 "c": "Trad",
 "src": "https://www.facebook.com/tullysbarwaterford/",
-"d": "Christmas Eve trad session."
+"d": "Christmas Eve trad session.",
+"time": "9pm"
 },
 {
 "t": "Woody",
 "v": "Tully's Bar",
 "s": "2026-12-26",
 "c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"time": "9pm"
 },
 {
 "t": "Oisín O'Connor",
 "v": "Tully's Bar",
 "s": "2026-12-27",
 "c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"time": "9pm"
 },
 {
 "t": "Ailíse",
 "v": "Tully's Bar",
 "s": "2026-12-30",
 "c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"time": "9pm"
 },
 {
 "t": "Cinnte",
@@ -1485,7 +1493,8 @@
 "s": "2026-12-31",
 "c": "Live music",
 "src": "https://www.facebook.com/tullysbarwaterford/",
-"d": "New Year's Eve."
+"d": "New Year's Eve.",
+"time": "9pm"
 },
 {
 "t": "Seamus Dunne",
@@ -1540,7 +1549,8 @@
 "s": "2026-12-22",
 "c": "Live music",
 "free": 1,
-"src": "https://www.facebook.com/banklanewaterford/"
+"src": "https://www.facebook.com/banklanewaterford/",
+"time": "9pm"
 },
 {
 "t": "Final Stop Xmas Jumper Night",
@@ -1652,6 +1662,66 @@
 "c": "DJ",
 "src": "https://www.facebook.com/DownesBar/",
 "d": "The monthly vinyl night, moved to a Tuesday for December."
+},
+{
+"t": "Déise Folk Festival: Sárán Mulligan & Muirine Nic Róibín",
+"v": "Medieval Museum",
+"s": "2027-02-14",
+"time": "1pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
+"tix": 1
+},
+{
+"t": "Déise Folk Festival: Briars & In The Willows",
+"v": "Bank Lane",
+"s": "2027-02-14",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Déise Folk Festival: Fuaim session",
+"v": "Katty Barry's",
+"s": "2027-02-14",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Déise Folk Festival: Seán Keane",
+"v": "Bank Lane",
+"s": "2027-02-16",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
+"tix": 1
+},
+{
+"t": "Déise Folk Festival: Neill Byrne, Edel Fox & Caoimhín Ó Fearghail",
+"v": "Phil Grimes",
+"s": "2027-02-17",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Déise Folk Festival: Susan O'Neill & Niamh Bury",
+"v": "Bank Lane",
+"s": "2027-02-18",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
+"tix": 1
+},
+{
+"t": "Déise Folk Festival: The Wran",
+"v": "Bank Lane",
+"s": "2027-02-19",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
+"tix": 1
 }
 ],
 "weekly": [

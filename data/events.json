@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20",
+"updated": "2026-12-21",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1804,6 +1804,22 @@
 "c": "Live music",
 "src": "https://wlrfm.com/whats-on-in-waterford/december-14th-20th-2026-4546998/",
 "d": "Sunday live music in Pier 37 Bar and Grill."
+},
+{
+"t": "New Year's Eve with DJ Bryan",
+"v": "Fitzwilton Hotel bar",
+"s": "2026-12-31",
+"c": "DJ",
+"src": "https://www.facebook.com/FitzwiltonHotelWaterford/",
+"d": "Dinner and a DJ to ring in 2027."
+},
+{
+"t": "Vinyl Tuesday",
+"v": "Henry Downes",
+"s": "2026-12-29",
+"c": "DJ",
+"src": "https://www.facebook.com/DownesBar/",
+"d": "The monthly vinyl night, moved to a Tuesday for December."
 }
 ],
 "weekly": [

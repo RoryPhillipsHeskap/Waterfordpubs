@@ -123,17 +123,6 @@
 "e": "2026-12-23"
 },
 {
-"t": "Winterval Santa and festival cruises on the Barrow Princess",
-"v": "Marina at Adelphi Quay",
-"s": "2026-12-19",
-"c": "Family",
-"time": "11am, 1pm & 3pm",
-"src": "https://visitwaterford.com/our-events/winterval-cruises-on-the-barrow-princess",
-"tix": 1,
-"d": "75-minute river cruises; Santa sailings earlier, festival cruise at 3pm.",
-"e": "2026-12-20"
-},
-{
 "t": "Sounds of the Season",
 "v": "The Apple Market",
 "s": "2026-12-19",
@@ -143,112 +132,6 @@
 "free": 1,
 "d": "Free Winterval afternoon music on the Apple Market stage.",
 "e": "2026-12-23"
-},
-{
-"t": "Civic Carol Service",
-"v": "Cathedral Square",
-"s": "2026-12-20",
-"time": "4pm",
-"c": "Live music",
-"src": "https://allevents.in/waterford/all",
-"d": "Cathedral Choir, Waterford City Brass and readings."
-},
-{
-"t": "Winter Songs, Winter Stories",
-"v": "GOMA Gallery of Modern Art",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
-"time": "5pm",
-"tix": 1
-},
-{
-"t": "Buskaid",
-"v": "John Roberts Square",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.winterval.ie/",
-"free": 1,
-"time": "1pm"
-},
-{
-"t": "Fierce Mild",
-"v": "Market Bar",
-"s": "2026-12-20",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Mad Ferritt, Oasis tribute",
-"v": "The Hive, Park Road",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.waterford-news.ie/news/winterval-set-to-light-up-waterford-with-festive-programme-for-2026_arid-20332253.html",
-"d": "Winterval headline show.",
-"tix": 1,
-"time": "8pm"
-},
-{
-"t": "Deedo",
-"v": "The Hub",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/deedo-58/",
-"time": "9pm"
-},
-{
-"t": "Movies @ The Reg: Home Alone",
-"v": "The Reg",
-"s": "2026-12-20",
-"time": "1pm, 3pm & 5pm",
-"c": "Family",
-"src": "https://thereg.ie/venue/the-reg-waterford/page/2/",
-"d": "Christmas film screenings."
-},
-{
-"t": "Sweep Down to the Sea: The Songs of Percy French",
-"v": "The Seantí",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/music--events/",
-"time": "7pm",
-"tix": 1
-},
-{
-"t": "The Big Fat Quiz of the Year",
-"v": "Jarrz",
-"s": "2026-12-20",
-"time": "7pm",
-"c": "Quiz",
-"free": 1,
-"src": "https://www.instagram.com/jarrzbars/",
-"d": "Christmas quiz, teams of up to six; no bookings, arrive early."
-},
-{
-"t": "Chris & Billy, then a live DJ",
-"v": "The Woodman",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
-},
-{
-"t": "Anthony Roche",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-20",
-"time": "5pm",
-"c": "Live music",
-"d": "Winterval Sunday afternoon music.",
-"src": "https://livemusicwaterford.com/events/anthony-roche-71/"
-},
-{
-"t": "Lebowski Duo",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-20",
-"time": "8pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/lebowski-duo-22/"
 },
 {
 "t": "Soulteachers Club",
@@ -1547,22 +1430,6 @@
 "d": "Queen and ABBA hits by candlelight."
 },
 {
-"t": "Remembering the Coningbeg & Formby",
-"v": "The Quay",
-"s": "2026-12-20",
-"c": "Talks",
-"src": "https://allevents.in/waterford/remembering-the-coningbeg-and-formby/200031165638059",
-"time": "11am",
-"d": "History talk remembering the Coningbeg and Formby."
-},
-{
-"t": "Taylor & Pablo",
-"v": "Tully's Bar",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/"
-},
-{
 "t": "Cinnte",
 "v": "Tully's Bar",
 "s": "2026-12-21",
@@ -1629,16 +1496,6 @@
 "d": "New Year's Eve."
 },
 {
-"t": "Winterval Olde Worlde Choir",
-"v": "Winterval Trail",
-"s": "2026-12-05",
-"e": "2026-12-20",
-"c": "Live music",
-"src": "https://winterval.ie/event/winterval-olde-worlde-choir",
-"free": 1,
-"d": "Free festive choir on the Winterval trail."
-},
-{
 "t": "Festive Lego Workshop",
 "v": "Waterford Cultural Quarter",
 "s": "2026-11-14",
@@ -1676,14 +1533,6 @@
 "src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
 "tix": 1,
 "d": "Premier Division season opener."
-},
-{
-"t": "Chris Sheehan",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-20",
-"time": "7pm",
-"c": "Live music",
-"src": "https://www.facebook.com/MAHeffernans/"
 },
 {
 "t": "Christmas Party with No Hot Ashes",
@@ -1773,15 +1622,6 @@
 "tix": 1
 },
 {
-"t": "Lebowski Live in The Yard, then DJ Mini",
-"v": "The Woodman",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm",
-"d": "DJ Mini in the Woodman Lounge from 10pm till late."
-},
-{
 "t": "Delta Dogs",
 "v": "The Cove Bar",
 "s": "2026-12-29",
@@ -1796,14 +1636,6 @@
 "c": "Live music",
 "src": "https://www.facebook.com/thecovebarwaterford/",
 "d": "Glam rock to see in 2027."
-},
-{
-"t": "Brendan McCarty",
-"v": "Pier 37 at the Tower Hotel",
-"s": "2026-12-20",
-"c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/december-14th-20th-2026-4546998/",
-"d": "Sunday live music in Pier 37 Bar and Grill."
 },
 {
 "t": "New Year's Eve with DJ Bryan",

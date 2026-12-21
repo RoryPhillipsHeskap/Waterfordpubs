@@ -1722,6 +1722,46 @@
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events-page/",
 "tix": 1
+},
+{
+"t": "Kids Circus Workshop",
+"v": "The Hive, Park Road",
+"s": "2026-12-27",
+"e": "2026-12-29",
+"time": "11am",
+"c": "Workshops",
+"tix": 1,
+"d": "Circus skills for children in the big top.",
+"src": "https://allevents.in/waterford/kids-circus-workshop/100002005092841665"
+},
+{
+"t": "Waterford v Kildare (hurling)",
+"v": "Walsh Park",
+"s": "2027-01-24",
+"time": "2:30pm",
+"c": "Sport",
+"d": "Allianz Hurling League, Division 1B, round 1.",
+"src": "https://allevents.in/co-waterford/waterford-v-kildare-allianz-hurling-league-roinn-1b-round-1/210001856291173"
+},
+{
+"t": "Flow State: Yoga & Live Electronic Music",
+"v": "St Patrick's Gateway",
+"s": "2027-01-30",
+"time": "11:15am",
+"c": "Workshops",
+"tix": 1,
+"d": "With Art Devine and Declan Beare.",
+"src": "https://www.eventbrite.com/e/flow-state-yoga-live-electronic-music-with-art-devine-and-declan-beare-tickets-2004548769330"
+},
+{
+"t": "Candlelight: Valentine's Day Special",
+"v": "Christ Church Cathedral",
+"s": "2027-02-13",
+"time": "6pm",
+"c": "Live music",
+"tix": 1,
+"d": "Candlelit concert, about an hour.",
+"src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
 }
 ],
 "weekly": [

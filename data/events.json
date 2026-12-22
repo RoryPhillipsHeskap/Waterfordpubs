@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1762,6 +1762,24 @@
 "tix": 1,
 "d": "Candlelit concert, about an hour.",
 "src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
+},
+{
+"t": "Live DJ",
+"v": "The Reg",
+"s": "2026-12-22",
+"c": "DJ",
+"src": "https://www.instagram.com/theregwaterford/",
+"time": "10pm",
+"d": "Live DJ from 10pm, open late."
+},
+{
+"t": "Live DJ",
+"v": "The Reg",
+"s": "2026-12-23",
+"c": "DJ",
+"src": "https://www.instagram.com/theregwaterford/",
+"time": "10pm",
+"d": "Live DJ from 10pm, open late."
 }
 ],
 "weekly": [
@@ -1979,6 +1997,22 @@
 "c": "DJ",
 "d": "Vinyl DJ set with Daria, 8pm till late.",
 "src": "https://www.facebook.com/shushwaterford/"
+},
+{
+"wd": 2,
+"t": "Tully's Open Mic",
+"v": "Tully's Bar",
+"c": "Live music",
+"d": "Weekly open mic night.",
+"src": "https://www.facebook.com/tullysbarwaterford/"
+},
+{
+"wd": 3,
+"t": "Tully's Trad Session",
+"v": "Tully's Bar",
+"c": "Trad",
+"d": "Weekly trad session.",
+"src": "https://www.facebook.com/tullysbarwaterford/"
 }
 ]
 }

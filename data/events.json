@@ -60,16 +60,6 @@
 "src": "https://waterfordinyourpocket.com/event/viking-elf-trail-winterval-2026/"
 },
 {
-"t": "Christmas Craft Fair",
-"v": "Garter Lane Arts Centre",
-"s": "2026-11-20",
-"e": "2026-12-21",
-"c": "Festival",
-"src": "https://garterlane.ie/events/christmas-craft-fair-3/",
-"free": 1,
-"d": "Local makers' gifts in the Garter Lane Gallery, daily."
-},
-{
 "t": "Santa's Grotto upstairs at BroadStreet",
 "v": "BroadStreet Bar & Grill",
 "s": "2026-11-28",
@@ -132,46 +122,6 @@
 "free": 1,
 "d": "Free Winterval afternoon music on the Apple Market stage.",
 "e": "2026-12-23"
-},
-{
-"t": "Soulteachers Club",
-"v": "Market Bar",
-"s": "2026-12-21",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Baby Root",
-"v": "The Hub",
-"s": "2026-12-21",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/baby-root-17/",
-"time": "9pm"
-},
-{
-"t": "Taylor & Pablo, then a live DJ",
-"v": "The Woodman",
-"s": "2026-12-21",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "9pm"
-},
-{
-"t": "John Mullins",
-"v": "Uisce Beatha",
-"s": "2026-12-21",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/john-mullins-102/",
-"time": "9pm"
-},
-{
-"t": "Slainnte",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-21",
-"time": "8:30pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/slainnte-31/"
 },
 {
 "t": "Lou&Smurph",
@@ -1429,14 +1379,6 @@
 "time": "8pm",
 "tix": 1,
 "d": "Queen and ABBA hits by candlelight."
-},
-{
-"t": "Cinnte",
-"v": "Tully's Bar",
-"s": "2026-12-21",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/",
-"time": "9pm"
 },
 {
 "t": "Kalimbas Christmas Session",

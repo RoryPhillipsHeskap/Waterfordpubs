@@ -1746,12 +1746,14 @@
 "src": "https://wlrfm.com/whats-on-in-waterford/december-21st-23rd-2026-4548431/"
 },
 {
-"t": "Soul Teachers Club",
-"v": "The Reg",
-"s": "2026-12-27",
-"time": "8pm",
-"c": "Live music",
-"src": "https://thereg.ie/event/live-music-sundays-with-soul-teachers-club/2026-12-27/"
+"t": "David Begley: Monotype Workshop",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-20",
+"time": "10am",
+"c": "Workshops",
+"tix": 1,
+"d": "Day-long printmaking workshop at Garter Lane Studios, €65.",
+"src": "https://garterlane.ie/events/david-begley-monotype-workshop/"
 }
 ],
 "weekly": [
@@ -1856,7 +1858,8 @@
 "t": "Soul Teachers Club",
 "v": "The Reg",
 "c": "Live music",
-"src": "https://thereg.ie/events/category/live-events/"
+"src": "https://thereg.ie/event/live-music-sundays-with-soul-teachers-club/2026-12-27/",
+"time": "8pm"
 },
 {
 "wd": 1,

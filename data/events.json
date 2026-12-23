@@ -88,7 +88,7 @@
 "src": "https://theatreroyal.ticketsolve.com/ticketbooth/shows/873666941/events/128662185",
 "e": "2026-12-30",
 "time": "2:30pm & 7:30pm",
-"d": "Waterford Panto Society. Tickets €20 to €24.50. Selling fast.",
+"d": "Waterford Panto Society. Tickets €20 to €24.50. Very limited availability.",
 "tix": 1
 },
 {
@@ -1677,6 +1677,15 @@
 "tix": 1,
 "d": "Day-long printmaking workshop at Garter Lane Studios, €65.",
 "src": "https://garterlane.ie/events/david-begley-monotype-workshop/"
+},
+{
+"t": "Waterford v Antrim (hurling)",
+"v": "Walsh Park",
+"s": "2027-02-21",
+"time": "1pm",
+"c": "Sport",
+"d": "Allianz Hurling League, Division 1B, round 4.",
+"src": "https://allevents.in/co-waterford/waterford-v-antrim-allianz-hurling-league-roinn-1b-round-4/210001122976234"
 }
 ],
 "weekly": [

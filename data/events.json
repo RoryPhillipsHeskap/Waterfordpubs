@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-22",
+"updated": "2026-12-23",
 "events": [
 {
 "t": "Winterval 2026",
@@ -124,14 +124,6 @@
 "e": "2026-12-23"
 },
 {
-"t": "Lou&Smurph",
-"v": "Market Bar",
-"s": "2026-12-22",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
 "t": "The Winterval Circus",
 "v": "Park Road, beside the People's Park",
 "s": "2026-12-22",
@@ -140,40 +132,6 @@
 "tix": 1,
 "e": "2027-01-03",
 "time": "3pm"
-},
-{
-"t": "Christmas from the Heart",
-"v": "Sacred Heart Church, The Folly",
-"s": "2026-12-22",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
-"time": "8pm",
-"d": "Glenn Murphy with the Sing for Joy Choir.",
-"tix": 1
-},
-{
-"t": "Ger Burke",
-"v": "The Hub",
-"s": "2026-12-22",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/ger-burke-7/",
-"time": "9pm"
-},
-{
-"t": "Anthony Roche, then 3 For The Road",
-"v": "The Woodman",
-"s": "2026-12-22",
-"c": "Live music",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "7pm"
-},
-{
-"t": "Celtic Brew",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-22",
-"time": "9pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/celtic-brew-15/"
 },
 {
 "t": "Christmas with Lumina",
@@ -1382,14 +1340,6 @@
 "d": "Queen and ABBA hits by candlelight."
 },
 {
-"t": "Kalimbas Christmas Session",
-"v": "Tully's Bar",
-"s": "2026-12-22",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/",
-"time": "9pm"
-},
-{
 "t": "Chartini",
 "v": "Tully's Bar",
 "s": "2026-12-23",
@@ -1448,16 +1398,6 @@
 "d": "New Year's Eve."
 },
 {
-"t": "Festive Lego Workshop",
-"v": "Waterford Cultural Quarter",
-"s": "2026-11-14",
-"e": "2026-12-22",
-"c": "Workshops",
-"src": "https://winterval.ie/event/festive-lego-workshop",
-"tix": 1,
-"d": "Christmas Lego building sessions for kids."
-},
-{
 "t": "NT Live: Les Liaisons Dangereuses (screening)",
 "v": "Garter Lane Arts Centre",
 "s": "2027-02-13",
@@ -1485,15 +1425,6 @@
 "src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
 "tix": 1,
 "d": "Premier Division season opener."
-},
-{
-"t": "Christmas Party with No Hot Ashes",
-"v": "Bank Lane",
-"s": "2026-12-22",
-"c": "Live music",
-"free": 1,
-"src": "https://www.facebook.com/banklanewaterford/",
-"time": "9pm"
 },
 {
 "t": "Final Stop Xmas Jumper Night",
@@ -1705,15 +1636,6 @@
 "tix": 1,
 "d": "Candlelit concert, about an hour.",
 "src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
-},
-{
-"t": "Live DJ",
-"v": "The Reg",
-"s": "2026-12-22",
-"c": "DJ",
-"src": "https://www.instagram.com/theregwaterford/",
-"time": "10pm",
-"d": "Live DJ from 10pm, open late."
 },
 {
 "t": "Live DJ",

@@ -38,6 +38,16 @@ Line 1, the greeting. Use the weekday:
 
 Line 2: the date, as `<Weekday D Month>`. From 1 to 23 December add ` · <N> sleeps to Christmas`
 (N = 25 minus the day of the month). On 24 December add ` · Christmas Eve`.
+On 25 December add ` · Happy Christmas`. From 26 to 30 December add ` · <N> sleeps to the New Year`
+(N = 32 minus the day of the month, so 6 on the 26th and 2 on the 30th). On 31 December add ` · New Year's Eve`. On 1 January add ` · Happy New Year`. From 2 January add nothing.
+
+**Christmas Day (25 December).** Pubs in Ireland are closed, so nothing is on tonight. Still post:
+- Line 1 is `Happy Christmas, Waterford 🎄` (on a Friday: `Happy Christmas, Waterford 🎄 Your weekend, sorted`).
+- Add the line `Pubs are closed today for Christmas Day. Back tomorrow for St Stephen's night.`
+- On a Friday round-up, leave out the `TONIGHT` heading and start with `ST STEPHEN'S NIGHT` (Saturday), then `SUNDAY`.
+- If it is not a Friday, post the St Stephen's Day image (`node tools/render-instagram.mjs social/out/instagram-today.jpg <26 December date>`)
+  with up to 5 of that night's listings under the heading `ST STEPHEN'S NIGHT`. This overrides the "empty list, post nothing" rule in section A.
+**New Year's Day (1 January).** Line 1 is `Happy New Year, Waterford 🎆` (on a Friday add ` Your weekend, sorted`). Post as normal otherwise.
 
 Then a blank line, then up to 5 lines: `• <title> at <venue>, <time>` (leave the time out if there is none).
 Prefer ticketed shows, named acts and trad sessions.

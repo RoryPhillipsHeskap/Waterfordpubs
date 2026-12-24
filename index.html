@@ -38,19 +38,31 @@
   <p class="hsum" id="hsum"><!--HSUM--></p>
   <button class="btn shr" id="shtn" type="button" hidden data-st="" data-sp="/tonight?utm_source=share"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v6h14v-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="shtl">Share tonight's list</span></button>
   <a class="xmas" id="xmas" href="/christmas" hidden>Christmas and New Year's Eve guide &rarr;</a><script>(function(){var d=new Date(),m=d.getMonth(),n=d.getDate();if((m===10&&n>=15)||m===11||(m===0&&n<=1))document.getElementById("xmas").hidden=false;if(m===11||(m===0&&n<=6))document.querySelector(".hero").classList.add("snow")})()</script>
-  <!-- Countdown. To change what it counts down to, edit the list below: ["Name", "date and time in UTC", "greeting shown on the day"].
-       It uses the first one that hasn't passed, shows the greeting for that day, then moves to the next. Irish winter time is UTC (ends in Z); in summer use +01:00 instead of Z. -->
-  <div class="cd" id="cd" hidden data-events='[["Christmas","2026-12-25T00:00:00Z","Happy Christmas, Waterford!"],["the New Year","2027-01-01T00:00:00Z","Happy New Year, Waterford!"]]'>
+  <!-- Countdown. It always shows the next big date and works out the yearly ones by itself, every year:
+       New Year, St Patrick's Day, the Easter weekend, the May, June and August bank holiday weekends, Halloween and Christmas.
+       Dates that change each year (such as the Six Nations) go in the list below: ["Name", "date and time in UTC", "greeting shown on the day"].
+       Irish winter time is UTC (ends in Z); in summer use +01:00 instead of Z. Past entries are ignored, so old ones can stay. -->
+  <div class="cd" id="cd" hidden data-events='[["the Six Nations","2027-02-05T20:10:00Z","The Six Nations is under way. Ireland v England tonight"]]'>
     <p class="cdl"><span id="cdw">Countdown to</span> <b id="cdn"></b></p>
     <p class="vh" id="cds"></p>
     <div class="cdr" id="cdr" aria-hidden="true"><span class="cdu"><b data-u="d">00</b><i>Days</i></span><span class="cdu"><b data-u="h">00</b><i>Hrs</i></span><span class="cdu"><b data-u="m">00</b><i>Mins</i></span><span class="cdu"><b data-u="s">00</b><i>Secs</i></span></div>
   </div>
-  <script>(function(){var box=document.getElementById("cd");if(!box)return;var ev;try{ev=JSON.parse(box.getAttribute("data-events"))}catch(e){return}
+  <script>(function(){var box=document.getElementById("cd");if(!box)return;var ev=[];try{ev=JSON.parse(box.getAttribute("data-events"))||[]}catch(e){ev=[]}
+  ev=ev.map(function(x){return [x[0],Date.parse(x[1]),x[2]]});
+  /* Yearly dates, worked out for this year and next in the visitor's own (Irish) time. */
+  function easter(y){var a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),mo=Math.floor((h+l-7*m+114)/31),da=(h+l-7*m+114)%31+1;return new Date(y,mo-1,da)}
+  function friBefore1stMon(y,mo){var d=new Date(y,mo,1);while(d.getDay()!==1)d.setDate(d.getDate()+1);d.setDate(d.getDate()-3);return d}
+  var y0=new Date().getFullYear();[y0,y0+1].forEach(function(y){var gf=easter(y);gf.setDate(gf.getDate()-2);
+    ev.push(["the New Year",+new Date(y,0,1),"Happy New Year, Waterford!"],["St Patrick's Day",+new Date(y,2,17),"Happy St Patrick's Day, Waterford!"],
+      ["the Easter weekend",+gf,"Happy Easter weekend, Waterford!"],["the May bank holiday weekend",+friBefore1stMon(y,4),"It's the May bank holiday weekend, Waterford!"],
+      ["the June bank holiday weekend",+friBefore1stMon(y,5),"It's the June bank holiday weekend, Waterford!"],["the August bank holiday weekend",+friBefore1stMon(y,7),"It's the August bank holiday weekend, Waterford!"],
+      ["Halloween",+new Date(y,9,31),"Happy Halloween, Waterford!"],["Christmas",+new Date(y,11,25),"Happy Christmas, Waterford!"])});
+  ev=ev.filter(function(x){return !isNaN(x[1])}).sort(function(a,b){return a[1]-b[1]});
   var row=document.getElementById("cdr"),nm=document.getElementById("cdn"),lead=document.getElementById("cdw"),say=document.getElementById("cds"),cells={},last={},lastMin=-1,timer;
   [].forEach.call(row.querySelectorAll("b"),function(b){cells[b.getAttribute("data-u")]=b});
   function p2(n){return n<10?"0"+n:""+n}
   function put(k,v){if(last[k]===v)return;var first=last[k]===undefined;last[k]=v;var b=cells[k];b.textContent=v;if(!first){b.classList.remove("fl");void b.offsetWidth;b.classList.add("fl")}}
-  function tick(){var now=Date.now(),cur=null,i,t;for(i=0;i<ev.length;i++){t=Date.parse(ev[i][1]);if(isNaN(t))continue;if(now<t+864e5){cur=ev[i];break}}
+  function tick(){var now=Date.now(),cur=null,i,t;for(i=0;i<ev.length;i++){t=ev[i][1];if(now<t+864e5){cur=ev[i];break}}
     if(!cur){box.hidden=true;clearInterval(timer);return}
     box.hidden=false;var left=t-now;
     if(left<=0){lead.textContent="";nm.textContent=cur[2]||cur[0];row.hidden=true;say.textContent="";box.classList.add("day");return}

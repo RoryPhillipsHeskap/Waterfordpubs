@@ -14,6 +14,16 @@ Work out today's weekday in Irish time (Europe/Dublin) from `from`.
 - If it is **Friday**, do the weekend round-up in section D instead of sections B and C.
 - If tonight's list is **empty** (and it is not Friday), make and post nothing. Report "nothing listed tonight".
 
+## Yearly job: the Six Nations date for the home page countdown
+
+On the first run in **November** each year (and on any run in December or January if it is still missing):
+the home page countdown in `index.html` works out its yearly dates by itself, but the Six Nations date changes every year.
+Look in the `data-events` list on the `id="cd"` element. If it has no entry for the coming February, look up Ireland's
+first match of next year's men's Six Nations on irishrugby.ie or sixnationsrugby.com and add one entry in the same format:
+`["the Six Nations","<date and kick-off time in UTC>","The Six Nations is under way. <Home> v <Away> tonight"]`
+(write "today" instead of "tonight" for a kick-off before 5pm). Change nothing else in that file, commit and push,
+and mention it in the report. If the fixtures are not published yet, say so in the report and try again on the next run.
+
 ## B. The image (every day except Friday)
 
 1. Run `node tools/render-instagram.mjs social/out/instagram-today.jpg`.

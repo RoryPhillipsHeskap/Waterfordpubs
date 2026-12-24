@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-23",
+"updated": "2026-12-24",
 "events": [
 {
 "t": "Winterval 2026",
@@ -1686,6 +1686,15 @@
 "c": "Sport",
 "d": "Allianz Hurling League, Division 1B, round 4.",
 "src": "https://allevents.in/co-waterford/waterford-v-antrim-allianz-hurling-league-roinn-1b-round-4/210001122976234"
+},
+{
+"t": "Open Trad Session",
+"v": "Nickys",
+"s": "2026-12-30",
+"c": "Trad",
+"time": "8:30pm",
+"d": "Open trad session moved to Wednesday over Christmas; all welcome.",
+"src": "https://www.facebook.com/nickysbar32/"
 }
 ],
 "weekly": [

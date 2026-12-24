@@ -2,15 +2,6 @@
 "updated": "2026-12-24",
 "events": [
 {
-"t": "Winterval 2026",
-"v": "Across Waterford City",
-"s": "2026-11-13",
-"c": "Festival",
-"src": "https://visitwaterford.com/our-events/winterval-2026-waterford-christmas-festival",
-"e": "2026-12-23",
-"d": "Christmas markets, lights, family attractions and weekend live music."
-},
-{
 "t": "Victorian Christmas at the Bishop's Palace",
 "v": "Bishop's Palace",
 "s": "2026-11-13",
@@ -29,46 +20,6 @@
 "src": "https://visitwaterford.com/our-events/childrens-christmas-trail-at-waterford-treasures",
 "tix": 1,
 "d": "Clue-solving festive trail through the museums."
-},
-{
-"t": "The Polish Christmas Village",
-"v": "Arundel Square",
-"s": "2026-11-13",
-"e": "2026-12-23",
-"c": "Family",
-"src": "https://waterfordinyourpocket.com/all-events/",
-"free": 1,
-"d": "Winterval Polish market stalls; gingerbread workshops cost extra."
-},
-{
-"t": "Winterval Fairground",
-"v": "John Roberts Square",
-"s": "2026-11-13",
-"e": "2026-12-23",
-"c": "Family",
-"src": "https://winterval.ie/events/ticketed",
-"d": "Festive fairground rides, paid per ride."
-},
-{
-"t": "Viking Elf Trail",
-"v": "City Square Shopping Centre",
-"s": "2026-11-13",
-"e": "2026-12-23",
-"c": "Family",
-"free": 1,
-"d": "Free Winterval elf trail for kids.",
-"src": "https://waterfordinyourpocket.com/event/viking-elf-trail-winterval-2026/"
-},
-{
-"t": "Santa's Grotto upstairs at BroadStreet",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-11-28",
-"e": "2026-12-23",
-"c": "Family",
-"src": "https://www.facebook.com/BroadStreetBarWaterford/",
-"time": "From 1pm most days",
-"d": "Selected dates. Book ahead, walk-ins accepted.",
-"tix": 1
 },
 {
 "t": "Santa's Grotto at City Square",
@@ -102,28 +53,6 @@
 "e": "2026-12-30"
 },
 {
-"t": "Movies @ The Reg: Elf",
-"v": "The Reg",
-"s": "2026-12-17",
-"c": "Family",
-"time": "1pm & 3pm",
-"src": "https://winterval.ie/event/movies-the-reg",
-"free": 1,
-"d": "Free Winterval film screenings, no booking needed.",
-"e": "2026-12-23"
-},
-{
-"t": "Sounds of the Season",
-"v": "The Apple Market",
-"s": "2026-12-19",
-"time": "1pm",
-"c": "Live music",
-"src": "https://winterval.ie/event/winterval-main-stage",
-"free": 1,
-"d": "Free Winterval afternoon music on the Apple Market stage.",
-"e": "2026-12-23"
-},
-{
 "t": "The Winterval Circus",
 "v": "Park Road, beside the People's Park",
 "s": "2026-12-22",
@@ -132,64 +61,6 @@
 "tix": 1,
 "e": "2027-01-03",
 "time": "3pm"
-},
-{
-"t": "Christmas with Lumina",
-"v": "Franciscan Friary",
-"s": "2026-12-23",
-"c": "Live music",
-"src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
-"time": "5:30pm",
-"tix": 1
-},
-{
-"t": "Monticelli",
-"v": "Market Bar",
-"s": "2026-12-23",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Post-box Collection Show",
-"v": "The Apple Market",
-"s": "2026-12-23",
-"c": "Family",
-"src": "https://allevents.in/waterford/post-box-collection-show/200031013036917",
-"free": 1,
-"time": "4:30pm"
-},
-{
-"t": "Anthony Roche",
-"v": "The Hub",
-"s": "2026-12-23",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/anthony-roche-57/",
-"time": "9pm"
-},
-{
-"t": "Christmas Music Bingo, then Chris & Billy",
-"v": "The Woodman",
-"s": "2026-12-23",
-"c": "Quiz",
-"src": "https://www.facebook.com/thewoodman.waterford/",
-"time": "7pm"
-},
-{
-"t": "Lebowski Duo",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-23",
-"time": "7pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/lebowski-duo-23/"
-},
-{
-"t": "Taylor & Pablo",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-23",
-"time": "9pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/taylor-pablo-51/"
 },
 {
 "t": "Deedo: Christmas Eve",
@@ -1299,17 +1170,6 @@
 "tix": 1
 },
 {
-"t": "Breakfast with Santa",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-22",
-"e": "2026-12-23",
-"time": "9am",
-"c": "Family",
-"tix": 1,
-"d": "Two sittings each morning; booking needed.",
-"src": "https://www.facebook.com/BroadStreetBarWaterford/"
-},
-{
 "t": "Déise Folk Festival: Snoop Madra",
 "v": "Luca Records & Decks",
 "s": "2027-02-13",
@@ -1338,14 +1198,6 @@
 "time": "8pm",
 "tix": 1,
 "d": "Queen and ABBA hits by candlelight."
-},
-{
-"t": "Chartini",
-"v": "Tully's Bar",
-"s": "2026-12-23",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/",
-"time": "9pm"
 },
 {
 "t": "O'Neills Trad Session",
@@ -1425,35 +1277,6 @@
 "src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
 "tix": 1,
 "d": "Premier Division season opener."
-},
-{
-"t": "Final Stop Xmas Jumper Night",
-"v": "Factory",
-"s": "2026-12-23",
-"time": "10pm",
-"c": "DJ",
-"tix": 1,
-"d": "Last stop of a 12 Pubs of Christmas night.",
-"src": "https://www.facebook.com/FactoryWaterford/"
-},
-{
-"t": "Santa's Magical Sleigh Ride (virtual reality)",
-"v": "The Apple Market",
-"s": "2026-12-19",
-"e": "2026-12-23",
-"c": "Family",
-"src": "https://waterfordinyourpocket.com/event/santas-magical-sleigh-ride-virtual-reality-winterval-2026/",
-"d": "Winterval VR sleigh ride, €6 per person."
-},
-{
-"t": "Conscious Crafting for all the family",
-"v": "WCQ Community & Cultural Hub",
-"s": "2026-12-19",
-"e": "2026-12-23",
-"c": "Workshops",
-"src": "https://waterfordinyourpocket.com/event/conscious-crafting-for-all-the-family-winterval-2026/",
-"d": "Winterval family crafting, €15, booking essential.",
-"tix": 1
 },
 {
 "t": "Primavera (film)",
@@ -1636,15 +1459,6 @@
 "tix": 1,
 "d": "Candlelit concert, about an hour.",
 "src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
-},
-{
-"t": "Live DJ",
-"v": "The Reg",
-"s": "2026-12-23",
-"c": "DJ",
-"src": "https://www.instagram.com/theregwaterford/",
-"time": "10pm",
-"d": "Live DJ from 10pm, open late."
 },
 {
 "t": "Johnny and Dermot",

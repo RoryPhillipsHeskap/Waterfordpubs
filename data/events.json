@@ -2,36 +2,6 @@
 "updated": "2026-12-25",
 "events": [
 {
-"t": "Victorian Christmas at the Bishop's Palace",
-"v": "Bishop's Palace",
-"s": "2026-11-13",
-"e": "2026-12-24",
-"c": "Family",
-"src": "https://visitwaterford.com/our-events/victorian-christmas-at-the-bishops-palace",
-"tix": 1,
-"d": "Festive costumed house tour led by the head housekeeper."
-},
-{
-"t": "Children's Christmas Trail at Waterford Treasures",
-"v": "Medieval Museum",
-"s": "2026-11-13",
-"e": "2026-12-24",
-"c": "Family",
-"src": "https://visitwaterford.com/our-events/childrens-christmas-trail-at-waterford-treasures",
-"tix": 1,
-"d": "Clue-solving festive trail through the museums."
-},
-{
-"t": "Santa's Grotto at City Square",
-"v": "City Square Shopping Centre",
-"s": "2026-11-28",
-"e": "2026-12-24",
-"c": "Family",
-"src": "https://visitwaterford.com/our-events/santas-grotto-city-square-waterford-2026",
-"tix": 1,
-"d": "Meet Santa, gift and family photo; online booking only."
-},
-{
 "t": "Sleeping Beauty, the Waterford Panto",
 "v": "Theatre Royal",
 "s": "2026-12-03",
@@ -61,22 +31,6 @@
 "tix": 1,
 "e": "2027-01-03",
 "time": "3pm"
-},
-{
-"t": "Deedo: Christmas Eve",
-"v": "The Hub",
-"s": "2026-12-24",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/deedo-59/",
-"time": "2pm"
-},
-{
-"t": "Jedi: Christmas Eve",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-24",
-"time": "3pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/jedi-21/"
 },
 {
 "t": "Monticelli",
@@ -1200,15 +1154,6 @@
 "d": "Queen and ABBA hits by candlelight."
 },
 {
-"t": "O'Neills Trad Session",
-"v": "Tully's Bar",
-"s": "2026-12-24",
-"c": "Trad",
-"src": "https://www.facebook.com/tullysbarwaterford/",
-"d": "Christmas Eve trad session.",
-"time": "9pm"
-},
-{
 "t": "Woody",
 "v": "Tully's Bar",
 "s": "2026-12-26",
@@ -1509,15 +1454,6 @@
 "time": "8:30pm",
 "d": "Open trad session moved to Wednesday over Christmas; all welcome.",
 "src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "Carol Service with Waterford Male Voice Choir",
-"v": "John Roberts Square",
-"s": "2026-12-24",
-"time": "2:30pm",
-"c": "Live music",
-"src": "https://allevents.in/waterford/carol-service-with-waterford-male-voice-choir/200031363178124",
-"d": "Christmas Eve carols outdoors in the city centre."
 },
 {
 "t": "DJ BK",

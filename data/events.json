@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-24",
+"updated": "2026-12-25",
 "events": [
 {
 "t": "Victorian Christmas at the Bishop's Palace",
@@ -1518,6 +1518,51 @@
 "c": "Live music",
 "src": "https://allevents.in/waterford/carol-service-with-waterford-male-voice-choir/200031363178124",
 "d": "Christmas Eve carols outdoors in the city centre."
+},
+{
+"t": "DJ BK",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-26",
+"time": "9pm",
+"c": "DJ",
+"src": "https://www.instagram.com/maheffernan/"
+},
+{
+"t": "Damn Dirty Apes",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-27",
+"time": "7pm",
+"c": "Live music",
+"src": "https://www.instagram.com/maheffernan/"
+},
+{
+"t": "Jedi: St Stephen's Day",
+"v": "The Craftsman",
+"s": "2026-12-26",
+"time": "8:30pm",
+"c": "Live music",
+"src": "https://www.instagram.com/thecraftsmanwaterford/"
+},
+{
+"t": "Pat Comerford",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-28",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "Bar Flies",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-29",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "David Nolan",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-30",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
 }
 ],
 "weekly": [

@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-25",
+"updated": "2026-12-26",
 "events": [
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -1499,6 +1499,15 @@
 "s": "2026-12-30",
 "c": "Live music",
 "src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "St Stephen's Night Party: Podgey B b2b Liam Hayes",
+"v": "Factory",
+"s": "2026-12-26",
+"c": "DJ",
+"src": "https://www.facebook.com/FactoryWaterford/",
+"d": "Tickets via Ticketstop; first 50 free.",
+"tix": 1
 }
 ],
 "weekly": [

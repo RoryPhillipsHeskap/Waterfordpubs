@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "events": [
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -31,48 +31,6 @@
 "tix": 1,
 "e": "2027-01-03",
 "time": "3pm"
-},
-{
-"t": "Monticelli",
-"v": "Market Bar",
-"s": "2026-12-26",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "St Stephen's night late band."
-},
-{
-"t": "St. Stephen's Day Party",
-"v": "Ruby Lounge + Kitchen & Monaco Tom's Bar",
-"s": "2026-12-26",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/st-stephens-day-party-2/",
-"time": "9:30pm"
-},
-{
-"t": "Stevie & Fergal: St Stephen's Day",
-"v": "The Hub",
-"s": "2026-12-26",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/stevie-fergal-9/",
-"time": "4pm"
-},
-{
-"t": "St Stephen's night: Chris & Billy, Definately Indie, DJ Nicky",
-"v": "The Woodman",
-"s": "2026-12-26",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/chris-billy-40/",
-"time": "7pm"
-},
-{
-"t": "Chris & Billy and Lebowski",
-"v": "BroadStreet Bar & Grill",
-"s": "2026-12-26",
-"time": "9pm",
-"c": "Live music",
-"d": "St Stephen's night music.",
-"src": "https://livemusicwaterford.com/events/chris-billy-lebowski/"
 },
 {
 "t": "Republik Origins #2 with Mano Le Tough",
@@ -1154,14 +1112,6 @@
 "d": "Queen and ABBA hits by candlelight."
 },
 {
-"t": "Woody",
-"v": "Tully's Bar",
-"s": "2026-12-26",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/",
-"time": "9pm"
-},
-{
 "t": "Oisín O'Connor",
 "v": "Tully's Bar",
 "s": "2026-12-27",
@@ -1456,28 +1406,12 @@
 "src": "https://www.facebook.com/nickysbar32/"
 },
 {
-"t": "DJ BK",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-26",
-"time": "9pm",
-"c": "DJ",
-"src": "https://www.instagram.com/maheffernan/"
-},
-{
 "t": "Damn Dirty Apes",
 "v": "The Vale (M.A. Heffernan's)",
 "s": "2026-12-27",
 "time": "7pm",
 "c": "Live music",
 "src": "https://www.instagram.com/maheffernan/"
-},
-{
-"t": "Jedi: St Stephen's Day",
-"v": "The Craftsman",
-"s": "2026-12-26",
-"time": "8:30pm",
-"c": "Live music",
-"src": "https://www.instagram.com/thecraftsmanwaterford/"
 },
 {
 "t": "Pat Comerford",
@@ -1499,15 +1433,6 @@
 "s": "2026-12-30",
 "c": "Live music",
 "src": "https://www.facebook.com/WaterfordMarinaHotel/"
-},
-{
-"t": "St Stephen's Night Party: Podgey B b2b Liam Hayes",
-"v": "Factory",
-"s": "2026-12-26",
-"c": "DJ",
-"src": "https://www.facebook.com/FactoryWaterford/",
-"d": "Tickets via Ticketstop; first 50 free.",
-"tix": 1
 }
 ],
 "weekly": [

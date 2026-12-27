@@ -1,24 +1,6 @@
 {
-"updated": "2026-12-26",
+"updated": "2026-12-27",
 "fixtures": [
-{
-"s": "2026-12-26",
-"time": "12:30pm",
-"t": "Aston Villa v Leeds United",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-26",
-"time": "5:30pm",
-"t": "Hull City v Liverpool",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-26",
-"time": "8pm",
-"t": "Newcastle United v Manchester City",
-"comp": "Premier League"
-},
 {
 "s": "2026-12-27",
 "time": "2pm",
@@ -48,6 +30,12 @@
 "time": "7:45pm",
 "t": "Munster v Leinster",
 "comp": "United Rugby Championship"
+},
+{
+"s": "2026-12-29",
+"time": "7:30pm",
+"t": "Tottenham Hotspur v Brighton",
+"comp": "Premier League"
 },
 {
 "s": "2026-12-29",
@@ -84,6 +72,18 @@
 "time": "8pm",
 "t": "Leeds United v Everton",
 "comp": "Premier League"
+},
+{
+"s": "2027-01-02",
+"time": "12:30pm",
+"t": "Brighton v Manchester United",
+"comp": "Premier League"
+},
+{
+"s": "2027-01-02",
+"time": "5:15pm",
+"t": "Connacht v Munster",
+"comp": "United Rugby Championship"
 }
 ],
 "blues": {

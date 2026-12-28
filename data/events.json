@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "events": [
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -1433,6 +1433,35 @@
 "s": "2026-12-30",
 "c": "Live music",
 "src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "New Year's Eve with DJ Tom",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-31",
+"c": "DJ",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "Pat Comerford",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2027-01-01",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "Paul Power",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2027-01-02",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "New Year's Eve: Luke Dunphy, support Cianan Power",
+"v": "Factory",
+"s": "2026-12-31",
+"c": "DJ",
+"d": "Strictly 18+; tickets via Ticketstop.",
+"src": "https://www.facebook.com/FactoryWaterford/"
 }
 ],
 "weekly": [

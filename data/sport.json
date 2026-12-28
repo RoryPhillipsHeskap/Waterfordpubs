@@ -1,36 +1,6 @@
 {
-"updated": "2026-12-27",
+"updated": "2026-12-28",
 "fixtures": [
-{
-"s": "2026-12-27",
-"time": "2pm",
-"t": "Coventry City v Chelsea",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-27",
-"time": "4:30pm",
-"t": "Manchester United v Nottingham Forest",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-27",
-"time": "5:30pm",
-"t": "Ulster v Connacht",
-"comp": "United Rugby Championship"
-},
-{
-"s": "2026-12-27",
-"time": "7pm",
-"t": "Crystal Palace v Arsenal",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-27",
-"time": "7:45pm",
-"t": "Munster v Leinster",
-"comp": "United Rugby Championship"
-},
 {
 "s": "2026-12-29",
 "time": "7:30pm",
@@ -81,9 +51,39 @@
 },
 {
 "s": "2027-01-02",
+"time": "3pm",
+"t": "Arsenal v Ipswich Town",
+"comp": "Premier League"
+},
+{
+"s": "2027-01-02",
+"time": "3pm",
+"t": "Liverpool v Coventry City",
+"comp": "Premier League"
+},
+{
+"s": "2027-01-02",
 "time": "5:15pm",
 "t": "Connacht v Munster",
 "comp": "United Rugby Championship"
+},
+{
+"s": "2027-01-02",
+"time": "7:45pm",
+"t": "Leinster v Ulster",
+"comp": "United Rugby Championship"
+},
+{
+"s": "2027-01-03",
+"time": "2pm",
+"t": "Chelsea v Newcastle United",
+"comp": "Premier League"
+},
+{
+"s": "2027-01-03",
+"time": "4:30pm",
+"t": "Manchester City v Tottenham Hotspur",
+"comp": "Premier League"
 }
 ],
 "blues": {

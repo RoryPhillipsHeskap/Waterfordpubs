@@ -33,40 +33,6 @@
 "time": "3pm"
 },
 {
-"t": "Kíla",
-"v": "Bank Lane",
-"s": "2026-12-28",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/",
-"tix": 1,
-"time": "9pm",
-"d": "Tickets €25 plus booking fee."
-},
-{
-"t": "Phelan-Lou",
-"v": "Market Bar",
-"s": "2026-12-28",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Lebowski Duo, then a live DJ",
-"v": "The Woodman",
-"s": "2026-12-28",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/lebowski-duo-21/",
-"time": "9pm"
-},
-{
-"t": "John Mullins",
-"v": "Uisce Beatha",
-"s": "2026-12-28",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/john-mullins-103/",
-"time": "9pm"
-},
-{
 "t": "Lebowski",
 "v": "Market Bar",
 "s": "2026-12-29",
@@ -1356,13 +1322,6 @@
 "time": "8:30pm",
 "d": "Open trad session moved to Wednesday over Christmas; all welcome.",
 "src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "Pat Comerford",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2026-12-28",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
 },
 {
 "t": "Bar Flies",

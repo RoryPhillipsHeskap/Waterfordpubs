@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "events": [
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -1204,7 +1204,8 @@
 "s": "2026-12-29",
 "c": "DJ",
 "src": "https://www.facebook.com/DownesBar/",
-"d": "The monthly vinyl night, moved to a Tuesday for December."
+"d": "The monthly vinyl night, moved to a Tuesday for December.",
+"time": "8:30pm"
 },
 {
 "t": "Déise Folk Festival: Sárán Mulligan & Muirine Nic Róibín",
@@ -1415,6 +1416,35 @@
 "time": "7:45pm",
 "tix": 1,
 "d": "Premier Division home game."
+},
+{
+"t": "Ed Hill",
+"v": "O'Sullivan's Vintage Social",
+"s": "2026-12-29",
+"c": "Live music",
+"src": "https://www.facebook.com/61591680064816/"
+},
+{
+"t": "The Bally Boys",
+"v": "O'Sullivan's Vintage Social",
+"s": "2026-12-30",
+"c": "Live music",
+"src": "https://www.facebook.com/61591680064816/"
+},
+{
+"t": "New Year's Eve Open Mic",
+"v": "O'Sullivan's Vintage Social",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://www.facebook.com/61591680064816/"
+},
+{
+"t": "New Year's Day session: The Horndogs",
+"v": "O'Sullivan's Vintage Social",
+"s": "2027-01-01",
+"time": "10pm",
+"c": "Live music",
+"src": "https://www.facebook.com/61591680064816/"
 }
 ],
 "weekly": [

@@ -2,6 +2,7 @@
 """Makes the daily "Tonight in Waterford" short video (1080x1920, for Instagram and Facebook Reels).
 
   python3 tools/render-reel.py social/out/reel-today.mp4          tonight's listings
+  python3 tools/render-reel.py out.mp4 --nye                    New Year's Eve listings (31 December this year)
   python3 tools/render-reel.py out.mp4 --frames 1.2,4.5,9         also saves still frames at those seconds, to check by eye
 
 It reads the same listings as the daily image (node tools/render-instagram.mjs --feed), films social/reel.html
@@ -49,10 +50,20 @@ def sunday():
     return {"tag": d.strftime("%A ") + str(d.day) + d.strftime(" %b") + " · Waterford City", "count": len(pubs), "more": max(0, len(pubs) - len(rows)), "rows": rows,
             "w1": "Sunday", "w2": "dinner?", "unit": "SPOTS", "nowhen": "TODAY", "endline": "Times and more: link in bio", "endh": "Sunday dinner.<br>Sorted."}
 
+def nye():
+    """New Year's Eve: everything listed for 31 December this year, timed evening events first."""
+    y = datetime.date.today().year
+    day = "%d-12-31" % y
+    ev = [e for e in json.load(open(os.path.join(ROOT, "data", "events.json")))["events"] if e.get("s") == day and not e.get("e")]
+    ev.sort(key=lambda e: (not e.get("time"), minutes(e.get("time")), e["v"]))
+    rows = [{"title": fit(e["t"], 64), "venue": fit(re.sub(r"\s*\(.*?\)$", "", e["v"]), 40), "time": e.get("time") or ""} for e in ev[:MAX_ROWS]]
+    return {"tag": "Thursday 31 Dec · Waterford City" if y == 2026 else "31 Dec · Waterford City", "count": len(ev), "more": max(0, len(ev) - len(rows)), "rows": rows,
+            "w1": "New Year's", "w1px": 100, "w2": "Eve?", "unit": "EVENTS", "nowhen": "ON THE NIGHT", "endline": "The full list: link in bio", "endh": "New Year's Eve.<br>Sorted."}
+
 async def main():
     out = sys.argv[1]
     stills = [float(x) for x in sys.argv[sys.argv.index("--frames") + 1].split(",")] if "--frames" in sys.argv else []
-    data = sunday() if "--sunday" in sys.argv else listings()
+    data = sunday() if "--sunday" in sys.argv else nye() if "--nye" in sys.argv else listings()
     if not data["count"]:
         print(json.dumps({"file": None, "listed": 0})); return
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=ROOT)

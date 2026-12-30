@@ -33,22 +33,6 @@
 "time": "3pm"
 },
 {
-"t": "Lebowski",
-"v": "Market Bar",
-"s": "2026-12-29",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "The Kilkennys",
-"v": "The Seantí",
-"s": "2026-12-29",
-"c": "Live music",
-"time": "8pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
 "t": "Chasing Abbey",
 "v": "Bank Lane",
 "s": "2026-12-30",
@@ -1141,14 +1125,6 @@
 "tix": 1
 },
 {
-"t": "Delta Dogs",
-"v": "The Cove Bar",
-"s": "2026-12-29",
-"c": "Live music",
-"src": "https://www.facebook.com/thecovebarwaterford/",
-"d": "Blues night."
-},
-{
 "t": "New Year's Eve with Sleeze n Cheeze",
 "v": "The Cove Bar",
 "s": "2026-12-31",
@@ -1163,15 +1139,6 @@
 "c": "DJ",
 "src": "https://www.facebook.com/FitzwiltonHotelWaterford/",
 "d": "Dinner and a DJ to ring in 2027."
-},
-{
-"t": "Vinyl Tuesday",
-"v": "Henry Downes",
-"s": "2026-12-29",
-"c": "DJ",
-"src": "https://www.facebook.com/DownesBar/",
-"d": "The monthly vinyl night, moved to a Tuesday for December.",
-"time": "8:30pm"
 },
 {
 "t": "Déise Folk Festival: Sárán Mulligan & Muirine Nic Róibín",
@@ -1234,17 +1201,6 @@
 "tix": 1
 },
 {
-"t": "Kids Circus Workshop",
-"v": "The Hive, Park Road",
-"s": "2026-12-27",
-"e": "2026-12-29",
-"time": "11am",
-"c": "Workshops",
-"tix": 1,
-"d": "Circus skills for children in the big top.",
-"src": "https://allevents.in/waterford/kids-circus-workshop/100002005092841665"
-},
-{
 "t": "Waterford v Kildare (hurling)",
 "v": "Walsh Park",
 "s": "2027-01-24",
@@ -1272,13 +1228,6 @@
 "tix": 1,
 "d": "Candlelit concert, about an hour.",
 "src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
-},
-{
-"t": "Johnny and Dermot",
-"v": "Pier 37 at the Tower Hotel",
-"s": "2026-12-29",
-"c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/december-21st-23rd-2026-4548431/"
 },
 {
 "t": "David Hayes",
@@ -1322,13 +1271,6 @@
 "time": "8:30pm",
 "d": "Open trad session moved to Wednesday over Christmas; all welcome.",
 "src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "Bar Flies",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2026-12-29",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
 },
 {
 "t": "David Nolan",
@@ -1375,13 +1317,6 @@
 "time": "7:45pm",
 "tix": 1,
 "d": "Premier Division home game."
-},
-{
-"t": "Ed Hill",
-"v": "O'Sullivan's Vintage Social",
-"s": "2026-12-29",
-"c": "Live music",
-"src": "https://www.facebook.com/61591680064816/"
 },
 {
 "t": "The Bally Boys",

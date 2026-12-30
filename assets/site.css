@@ -416,3 +416,5 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
 
 .demo { background: #ffd23f; color: #0b2147; padding: 14px 16px; margin: 18px 0 0; font-weight: 600; } .demo a { color: #0b2147; font-weight: 800; } .isdemo .claim { display: none; }
 .shots .where { width: 100%; max-width: 420px; height: auto; display: block; border: 3px solid var(--edge); margin-top: 12px; }
+
+.gtk { margin: 0; } .gtk > div { display: grid; grid-template-columns: 7.2rem 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--rule); } .gtk dt { font: 800 .78rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--bluet); padding-top: 3px; } .gtk dd { margin: 0; } .gtk a { color: inherit; }

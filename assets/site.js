@@ -256,10 +256,33 @@
       hd.insertAdjacentHTML("afterbegin", '<a class="back" href="/pubs">&larr;&nbsp; All pubs</a><p class="kick">' + where(p) + (p.featured ? ' <span class="vfy ftd">Featured</span>' : "") + (p.verified ? ' <span class="vfy" title="Details confirmed by the pub">Verified by the pub</span>' : "") + "</p>");
       hd.insertAdjacentHTML("beforeend", '<div class="btns">' + (p.book ? '<a class="btn wh" href="' + url(p.book) + '" target="_blank" rel="noopener">Book a table</a>' : "") + (p.menu ? '<a class="btn wh" href="' + url(p.menu) + '" target="_blank" rel="noopener">Menu</a>' : "") + (p.tel ? '<a class="btn lw" href="' + (p.demo ? "/advertise" : "tel:" + esc(String(p.tel).replace(/[^0-9+]/g, ""))) + '">Call</a>' : "") + dirLink(p.book || p.menu ? "btn lw" : "btn wh", p.n) + heart("p|" + p.n, p.n, 1) + '<button class="btn lw" type="button" data-st="' + esc(p.n + (p.a && p.a !== "Waterford City" ? ", " + p.a : "") + " in Waterford: see what's on") + '" data-sp="' + pubHref(p) + '">Share</button>' + (p.fb ? '<a class="btn lw" href="' + url(p.fb) + '" target="_blank" rel="noopener">Facebook</a>' : "") + '</div><div class="sign' + (p.img ? " hasph" : "") + '" id="sign">' + signArt(p) + "</div>");
       if (p.demo) document.body.classList.add("isdemo");
+      /* Good to know: the basics as a labelled list. A line only appears when we know the answer; nothing is guessed. */
+      var gtk = (function () {
+        var used = {}, rows = [], has = function (x) { return p.f.indexOf(x) >= 0; };
+        function fact(re) { for (var i = 0; i < p.facts.length; i++) if (!used[i] && re.test(p.facts[i])) { used[i] = 1; return p.facts[i]; } return ""; }
+        function row(l, v) { if (v) rows.push("<div><dt>" + l + "</dt><dd>" + v + "</dd></div>"); }
+        row("Area", p.ar && p.ar !== "Waterford City" && p.ar !== "City" ? '<a href="/areas#area-' + slug(p.ar) + '">' + esc(p.ar) + "</a>" : "");
+        if (good.length) row("Best for", good.slice(0, 4).map(function (w) { return esc(w.l.toLowerCase()); }).join(", "));
+        if (has("Live music") || has("Trad")) row("Live music", esc(fact(/live music|live band|trad|session|gigs?\b/i) || "Yes"));
+        if (has("Food") || has("Sunday dinner")) row("Food", esc(fact(/food|lunch|dinner|carvery|kitchen|menu|pizza|breakfast/i) || "Yes"));
+        if (p.sun) row("Sunday dinner", esc((p.sun.short || p.sun.w || "Yes") + (p.sun.t ? ", from " + p.sun.t : "") + (p.sun.to ? " until " + p.sun.to : "")));
+        if (has("Sport on TV")) row("Sport on TV", esc(fact(/sport|match|premier|gaa|rugby|screen|racing|football/i) || "Yes"));
+        var dr = ["Cocktails", "Craft beer"].filter(has); if (dr.length) row("Drinks", esc(dr.join(", ").replace(", C", ", c")));
+        if (has("Outdoor seating")) row("Outdoors", esc(fact(/beer garden|rooftop|terrace|outdoor|outside|courtyard|smoking area|garden/i) || "Outdoor seating"));
+        if (has("Late bar") || has("Nightclub")) row("Late night", esc(fact(/\blate\b|nightclub|club night/i) || (has("Nightclub") ? "Nightclub" : "Late bar")));
+        if (has("DJ")) row("DJs", esc(fact(/\bdjs?\b/i) || "Yes"));
+        if (has("Pool & games")) row("Games", esc(fact(/pool|darts|games|snooker|cards/i) || "Pool and games"));
+        if (has("Karaoke")) row("Karaoke", esc(fact(/karaoke/i) || "Yes"));
+        if (has("Quiz")) row("Quiz", esc(fact(/quiz/i) || "Yes"));
+        if (p.hours) row("Open", esc(p.hours));
+        if (up.length) row("Next up", esc(up[0].t) + ", " + esc(niceDate(up[0].s)) + (up[0].time ? " at " + esc(up[0].time) : ""));
+        return { box: rows.length ? '<dl class="gtk">' + rows.join("") + "</dl>" : "", rest: p.facts.filter(function (f, i) { return !used[i]; }) };
+      })();
       app.innerHTML = (p.demo ? '<section class="demo rv"><strong>Demo listing.</strong> The Example Arms is not a real pub. This is how your pub looks as a featured listing: your photos, your buttons, your gigs. <a href="/advertise">Get this for your pub, free until 28 February</a></section>' : "") + '<div class="cols"><section class="sec"><h2 class="c m">Coming up here</h2><div class="evs" style="margin-top:14px">' + (up.map(function (e, i) { return evRow(e, i, { date: 1, noVenue: 1 }); }).join("") || '<p class="empty">Nothing listed yet. Run this pub? Claim it below and add your gigs.</p>') + "</div></section>" +
         '<section class="sec"><h2 class="c m">Perfect for</h2><div class="goodfor c">' + (good.map(function (w) { return '<a href="/' + w.slug + '">' + esc(w.l) + "</a>"; }).join("") || '<span class="fine" style="font:500 1rem var(--body);text-transform:none">We\'re still gathering the details for this pub.</span>') + "</div>" +
         (p.f.length ? "<p>" + p.f.map(function (x) { return '<span class="tag">' + esc(x) + "</span>"; }).join("") + "</p>" : "") +
-        '<h2 class="c m" style="font-size:2rem;margin-top:26px;padding-bottom:8px;border-bottom:4px solid var(--ink)">Good to know</h2><ul class="facts">' + p.facts.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "<li>Opening hours: " + (p.hours ? esc(p.hours) : "not confirmed yet") + "</li></ul>" +
+        '<h2 class="c m" style="font-size:2rem;margin-top:26px;padding-bottom:8px;border-bottom:4px solid var(--ink)">Good to know</h2>' + gtk.box +
+        (gtk.rest.length ? '<ul class="facts">' + gtk.rest.map(function (f) { return "<li>" + esc(f) + "</li>"; }).join("") + "</ul>" : "") +
         '<p class="fine">' + (p.verified ? "Details confirmed by the pub itself." : chk ? "Details checked on the pub's own page, " + esc(niceDate(chk)) + "." : p.lite ? "We only have the name of this pub so far. Run it? Claim it below and add your details." : "Details come from public guides and may be out of date. Run this pub? Claim it below.") + "</p>" +
         (p.gallery && p.gallery.length ? '<h2 class="c m" style="font-size:2rem;margin-top:26px;padding-bottom:8px;border-bottom:4px solid var(--ink)">Photos</h2><div class="gal">' + p.gallery.slice(0, 6).map(function (g) { return '<img src="' + url(g) + '" alt="' + esc(p.n) + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">'; }).join("") + "</div>" : "") +
         (p.img && p.imgc ? '<p class="fine">Photo: ' + (p.imgl ? '<a href="' + url(p.imgl) + '" target="_blank" rel="noopener">' + esc(p.imgc) + "</a>" : esc(p.imgc)) + "</p>" : "") +

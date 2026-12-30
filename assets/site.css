@@ -316,7 +316,7 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
   .pubph .wrap > * { grid-column: 1; } .pubph .sign { grid-column: 2; grid-row: 1 / span 6; aspect-ratio: 4 / 3; margin: 0; box-shadow: 12px 12px 0 var(--navy); }
   .blues { margin: 30px 0 0; border: 0; box-shadow: 10px 10px 0 var(--deep); padding: 36px; grid-template-columns: auto 1fr 1fr; gap: 30px; align-items: start; }
   .claim { margin-left: 0; margin-right: 0; padding: 36px; }
-  .plans { grid-template-columns: repeat(4, 1fr); border-top: 0; gap: 0; } .plan { padding: 22px; border: 3px solid var(--edge); margin-right: -3px; } .plan.star { margin: -10px -3px -10px 0; padding: 32px 22px; box-shadow: 8px 8px 0 var(--deep); position: relative; }
+  .plans { grid-template-columns: repeat(3, 1fr); border-top: 0; gap: 0; } .plan { padding: 22px; border: 3px solid var(--edge); margin-right: -3px; } .plan.star { margin: -10px -3px -10px 0; padding: 32px 22px; box-shadow: 8px 8px 0 var(--deep); position: relative; }
   .area > h2 { margin: 0; }
 }
 
@@ -418,3 +418,6 @@ dialog::backdrop { background: rgba(3,9,22,.72); }
 .shots .where { width: 100%; max-width: 420px; height: auto; display: block; border: 3px solid var(--edge); margin-top: 12px; }
 
 .gtk { margin: 0; } .gtk > div { display: grid; grid-template-columns: 7.2rem 1fr; gap: 10px; padding: 11px 0; border-bottom: 1px solid var(--rule); } .gtk dt { font: 800 .78rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--bluet); padding-top: 3px; } .gtk dd { margin: 0; } .gtk a { color: inherit; }
+
+.spot { margin-top: 34px; border: 2px solid var(--ink); padding: 18px 14px 14px; position: relative; display: grid; gap: 6px; } .spot .pl { position: absolute; top: -11px; left: 10px; background: var(--bg); padding: 0 8px; font-family: var(--cond); font-stretch: 75%; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: .78rem; color: var(--mute); } .spot strong { font-size: 1.8rem; line-height: 1.05; } .spot > span { color: var(--mute); } .spot .sb { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; } .spot .own { font-size: .85rem; color: var(--mute); margin-top: 4px; }
+.plan li b { font-weight: 800; }

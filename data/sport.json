@@ -1,18 +1,6 @@
 {
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "fixtures": [
-{
-"s": "2026-12-29",
-"time": "7:30pm",
-"t": "Tottenham Hotspur v Brighton",
-"comp": "Premier League"
-},
-{
-"s": "2026-12-29",
-"time": "8:15pm",
-"t": "Everton v Manchester City",
-"comp": "Premier League"
-},
 {
 "s": "2026-12-30",
 "time": "7:30pm",
@@ -83,6 +71,18 @@
 "s": "2027-01-03",
 "time": "4:30pm",
 "t": "Manchester City v Tottenham Hotspur",
+"comp": "Premier League"
+},
+{
+"s": "2027-01-05",
+"time": "7:30pm",
+"t": "Arsenal v Brentford",
+"comp": "Premier League"
+},
+{
+"s": "2027-01-05",
+"time": "8:15pm",
+"t": "Sunderland v Liverpool",
 "comp": "Premier League"
 }
 ],

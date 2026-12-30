@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-29",
+"updated": "2026-12-30",
 "events": [
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -1404,6 +1404,70 @@
 "time": "10pm",
 "c": "Live music",
 "src": "https://www.facebook.com/61591680064816/"
+},
+{
+"t": "Tommy Keating",
+"v": "Nickys",
+"s": "2027-01-01",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/nickysbar32/"
+},
+{
+"t": "Aliby",
+"v": "Nickys",
+"s": "2027-01-02",
+"time": "9:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/nickysbar32/"
+},
+{
+"t": "Rambling Paddys",
+"v": "Nickys",
+"s": "2027-01-03",
+"time": "9:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/nickysbar32/"
+},
+{
+"t": "New Year's Eve Party with DJ BK",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-31",
+"time": "9pm",
+"c": "DJ",
+"src": "https://www.facebook.com/MAHeffernans/"
+},
+{
+"t": "New Year's Day: live music with Deedo",
+"v": "The Hub",
+"s": "2027-01-01",
+"time": "7pm",
+"c": "Live music",
+"src": "https://www.instagram.com/thehubbarwaterford/"
+},
+{
+"t": "Festive late night: live DJ",
+"v": "The Reg",
+"s": "2026-12-30",
+"time": "10pm",
+"c": "DJ",
+"src": "https://www.instagram.com/theregwaterford/"
+},
+{
+"t": "Festive late night: live DJ",
+"v": "The Reg",
+"s": "2027-01-01",
+"time": "10pm",
+"c": "DJ",
+"src": "https://www.instagram.com/theregwaterford/"
+},
+{
+"t": "Festive late night: live DJ",
+"v": "The Reg",
+"s": "2027-01-02",
+"time": "10pm",
+"c": "DJ",
+"src": "https://www.instagram.com/theregwaterford/"
 }
 ],
 "weekly": [

@@ -12,13 +12,58 @@
 "time": "3pm"
 },
 {
-"t": "The Large Bottle",
-"v": "Dooley's Hotel (Dry Dock Bar)",
+"t": "Seamus Dunne",
+"v": "Viking Hotel bar",
 "s": "2026-12-31",
 "c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/",
-"d": "New Year's Eve in the hotel bar."
+"src": "https://www.facebook.com/vikinghotelwaterford/",
+"d": "New Year's Eve."
+},
+{
+"t": "New Year's Eve with Sleeze n Cheeze",
+"v": "The Cove Bar",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://www.facebook.com/thecovebarwaterford/",
+"d": "Glam rock to see in 2027."
+},
+{
+"t": "New Year's Eve with DJ Bryan",
+"v": "Fitzwilton Hotel bar",
+"s": "2026-12-31",
+"c": "DJ",
+"src": "https://www.facebook.com/FitzwiltonHotelWaterford/",
+"d": "Dinner and a DJ to ring in 2027."
+},
+{
+"t": "David Flynn",
+"v": "Pier 37 at the Tower Hotel",
+"s": "2026-12-31",
+"c": "Live music",
+"d": "New Year's Eve.",
+"src": "https://wlrfm.com/whats-on-in-waterford/december-21st-23rd-2026-4548431/"
+},
+{
+"t": "New Year's Eve with DJ Tom",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2026-12-31",
+"c": "DJ",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "New Year's Eve: Luke Dunphy, support Cianan Power",
+"v": "Factory",
+"s": "2026-12-31",
+"c": "DJ",
+"d": "Strictly 18+; tickets via Ticketstop.",
+"src": "https://www.facebook.com/FactoryWaterford/"
+},
+{
+"t": "New Year's Eve Open Mic",
+"v": "O'Sullivan's Vintage Social",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://www.facebook.com/61591680064816/"
 },
 {
 "t": "Kings Of The Wild",
@@ -28,6 +73,15 @@
 "time": "11pm",
 "src": "https://livemusicwaterford.com/events-page/",
 "d": "New Year's Eve late band."
+},
+{
+"t": "The Large Bottle",
+"v": "Dooley's Hotel (Dry Dock Bar)",
+"s": "2026-12-31",
+"c": "Live music",
+"time": "9:30pm",
+"src": "https://livemusicwaterford.com/events-page/",
+"d": "New Year's Eve in the hotel bar."
 },
 {
 "t": "NYE Black & White Party",
@@ -65,12 +119,132 @@
 "src": "https://livemusicwaterford.com/events/the-big-countdown-live-dj/"
 },
 {
+"t": "Cinnte",
+"v": "Tully's Bar",
+"s": "2026-12-31",
+"c": "Live music",
+"src": "https://www.facebook.com/tullysbarwaterford/",
+"d": "New Year's Eve.",
+"time": "9pm"
+},
+{
+"t": "New Year's Eve Party with DJ BK",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2026-12-31",
+"time": "9pm",
+"c": "DJ",
+"src": "https://www.facebook.com/MAHeffernans/"
+},
+{
+"t": "Pat Comerford",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2026-12-31",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/"
+},
+{
+"t": "Pat Comerford",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2027-01-01",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "New Year's Day session: The Horndogs",
+"v": "O'Sullivan's Vintage Social",
+"s": "2027-01-01",
+"time": "10pm",
+"c": "Live music",
+"src": "https://www.facebook.com/61591680064816/"
+},
+{
+"t": "Festive late night: live DJ",
+"v": "The Reg",
+"s": "2027-01-01",
+"time": "10pm",
+"c": "DJ",
+"src": "https://www.instagram.com/theregwaterford/"
+},
+{
+"t": "Toby",
+"v": "Katty Barry's",
+"s": "2027-01-01",
+"c": "Live music",
+"time": "6pm",
+"src": "https://livemusicwaterford.com/events/toby/",
+"d": "New Year's Day music."
+},
+{
+"t": "New Year's Day: live music with Deedo",
+"v": "The Hub",
+"s": "2027-01-01",
+"time": "7pm",
+"c": "Live music",
+"src": "https://www.instagram.com/thehubbarwaterford/"
+},
+{
 "t": "Padder",
 "v": "Dooley's Hotel (Dry Dock Bar)",
 "s": "2027-01-01",
 "c": "Live music",
 "time": "9:30pm",
 "src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Tommy Keating",
+"v": "Nickys",
+"s": "2027-01-01",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/nickysbar32/"
+},
+{
+"t": "Livewire",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2027-01-01",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/"
+},
+{
+"t": "Paul Curran",
+"v": "Pier 37 at the Tower Hotel",
+"s": "2027-01-01",
+"c": "Live music",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events/paul-curran-10/"
+},
+{
+"t": "Mark Atkins",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2027-01-01",
+"c": "Live music",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events/mark-atkins-17/"
+},
+{
+"t": "Paul Power",
+"v": "Waterford Marina Hotel (The 1843 Bar)",
+"s": "2027-01-02",
+"c": "Live music",
+"src": "https://www.facebook.com/WaterfordMarinaHotel/"
+},
+{
+"t": "Festive late night: live DJ",
+"v": "The Reg",
+"s": "2027-01-02",
+"time": "10pm",
+"c": "DJ",
+"src": "https://www.instagram.com/theregwaterford/"
+},
+{
+"t": "Sláinnte",
+"v": "The Woodman",
+"s": "2027-01-02",
+"c": "Live music",
+"time": "8:30pm",
+"src": "https://livemusicwaterford.com/events/slainnte-33/"
 },
 {
 "t": "Christy Moore",
@@ -83,6 +257,38 @@
 "tix": 1
 },
 {
+"t": "Aliby",
+"v": "Nickys",
+"s": "2027-01-02",
+"time": "9:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/nickysbar32/"
+},
+{
+"t": "Seattle",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2027-01-02",
+"c": "Live music",
+"time": "9:45pm",
+"src": "https://livemusicwaterford.com/events/seattle-10/"
+},
+{
+"t": "New Orleans",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2027-01-02",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/"
+},
+{
+"t": "Johnny & Dermot",
+"v": "Pier 37 at the Tower Hotel",
+"s": "2027-01-02",
+"c": "Live music",
+"time": "9pm",
+"src": "https://livemusicwaterford.com/events/johnny-dermot-9/"
+},
+{
 "t": "Take It To The Limit: A Celebration of The Eagles",
 "v": "Theatre Royal",
 "s": "2027-01-03",
@@ -93,21 +299,28 @@
 "tix": 1
 },
 {
+"t": "Deedo",
+"v": "The Vale (M.A. Heffernan's)",
+"s": "2027-01-03",
+"c": "Live music",
+"time": "7pm",
+"src": "https://livemusicwaterford.com/events/deedo-60/"
+},
+{
+"t": "Rambling Paddys",
+"v": "Nickys",
+"s": "2027-01-03",
+"time": "9:30pm",
+"c": "Live music",
+"src": "https://www.facebook.com/nickysbar32/"
+},
+{
 "t": "John Mullins",
 "v": "Uisce Beatha",
 "s": "2027-01-04",
 "c": "Live music",
 "src": "https://livemusicwaterford.com/events/john-mullins-104/",
 "time": "9pm"
-},
-{
-"t": "Seán Keane",
-"v": "The Seantí",
-"s": "2027-01-08",
-"c": "Live music",
-"time": "8pm",
-"src": "https://livemusicwaterford.com/events/sean-keane-2/",
-"d": "Sold out."
 },
 {
 "t": "CRÓNÁN",
@@ -117,6 +330,15 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/cronan/",
 "tix": 1
+},
+{
+"t": "Seán Keane",
+"v": "The Seantí",
+"s": "2027-01-08",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events/sean-keane-2/",
+"d": "Sold out."
 },
 {
 "t": "Seán Keane",
@@ -145,6 +367,16 @@
 "time": "9pm"
 },
 {
+"t": "Primavera (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-01-12",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-primavera/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
 "t": "Omega Three Orchestra",
 "v": "The Seantí",
 "s": "2027-01-15",
@@ -152,6 +384,23 @@
 "src": "https://www.eventbrite.ie/d/ireland--waterford/events/",
 "time": "8pm",
 "tix": 1
+},
+{
+"t": "Afrofusion: Resolution to Party",
+"v": "Factory",
+"s": "2027-01-16",
+"c": "DJ",
+"src": "https://www.facebook.com/FactoryWaterford/"
+},
+{
+"t": "Candlelight: Vivaldi's Four Seasons",
+"v": "Christ Church Cathedral",
+"s": "2027-01-16",
+"c": "Live music",
+"src": "https://allevents.in/waterford/candlelight-vivaldis-four-seasons/2700025891268750",
+"time": "6pm",
+"tix": 1,
+"d": "Candlelit string performance of Vivaldi classics."
 },
 {
 "t": "D:MODE, Depeche Mode tribute",
@@ -163,6 +412,16 @@
 "tix": 1
 },
 {
+"t": "Candlelight: Queen vs. ABBA",
+"v": "Christ Church Cathedral",
+"s": "2027-01-16",
+"c": "Live music",
+"src": "https://allevents.in/waterford/candlelight-queen-vs-abba/2700030035708846",
+"time": "8pm",
+"tix": 1,
+"d": "Queen and ABBA hits by candlelight."
+},
+{
 "t": "Waterford FC v College Corinthians",
 "v": "SETU Arena",
 "s": "2027-01-17",
@@ -170,15 +429,6 @@
 "src": "https://waterfordfc.ie/",
 "time": "2pm",
 "d": "Munster Senior Cup tie."
-},
-{
-"t": "The Shining (film)",
-"v": "Garter Lane Arts Centre",
-"s": "2027-01-19",
-"c": "Theatre",
-"time": "7:30pm",
-"src": "https://www.garterlane.ie/events",
-"tix": 1
 },
 {
 "t": "The Shakespeare Review 2027: Othello (schools performances)",
@@ -190,6 +440,15 @@
 "d": "Daytime performances for schools.",
 "tix": 1,
 "src": "https://theatreroyal.ie/shows/"
+},
+{
+"t": "The Shining (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-01-19",
+"c": "Theatre",
+"time": "7:30pm",
+"src": "https://www.garterlane.ie/events",
+"tix": 1
 },
 {
 "t": "Othello by Night",
@@ -212,6 +471,15 @@
 "tix": 1
 },
 {
+"t": "Foster & Allen: Golden Greats Tour",
+"v": "Theatre Royal",
+"s": "2027-01-23",
+"c": "Live music",
+"src": "https://theatreroyal.ie/event/foster-allen-golden-greats/",
+"time": "7:30pm",
+"tix": 1
+},
+{
 "t": "Gajda/Paszczyk: Polski Stand-Up",
 "v": "Garter Lane Arts Centre",
 "s": "2027-01-23",
@@ -222,13 +490,13 @@
 "tix": 1
 },
 {
-"t": "Foster & Allen: Golden Greats Tour",
-"v": "Theatre Royal",
-"s": "2027-01-23",
-"c": "Live music",
-"src": "https://theatreroyal.ie/event/foster-allen-golden-greats/",
-"time": "7:30pm",
-"tix": 1
+"t": "Waterford v Kildare (hurling)",
+"v": "Walsh Park",
+"s": "2027-01-24",
+"time": "2:30pm",
+"c": "Sport",
+"d": "Allianz Hurling League, Division 1B, round 1.",
+"src": "https://allevents.in/co-waterford/waterford-v-kildare-allianz-hurling-league-roinn-1b-round-1/210001856291173"
 },
 {
 "t": "Waterford Whiskey Festival 2027",
@@ -270,6 +538,16 @@
 "tix": 1
 },
 {
+"t": "Flow State: Yoga & Live Electronic Music",
+"v": "St Patrick's Gateway",
+"s": "2027-01-30",
+"time": "11:15am",
+"c": "Workshops",
+"tix": 1,
+"d": "With Art Devine and Declan Beare.",
+"src": "https://www.eventbrite.com/e/flow-state-yoga-live-electronic-music-with-art-devine-and-declan-beare-tickets-2004548769330"
+},
+{
 "t": "Blackout Beats: Radiohead's Kid A",
 "v": "Medieval Museum",
 "s": "2027-01-30",
@@ -300,15 +578,6 @@
 "d": "In The Upstairs Room."
 },
 {
-"t": "Sound Bath & Flow State",
-"v": "St Patrick's Gateway",
-"s": "2027-01-30",
-"time": "9:30am",
-"c": "Workshops",
-"src": "https://www.eventbrite.com/e/sound-bath-flow-state-combined-ticket-tickets-2004548817474",
-"tix": 1
-},
-{
 "t": "The Tumbling Paddies",
 "v": "Theatre Royal",
 "s": "2027-01-30",
@@ -316,6 +585,15 @@
 "src": "https://theatreroyal.ie/event/the-tumbling-paddies/",
 "time": "8pm",
 "d": "Tickets €43.",
+"tix": 1
+},
+{
+"t": "Sound Bath & Flow State",
+"v": "St Patrick's Gateway",
+"s": "2027-01-30",
+"time": "9:30am",
+"c": "Workshops",
+"src": "https://www.eventbrite.com/e/sound-bath-flow-state-combined-ticket-tickets-2004548817474",
 "tix": 1
 },
 {
@@ -327,6 +605,26 @@
 "tix": 1,
 "d": "Crossed Wires closing club night with a Berlin flavour.",
 "src": "https://www.eventbrite.com/e/verboten-berlin-x-yannek-maunz-evan-miles-governess-dj-tickets-2004548813462"
+},
+{
+"t": "Naza (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-02",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-naza/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
+"t": "Waterford FC v Derry City",
+"v": "RSC, Cork Road",
+"s": "2027-02-05",
+"time": "7:45pm",
+"c": "Sport",
+"src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
+"tix": 1,
+"d": "Premier Division season opener."
 },
 {
 "t": "Legends of the 60's Show",
@@ -375,6 +673,16 @@
 "tix": 1
 },
 {
+"t": "Late Fame (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-09",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-late-fame/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
 "t": "Cormac Begley",
 "v": "Theatre Royal",
 "s": "2027-02-11",
@@ -411,12 +719,60 @@
 "src": "https://livemusicwaterford.com/events/deise-folk-festival-the-butterfly-band/"
 },
 {
+"t": "Déise Folk Festival: Snoop Madra",
+"v": "Luca Records & Decks",
+"s": "2027-02-13",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events/deise-folk-festival-snoop-madra/",
+"time": "3pm",
+"free": 1,
+"d": "Free afternoon set for the Déise Folk Festival."
+},
+{
+"t": "Candlelight: Valentine's Day Special",
+"v": "Christ Church Cathedral",
+"s": "2027-02-13",
+"time": "6pm",
+"c": "Live music",
+"tix": 1,
+"d": "Candlelit concert, about an hour.",
+"src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
+},
+{
 "t": "Tommy Fleming: The Encore Tour",
 "v": "Theatre Royal",
 "s": "2027-02-13",
 "time": "7:30pm",
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/tommy-fleming/",
+"tix": 1
+},
+{
+"t": "NT Live: Les Liaisons Dangereuses (screening)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-13",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/national-theatre-live-les-liaisons-dangereuses/",
+"tix": 1,
+"d": "National Theatre Live screening.",
+"time": "7:30pm"
+},
+{
+"t": "Déise Folk Festival: Sárán Mulligan & Muirine Nic Róibín",
+"v": "Medieval Museum",
+"s": "2027-02-14",
+"time": "1pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
+"tix": 1
+},
+{
+"t": "Déise Folk Festival: Heron Red",
+"v": "Bank Lane",
+"s": "2027-02-14",
+"time": "3pm",
+"c": "Live music",
+"src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/Heron-Red/43231446/",
 "tix": 1
 },
 {
@@ -429,12 +785,64 @@
 "tix": 1
 },
 {
+"t": "Déise Folk Festival: Briars & In The Willows",
+"v": "Bank Lane",
+"s": "2027-02-14",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Déise Folk Festival: Fuaim session",
+"v": "Katty Barry's",
+"s": "2027-02-14",
+"time": "9pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
+"t": "Minotaur (film)",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-16",
+"time": "7:30pm",
+"c": "Theatre",
+"src": "https://garterlane.ie/events/waterford-film-for-all-presents-minotaur/",
+"d": "Waterford Film for All screening.",
+"tix": 1
+},
+{
+"t": "Déise Folk Festival: Seán Keane",
+"v": "Bank Lane",
+"s": "2027-02-16",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
+"tix": 1
+},
+{
+"t": "Déise Folk Festival: Neill Byrne, Edel Fox & Caoimhín Ó Fearghail",
+"v": "Phil Grimes",
+"s": "2027-02-17",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/"
+},
+{
 "t": "Onóir Live in Concert",
 "v": "Theatre Royal",
 "s": "2027-02-18",
 "time": "8pm",
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/onoir-live-in-concert/",
+"tix": 1
+},
+{
+"t": "Déise Folk Festival: Susan O'Neill & Niamh Bury",
+"v": "Bank Lane",
+"s": "2027-02-18",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
 "tix": 1
 },
 {
@@ -447,6 +855,33 @@
 "time": "7:30pm"
 },
 {
+"t": "Déise Folk Festival: The Wran",
+"v": "Bank Lane",
+"s": "2027-02-19",
+"time": "8pm",
+"c": "Live music",
+"src": "https://livemusicwaterford.com/events-page/",
+"tix": 1
+},
+{
+"t": "David Begley: Monotype Workshop",
+"v": "Garter Lane Arts Centre",
+"s": "2027-02-20",
+"time": "10am",
+"c": "Workshops",
+"tix": 1,
+"d": "Day-long printmaking workshop at Garter Lane Studios, €65.",
+"src": "https://garterlane.ie/events/david-begley-monotype-workshop/"
+},
+{
+"t": "Déise Folk Festival: Muireann Ní Shé",
+"v": "Medieval Museum",
+"s": "2027-02-20",
+"c": "Live music",
+"time": "1pm",
+"src": "https://livemusicwaterford.com/events/deise-folk-festival-muireann-ni-she/"
+},
+{
 "t": "Deirdre O'Kane: All The Rage",
 "v": "Theatre Royal",
 "s": "2027-02-20",
@@ -454,6 +889,24 @@
 "src": "https://theatreroyal.ie/event/deirdre-okane-all-the-rage/",
 "tix": 1,
 "time": "7:30pm"
+},
+{
+"t": "Déise Folk Festival: Megatrad & Sexy Tadhg",
+"v": "Bank Lane",
+"s": "2027-02-20",
+"c": "Live music",
+"time": "8pm",
+"src": "https://livemusicwaterford.com/events/deise-folk-festival-festival-wrap-up-megatrad-sexy-tadhg/",
+"d": "Festival wrap-up night."
+},
+{
+"t": "Waterford v Antrim (hurling)",
+"v": "Walsh Park",
+"s": "2027-02-21",
+"time": "1pm",
+"c": "Sport",
+"d": "Allianz Hurling League, Division 1B, round 4.",
+"src": "https://allevents.in/co-waterford/waterford-v-antrim-allianz-hurling-league-roinn-1b-round-4/210001122976234"
 },
 {
 "t": "Imelda May: Raised on Songs & Stories, The Lock In",
@@ -483,6 +936,16 @@
 "tix": 1
 },
 {
+"t": "Waterford FC v Dundalk",
+"v": "RSC, Cork Road",
+"s": "2027-02-26",
+"c": "Sport",
+"src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
+"time": "7:45pm",
+"tix": 1,
+"d": "Premier Division home game."
+},
+{
 "t": "Andrew Lloyd Webber & Beyond",
 "v": "Theatre Royal",
 "s": "2027-02-27",
@@ -498,6 +961,16 @@
 "time": "8pm",
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/fionn-regan-berlin-berlin/",
+"tix": 1
+},
+{
+"t": "Imelda May: Raised on Songs & Stories, The Lock In",
+"v": "Theatre Royal",
+"s": "2027-03-03",
+"time": "8pm",
+"c": "Live music",
+"src": "https://theatreroyal.ie/shows/",
+"d": "Extra date added. Tickets €47.50.",
 "tix": 1
 },
 {
@@ -935,405 +1408,6 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
 "tix": 1
-},
-{
-"t": "Déise Folk Festival: Snoop Madra",
-"v": "Luca Records & Decks",
-"s": "2027-02-13",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/deise-folk-festival-snoop-madra/",
-"time": "3pm",
-"free": 1,
-"d": "Free afternoon set for the Déise Folk Festival."
-},
-{
-"t": "Candlelight: Vivaldi's Four Seasons",
-"v": "Christ Church Cathedral",
-"s": "2027-01-16",
-"c": "Live music",
-"src": "https://allevents.in/waterford/candlelight-vivaldis-four-seasons/2700025891268750",
-"time": "6pm",
-"tix": 1,
-"d": "Candlelit string performance of Vivaldi classics."
-},
-{
-"t": "Candlelight: Queen vs. ABBA",
-"v": "Christ Church Cathedral",
-"s": "2027-01-16",
-"c": "Live music",
-"src": "https://allevents.in/waterford/candlelight-queen-vs-abba/2700030035708846",
-"time": "8pm",
-"tix": 1,
-"d": "Queen and ABBA hits by candlelight."
-},
-{
-"t": "Cinnte",
-"v": "Tully's Bar",
-"s": "2026-12-31",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/",
-"d": "New Year's Eve.",
-"time": "9pm"
-},
-{
-"t": "Seamus Dunne",
-"v": "Viking Hotel bar",
-"s": "2026-12-31",
-"c": "Live music",
-"src": "https://www.facebook.com/vikinghotelwaterford/",
-"d": "New Year's Eve."
-},
-{
-"t": "NT Live: Les Liaisons Dangereuses (screening)",
-"v": "Garter Lane Arts Centre",
-"s": "2027-02-13",
-"c": "Theatre",
-"src": "https://garterlane.ie/events/national-theatre-live-les-liaisons-dangereuses/",
-"tix": 1,
-"d": "National Theatre Live screening.",
-"time": "7:30pm"
-},
-{
-"t": "Déise Folk Festival: Heron Red",
-"v": "Bank Lane",
-"s": "2027-02-14",
-"time": "3pm",
-"c": "Live music",
-"src": "https://www.skiddle.com/whats-on/Ireland/Bank-Lane-Waterford/Heron-Red/43231446/",
-"tix": 1
-},
-{
-"t": "Waterford FC v Derry City",
-"v": "RSC, Cork Road",
-"s": "2027-02-05",
-"time": "7:45pm",
-"c": "Sport",
-"src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
-"tix": 1,
-"d": "Premier Division season opener."
-},
-{
-"t": "Primavera (film)",
-"v": "Garter Lane Arts Centre",
-"s": "2027-01-12",
-"time": "7:30pm",
-"c": "Theatre",
-"src": "https://garterlane.ie/events/waterford-film-for-all-presents-primavera/",
-"d": "Waterford Film for All screening.",
-"tix": 1
-},
-{
-"t": "Naza (film)",
-"v": "Garter Lane Arts Centre",
-"s": "2027-02-02",
-"time": "7:30pm",
-"c": "Theatre",
-"src": "https://garterlane.ie/events/waterford-film-for-all-presents-naza/",
-"d": "Waterford Film for All screening.",
-"tix": 1
-},
-{
-"t": "Late Fame (film)",
-"v": "Garter Lane Arts Centre",
-"s": "2027-02-09",
-"time": "7:30pm",
-"c": "Theatre",
-"src": "https://garterlane.ie/events/waterford-film-for-all-presents-late-fame/",
-"d": "Waterford Film for All screening.",
-"tix": 1
-},
-{
-"t": "Minotaur (film)",
-"v": "Garter Lane Arts Centre",
-"s": "2027-02-16",
-"time": "7:30pm",
-"c": "Theatre",
-"src": "https://garterlane.ie/events/waterford-film-for-all-presents-minotaur/",
-"d": "Waterford Film for All screening.",
-"tix": 1
-},
-{
-"t": "Imelda May: Raised on Songs & Stories, The Lock In",
-"v": "Theatre Royal",
-"s": "2027-03-03",
-"time": "8pm",
-"c": "Live music",
-"src": "https://theatreroyal.ie/shows/",
-"d": "Extra date added. Tickets €47.50.",
-"tix": 1
-},
-{
-"t": "New Year's Eve with Sleeze n Cheeze",
-"v": "The Cove Bar",
-"s": "2026-12-31",
-"c": "Live music",
-"src": "https://www.facebook.com/thecovebarwaterford/",
-"d": "Glam rock to see in 2027."
-},
-{
-"t": "New Year's Eve with DJ Bryan",
-"v": "Fitzwilton Hotel bar",
-"s": "2026-12-31",
-"c": "DJ",
-"src": "https://www.facebook.com/FitzwiltonHotelWaterford/",
-"d": "Dinner and a DJ to ring in 2027."
-},
-{
-"t": "Déise Folk Festival: Sárán Mulligan & Muirine Nic Róibín",
-"v": "Medieval Museum",
-"s": "2027-02-14",
-"time": "1pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/",
-"tix": 1
-},
-{
-"t": "Déise Folk Festival: Briars & In The Willows",
-"v": "Bank Lane",
-"s": "2027-02-14",
-"time": "9pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Déise Folk Festival: Fuaim session",
-"v": "Katty Barry's",
-"s": "2027-02-14",
-"time": "9pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Déise Folk Festival: Seán Keane",
-"v": "Bank Lane",
-"s": "2027-02-16",
-"time": "8pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/",
-"tix": 1
-},
-{
-"t": "Déise Folk Festival: Neill Byrne, Edel Fox & Caoimhín Ó Fearghail",
-"v": "Phil Grimes",
-"s": "2027-02-17",
-"time": "8pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Déise Folk Festival: Susan O'Neill & Niamh Bury",
-"v": "Bank Lane",
-"s": "2027-02-18",
-"time": "8pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/",
-"tix": 1
-},
-{
-"t": "Déise Folk Festival: The Wran",
-"v": "Bank Lane",
-"s": "2027-02-19",
-"time": "8pm",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events-page/",
-"tix": 1
-},
-{
-"t": "Waterford v Kildare (hurling)",
-"v": "Walsh Park",
-"s": "2027-01-24",
-"time": "2:30pm",
-"c": "Sport",
-"d": "Allianz Hurling League, Division 1B, round 1.",
-"src": "https://allevents.in/co-waterford/waterford-v-kildare-allianz-hurling-league-roinn-1b-round-1/210001856291173"
-},
-{
-"t": "Flow State: Yoga & Live Electronic Music",
-"v": "St Patrick's Gateway",
-"s": "2027-01-30",
-"time": "11:15am",
-"c": "Workshops",
-"tix": 1,
-"d": "With Art Devine and Declan Beare.",
-"src": "https://www.eventbrite.com/e/flow-state-yoga-live-electronic-music-with-art-devine-and-declan-beare-tickets-2004548769330"
-},
-{
-"t": "Candlelight: Valentine's Day Special",
-"v": "Christ Church Cathedral",
-"s": "2027-02-13",
-"time": "6pm",
-"c": "Live music",
-"tix": 1,
-"d": "Candlelit concert, about an hour.",
-"src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
-},
-{
-"t": "David Flynn",
-"v": "Pier 37 at the Tower Hotel",
-"s": "2026-12-31",
-"c": "Live music",
-"d": "New Year's Eve.",
-"src": "https://wlrfm.com/whats-on-in-waterford/december-21st-23rd-2026-4548431/"
-},
-{
-"t": "David Begley: Monotype Workshop",
-"v": "Garter Lane Arts Centre",
-"s": "2027-02-20",
-"time": "10am",
-"c": "Workshops",
-"tix": 1,
-"d": "Day-long printmaking workshop at Garter Lane Studios, €65.",
-"src": "https://garterlane.ie/events/david-begley-monotype-workshop/"
-},
-{
-"t": "Waterford v Antrim (hurling)",
-"v": "Walsh Park",
-"s": "2027-02-21",
-"time": "1pm",
-"c": "Sport",
-"d": "Allianz Hurling League, Division 1B, round 4.",
-"src": "https://allevents.in/co-waterford/waterford-v-antrim-allianz-hurling-league-roinn-1b-round-4/210001122976234"
-},
-{
-"t": "New Year's Eve with DJ Tom",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2026-12-31",
-"c": "DJ",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
-},
-{
-"t": "Pat Comerford",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2027-01-01",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
-},
-{
-"t": "Paul Power",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2027-01-02",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
-},
-{
-"t": "New Year's Eve: Luke Dunphy, support Cianan Power",
-"v": "Factory",
-"s": "2026-12-31",
-"c": "DJ",
-"d": "Strictly 18+; tickets via Ticketstop.",
-"src": "https://www.facebook.com/FactoryWaterford/"
-},
-{
-"t": "Waterford FC v Dundalk",
-"v": "RSC, Cork Road",
-"s": "2027-02-26",
-"c": "Sport",
-"src": "https://waterfordfc.ie/2026/12/16/mens-fixtures-revealed-for-2027/",
-"time": "7:45pm",
-"tix": 1,
-"d": "Premier Division home game."
-},
-{
-"t": "New Year's Eve Open Mic",
-"v": "O'Sullivan's Vintage Social",
-"s": "2026-12-31",
-"c": "Live music",
-"src": "https://www.facebook.com/61591680064816/"
-},
-{
-"t": "New Year's Day session: The Horndogs",
-"v": "O'Sullivan's Vintage Social",
-"s": "2027-01-01",
-"time": "10pm",
-"c": "Live music",
-"src": "https://www.facebook.com/61591680064816/"
-},
-{
-"t": "Tommy Keating",
-"v": "Nickys",
-"s": "2027-01-01",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "Aliby",
-"v": "Nickys",
-"s": "2027-01-02",
-"time": "9:30pm",
-"c": "Live music",
-"src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "Rambling Paddys",
-"v": "Nickys",
-"s": "2027-01-03",
-"time": "9:30pm",
-"c": "Live music",
-"src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "New Year's Eve Party with DJ BK",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2026-12-31",
-"time": "9pm",
-"c": "DJ",
-"src": "https://www.facebook.com/MAHeffernans/"
-},
-{
-"t": "New Year's Day: live music with Deedo",
-"v": "The Hub",
-"s": "2027-01-01",
-"time": "7pm",
-"c": "Live music",
-"src": "https://www.instagram.com/thehubbarwaterford/"
-},
-{
-"t": "Festive late night: live DJ",
-"v": "The Reg",
-"s": "2027-01-01",
-"time": "10pm",
-"c": "DJ",
-"src": "https://www.instagram.com/theregwaterford/"
-},
-{
-"t": "Festive late night: live DJ",
-"v": "The Reg",
-"s": "2027-01-02",
-"time": "10pm",
-"c": "DJ",
-"src": "https://www.instagram.com/theregwaterford/"
-},
-{
-"t": "Afrofusion: Resolution to Party",
-"v": "Factory",
-"s": "2027-01-16",
-"c": "DJ",
-"src": "https://www.facebook.com/FactoryWaterford/"
-},
-{
-"t": "Pat Comerford",
-"v": "The Granville Hotel (Meagher Bar)",
-"s": "2026-12-31",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/GranvilleHotelWaterford/"
-},
-{
-"t": "Livewire",
-"v": "The Granville Hotel (Meagher Bar)",
-"s": "2027-01-01",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/GranvilleHotelWaterford/"
-},
-{
-"t": "New Orleans",
-"v": "The Granville Hotel (Meagher Bar)",
-"s": "2027-01-02",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/GranvilleHotelWaterford/"
 }
 ],
 "weekly": [

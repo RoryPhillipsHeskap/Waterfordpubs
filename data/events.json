@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "events": [
 {
 "t": "Sleeping Beauty, the Waterford Panto",
@@ -1403,6 +1403,37 @@
 "time": "10pm",
 "c": "DJ",
 "src": "https://www.instagram.com/theregwaterford/"
+},
+{
+"t": "Afrofusion: Resolution to Party",
+"v": "Factory",
+"s": "2027-01-16",
+"c": "DJ",
+"src": "https://www.facebook.com/FactoryWaterford/"
+},
+{
+"t": "Pat Comerford",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2026-12-31",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/"
+},
+{
+"t": "Livewire",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2027-01-01",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/"
+},
+{
+"t": "New Orleans",
+"v": "The Granville Hotel (Meagher Bar)",
+"s": "2027-01-02",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/GranvilleHotelWaterford/"
 }
 ],
 "weekly": [

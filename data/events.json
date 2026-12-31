@@ -2,27 +2,6 @@
 "updated": "2026-12-31",
 "events": [
 {
-"t": "Sleeping Beauty, the Waterford Panto",
-"v": "Theatre Royal",
-"s": "2026-12-03",
-"c": "Theatre",
-"src": "https://theatreroyal.ticketsolve.com/ticketbooth/shows/873666941/events/128662185",
-"e": "2026-12-30",
-"time": "2:30pm & 7:30pm",
-"d": "Waterford Panto Society. Tickets €20 to €24.50. Very limited availability.",
-"tix": 1
-},
-{
-"t": "Snow White",
-"v": "SETU Arena",
-"s": "2026-12-12",
-"c": "Family",
-"src": "https://www.winterval.ie/",
-"d": "Winterval ticketed show.",
-"tix": 1,
-"e": "2026-12-30"
-},
-{
 "t": "The Winterval Circus",
 "v": "Park Road, beside the People's Park",
 "s": "2026-12-22",
@@ -31,39 +10,6 @@
 "tix": 1,
 "e": "2027-01-03",
 "time": "3pm"
-},
-{
-"t": "Chasing Abbey",
-"v": "Bank Lane",
-"s": "2026-12-30",
-"c": "Live music",
-"src": "https://entertainment.ie/events/listing/all/waterford/",
-"time": "8pm",
-"tix": 1
-},
-{
-"t": "Drop Of A Hat",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2026-12-30",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Lou&Smurph",
-"v": "Market Bar",
-"s": "2026-12-30",
-"c": "Live music",
-"time": "11pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Anthony Roche, then a live DJ",
-"v": "The Woodman",
-"s": "2026-12-30",
-"c": "Live music",
-"src": "https://livemusicwaterford.com/events/anthony-roche-62/",
-"time": "9pm"
 },
 {
 "t": "The Large Bottle",
@@ -1021,14 +967,6 @@
 "d": "Queen and ABBA hits by candlelight."
 },
 {
-"t": "Ailíse",
-"v": "Tully's Bar",
-"s": "2026-12-30",
-"c": "Live music",
-"src": "https://www.facebook.com/tullysbarwaterford/",
-"time": "9pm"
-},
-{
 "t": "Cinnte",
 "v": "Tully's Bar",
 "s": "2026-12-31",
@@ -1230,13 +1168,6 @@
 "src": "https://allevents.in/waterford/candlelight-valentines-day-special/2700030253858809"
 },
 {
-"t": "David Hayes",
-"v": "Pier 37 at the Tower Hotel",
-"s": "2026-12-30",
-"c": "Live music",
-"src": "https://wlrfm.com/whats-on-in-waterford/december-21st-23rd-2026-4548431/"
-},
-{
 "t": "David Flynn",
 "v": "Pier 37 at the Tower Hotel",
 "s": "2026-12-31",
@@ -1262,22 +1193,6 @@
 "c": "Sport",
 "d": "Allianz Hurling League, Division 1B, round 4.",
 "src": "https://allevents.in/co-waterford/waterford-v-antrim-allianz-hurling-league-roinn-1b-round-4/210001122976234"
-},
-{
-"t": "Open Trad Session",
-"v": "Nickys",
-"s": "2026-12-30",
-"c": "Trad",
-"time": "8:30pm",
-"d": "Open trad session moved to Wednesday over Christmas; all welcome.",
-"src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "David Nolan",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2026-12-30",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
 },
 {
 "t": "New Year's Eve with DJ Tom",
@@ -1317,13 +1232,6 @@
 "time": "7:45pm",
 "tix": 1,
 "d": "Premier Division home game."
-},
-{
-"t": "The Bally Boys",
-"v": "O'Sullivan's Vintage Social",
-"s": "2026-12-30",
-"c": "Live music",
-"src": "https://www.facebook.com/61591680064816/"
 },
 {
 "t": "New Year's Eve Open Mic",
@@ -1379,14 +1287,6 @@
 "time": "7pm",
 "c": "Live music",
 "src": "https://www.instagram.com/thehubbarwaterford/"
-},
-{
-"t": "Festive late night: live DJ",
-"v": "The Reg",
-"s": "2026-12-30",
-"time": "10pm",
-"c": "DJ",
-"src": "https://www.instagram.com/theregwaterford/"
 },
 {
 "t": "Festive late night: live DJ",

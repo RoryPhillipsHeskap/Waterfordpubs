@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "fixtures": [
 {
 "s": "2027-01-01",
@@ -75,14 +75,14 @@
 },
 {
 "s": "2027-01-06",
-"time": "7:30pm",
-"t": "Fulham v Tottenham Hotspur",
+"time": "8:15pm",
+"t": "Leeds United v Manchester City",
 "comp": "Premier League"
 },
 {
-"s": "2027-01-06",
-"time": "8:15pm",
-"t": "Leeds United v Manchester City",
+"s": "2027-01-07",
+"time": "8pm",
+"t": "Manchester United v Newcastle United",
 "comp": "Premier League"
 }
 ],

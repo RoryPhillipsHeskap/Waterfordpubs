@@ -12,86 +12,6 @@
 "time": "3pm"
 },
 {
-"t": "Pat Comerford",
-"v": "Waterford Marina Hotel (The 1843 Bar)",
-"s": "2027-01-01",
-"c": "Live music",
-"src": "https://www.facebook.com/WaterfordMarinaHotel/"
-},
-{
-"t": "New Year's Day session: The Horndogs",
-"v": "O'Sullivan's Vintage Social",
-"s": "2027-01-01",
-"time": "10pm",
-"c": "Live music",
-"src": "https://www.facebook.com/61591680064816/"
-},
-{
-"t": "Festive late night: live DJ",
-"v": "The Reg",
-"s": "2027-01-01",
-"time": "10pm",
-"c": "DJ",
-"src": "https://www.instagram.com/theregwaterford/"
-},
-{
-"t": "Toby",
-"v": "Katty Barry's",
-"s": "2027-01-01",
-"c": "Live music",
-"time": "6pm",
-"src": "https://livemusicwaterford.com/events/toby/",
-"d": "New Year's Day music."
-},
-{
-"t": "New Year's Day: live music with Deedo",
-"v": "The Hub",
-"s": "2027-01-01",
-"time": "7pm",
-"c": "Live music",
-"src": "https://www.instagram.com/thehubbarwaterford/"
-},
-{
-"t": "Padder",
-"v": "Dooley's Hotel (Dry Dock Bar)",
-"s": "2027-01-01",
-"c": "Live music",
-"time": "9:30pm",
-"src": "https://livemusicwaterford.com/events-page/"
-},
-{
-"t": "Tommy Keating",
-"v": "Nickys",
-"s": "2027-01-01",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/nickysbar32/"
-},
-{
-"t": "Livewire",
-"v": "The Granville Hotel (Meagher Bar)",
-"s": "2027-01-01",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/GranvilleHotelWaterford/"
-},
-{
-"t": "Paul Curran",
-"v": "Pier 37 at the Tower Hotel",
-"s": "2027-01-01",
-"c": "Live music",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events/paul-curran-10/"
-},
-{
-"t": "Mark Atkins",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2027-01-01",
-"c": "Live music",
-"time": "9pm",
-"src": "https://livemusicwaterford.com/events/mark-atkins-17/"
-},
-{
 "t": "Paul Power",
 "v": "Waterford Marina Hotel (The 1843 Bar)",
 "s": "2027-01-02",
@@ -1287,14 +1207,6 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
 "tix": 1
-},
-{
-"t": "Dean Walsh",
-"v": "The Vale (M.A. Heffernan's)",
-"s": "2027-01-01",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.instagram.com/maheffernan/"
 },
 {
 "t": "Pontious Pilate & The Naildrivers",

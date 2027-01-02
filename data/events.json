@@ -1,5 +1,5 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "events": [
 {
 "t": "The Winterval Circus",
@@ -258,7 +258,8 @@
 "v": "Factory",
 "s": "2027-01-16",
 "c": "DJ",
-"src": "https://www.facebook.com/FactoryWaterford/"
+"src": "https://www.facebook.com/FactoryWaterford/",
+"time": "9pm"
 },
 {
 "t": "Candlelight: Vivaldi's Four Seasons",
@@ -1303,6 +1304,54 @@
 "src": "https://www.skiddle.com/gigs/Waterford/",
 "time": "8pm",
 "tix": 1
+},
+{
+"t": "Tommy & Rob",
+"v": "The Hub",
+"s": "2027-01-02",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/TheHubWaterford/"
+},
+{
+"t": "Irish Trad & Folk Weekend: Open Trad",
+"v": "Nickys",
+"s": "2027-01-28",
+"time": "8:30pm",
+"c": "Trad",
+"free": 1,
+"d": "Opening night of a four-day trad and folk fundraiser for the Waterford Hospice palliative care ward.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
+"t": "Irish Trad & Folk Weekend: Open Trad, Stephen Dunne, 3 For The Road",
+"v": "Nickys",
+"s": "2027-01-29",
+"time": "6:30pm",
+"c": "Trad",
+"free": 1,
+"d": "Open trad 6:30pm, Stephen Dunne 9pm, 3 For The Road 10:30pm till late. Hospice fundraiser.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
+"t": "Irish Trad & Folk Weekend: Open Trad, The Relics, George Murphy",
+"v": "Nickys",
+"s": "2027-01-30",
+"time": "6pm",
+"c": "Trad",
+"free": 1,
+"d": "Open trad 6pm, The Relics 8pm, George Murphy 9:30pm. Hospice fundraiser.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
+"t": "Irish Trad & Folk Weekend: Whiskey Still",
+"v": "Nickys",
+"s": "2027-01-31",
+"time": "9pm",
+"c": "Trad",
+"free": 1,
+"d": "Closing night of the hospice fundraiser weekend. €5 raffle tickets at the bar.",
+"src": "https://www.instagram.com/nickysbar_/"
 }
 ],
 "weekly": [

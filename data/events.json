@@ -78,6 +78,14 @@
 "src": "https://livemusicwaterford.com/events/johnny-dermot-9/"
 },
 {
+"t": "Tommy & Rob",
+"v": "The Hub",
+"s": "2027-01-02",
+"time": "9pm",
+"c": "Live music",
+"src": "https://www.facebook.com/TheHubWaterford/"
+},
+{
 "t": "Take It To The Limit: A Celebration of The Eagles",
 "v": "Theatre Royal",
 "s": "2027-01-03",
@@ -319,6 +327,16 @@
 "d": "Weekend matinees at 2pm."
 },
 {
+"t": "Irish Trad & Folk Weekend: Open Trad",
+"v": "Nickys",
+"s": "2027-01-28",
+"time": "8:30pm",
+"c": "Trad",
+"free": 1,
+"d": "Opening night of a four-day trad and folk fundraiser for the Waterford Hospice palliative care ward.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
 "t": "Americhord & Ikeaboy",
 "v": "Luca Records & Decks",
 "s": "2027-01-29",
@@ -326,6 +344,25 @@
 "c": "Live music",
 "src": "https://www.eventbrite.com/e/americhord-ikeaboy-tickets-2004548683072",
 "tix": 1
+},
+{
+"t": "Irish Trad & Folk Weekend: Open Trad, Stephen Dunne, 3 For The Road",
+"v": "Nickys",
+"s": "2027-01-29",
+"time": "6:30pm",
+"c": "Trad",
+"free": 1,
+"d": "Open trad 6:30pm, Stephen Dunne 9pm, 3 For The Road 10:30pm till late. Hospice fundraiser.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
+"t": "Crossed Wires Festival 2027",
+"v": "Venues across Waterford City",
+"s": "2027-01-29",
+"e": "2027-01-31",
+"c": "Festival",
+"d": "Electronic music, workshops and family events; some free.",
+"src": "https://wlrfm.com/lifestyle/features/crossed-wires-festival-2027-4542962/"
 },
 {
 "t": "Flow State: Yoga & Live Electronic Music",
@@ -387,6 +424,16 @@
 "tix": 1
 },
 {
+"t": "Irish Trad & Folk Weekend: Open Trad, The Relics, George Murphy",
+"v": "Nickys",
+"s": "2027-01-30",
+"time": "6pm",
+"c": "Trad",
+"free": 1,
+"d": "Open trad 6pm, The Relics 8pm, George Murphy 9:30pm. Hospice fundraiser.",
+"src": "https://www.instagram.com/nickysbar_/"
+},
+{
 "t": "Verboten Berlin x Yannek Maunz, Evan Miles & Governess",
 "v": "Bank Lane",
 "s": "2027-01-31",
@@ -395,6 +442,16 @@
 "tix": 1,
 "d": "Crossed Wires closing club night with a Berlin flavour.",
 "src": "https://www.eventbrite.com/e/verboten-berlin-x-yannek-maunz-evan-miles-governess-dj-tickets-2004548813462"
+},
+{
+"t": "Irish Trad & Folk Weekend: Whiskey Still",
+"v": "Nickys",
+"s": "2027-01-31",
+"time": "9pm",
+"c": "Trad",
+"free": 1,
+"d": "Closing night of the hospice fundraiser weekend. €5 raffle tickets at the bar.",
+"src": "https://www.instagram.com/nickysbar_/"
 },
 {
 "t": "Naza (film)",
@@ -752,6 +809,15 @@
 "time": "8pm",
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/andrew-lloyd-webber-beyond/",
+"tix": 1
+},
+{
+"t": "Pontious Pilate & The Naildrivers",
+"v": "Bank Lane",
+"s": "2027-02-27",
+"c": "Live music",
+"src": "https://www.skiddle.com/gigs/Waterford/",
+"time": "8pm",
 "tix": 1
 },
 {
@@ -1208,63 +1274,6 @@
 "c": "Live music",
 "src": "https://theatreroyal.ie/event/hothouse-flowers-27/",
 "tix": 1
-},
-{
-"t": "Pontious Pilate & The Naildrivers",
-"v": "Bank Lane",
-"s": "2027-02-27",
-"c": "Live music",
-"src": "https://www.skiddle.com/gigs/Waterford/",
-"time": "8pm",
-"tix": 1
-},
-{
-"t": "Tommy & Rob",
-"v": "The Hub",
-"s": "2027-01-02",
-"time": "9pm",
-"c": "Live music",
-"src": "https://www.facebook.com/TheHubWaterford/"
-},
-{
-"t": "Irish Trad & Folk Weekend: Open Trad",
-"v": "Nickys",
-"s": "2027-01-28",
-"time": "8:30pm",
-"c": "Trad",
-"free": 1,
-"d": "Opening night of a four-day trad and folk fundraiser for the Waterford Hospice palliative care ward.",
-"src": "https://www.instagram.com/nickysbar_/"
-},
-{
-"t": "Irish Trad & Folk Weekend: Open Trad, Stephen Dunne, 3 For The Road",
-"v": "Nickys",
-"s": "2027-01-29",
-"time": "6:30pm",
-"c": "Trad",
-"free": 1,
-"d": "Open trad 6:30pm, Stephen Dunne 9pm, 3 For The Road 10:30pm till late. Hospice fundraiser.",
-"src": "https://www.instagram.com/nickysbar_/"
-},
-{
-"t": "Irish Trad & Folk Weekend: Open Trad, The Relics, George Murphy",
-"v": "Nickys",
-"s": "2027-01-30",
-"time": "6pm",
-"c": "Trad",
-"free": 1,
-"d": "Open trad 6pm, The Relics 8pm, George Murphy 9:30pm. Hospice fundraiser.",
-"src": "https://www.instagram.com/nickysbar_/"
-},
-{
-"t": "Irish Trad & Folk Weekend: Whiskey Still",
-"v": "Nickys",
-"s": "2027-01-31",
-"time": "9pm",
-"c": "Trad",
-"free": 1,
-"d": "Closing night of the hospice fundraiser weekend. €5 raffle tickets at the bar.",
-"src": "https://www.instagram.com/nickysbar_/"
 }
 ],
 "weekly": [
